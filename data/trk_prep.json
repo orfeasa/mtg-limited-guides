@@ -2,7 +2,7 @@
   "version": 1,
   "set": "TRK",
   "status": "published",
-  "authoredAt": "2026-10-31",
+  "authoredAt": "2026-11-30",
   "publishedAt": "2026-10-31",
   "assessment": "Editorial preparation based on the official rules and card file. Card selections explain roles and requirements; they are not ratings or observed results.",
   "sources": [
@@ -54,7 +54,7 @@
       ]
     },
     "draft": {
-      "intro": "Use the official colour-pair plans to recognise how cards fit together. Build early plays and interaction while reading which useful cards reach you. No observed archetype ranking or card tiers are available in this guide yet.",
+      "intro": "Use the colour-pair plans to see which cards fit together. Compare published Arena tiers in All cards and colour-pair results in Archetypes. During the draft, watch which enablers, early plays and removal reach you.",
       "steps": [
         {
           "title": "Start with useful cards",

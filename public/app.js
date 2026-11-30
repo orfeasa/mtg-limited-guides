@@ -563,7 +563,7 @@
       const source = currentSet.observedRatings;
       elements.footerRefreshed.hidden = false;
       elements.footerRefreshed.textContent = `Last refreshed ${dateLabel(source.capturedAt)}`;
-      elements.footerSource.textContent = `${source.source} pick order · ${source.rankRange} · All archetypes`;
+      elements.footerSource.textContent = `${source.source} pick order · ${source.rankRange} · All archetypes · ${numberFormatter.format(source.matches)} matches`;
       elements.sourceLink.href = source.url;
       elements.sourceLink.textContent = "View ranking source";
       return;

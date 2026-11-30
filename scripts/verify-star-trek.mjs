@@ -40,20 +40,27 @@ for (const card of set.cards) {
     assert(bytes.includes(Buffer.from("Source: https://cards.scryfall.io/")), "Preserve image provenance");
   }
 }
-assert.equal(set.prepDefaultFormat, "sealed");
-assert.equal(set.archetypeDefaultFormat, "sealed");
+assert.equal(set.prepDefaultFormat, "draft");
+assert.equal(set.archetypeDefaultFormat, "draft");
 assert(!set.prep.twoHeadedGiant);
 assert.equal(set.archetypes.archetypes.length, 10);
 assert(set.archetypes.archetypes.every((pair) => pair.signposts.length === 2));
 assert(set.prep.keyCards.every((card) => card.better && card.watch));
-for (const date of ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-13", "2027-01-01"]) {
+for (const date of ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-30", "2027-01-01"]) {
   const state = context.window.SET_LIFECYCLE.resolve(set, date);
-  if (awaitingRatings) {
+  if (!manifest.observedTraining || date < manifest.observedTraining.confirmedAt) {
     assert.equal(state.views.join(","), "prep,archetypes,atlas");
     assert.equal(state.defaultView, "atlas");
     assert.equal(state.training, false);
-    assert.equal(state.decisions, false);
+  } else {
+    assert.equal(state.views.join(","), "training,prep,archetypes,atlas");
+    assert.equal(state.defaultView, "training");
+    assert.equal(state.observedTraining, true);
+    assert.equal(state.tierBrowser, true);
+    assert(set.cards.some((card) => card.isBonusSheet && card.tier));
   }
+  assert.equal(state.ratings, false);
+  assert.equal(state.decisions, false);
   assert.equal(state.memory, false);
 }
 const incomplete = structuredClone(set);
@@ -69,4 +76,4 @@ assert(guidance.includes("Best with") && guidance.includes("Watch for"));
 assert(!guidance.includes("win rate") && !guidance.includes("grade"));
 const unselected = set.cards.find((card) => !set.prep.keyCards.some((item) => item.card === card.name));
 assert.equal(context.window.EARLY_EVIDENCE.card(set, unselected.id), "");
-console.log(`Verified Star Trek: ${set.browseCardCount} nonbasic cards, regular TRK + SDS scope, local images, Sealed defaults and evidence gates.`);
+console.log(`Verified Star Trek: ${set.browseCardCount} nonbasic cards, regular TRK + SDS scope, local images, Draft defaults and evidence gates.`);

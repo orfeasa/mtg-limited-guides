@@ -1,5 +1,5 @@
 /* Generated static cache manifest. */
-const CACHE = "limited-prep-4d0238952c69";
+const CACHE = "limited-prep-59e38b985577";
 const ASSETS = [
   "./",
   "./index.html",

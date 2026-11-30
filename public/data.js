@@ -41547,16 +41547,16 @@ window.LIMITED_PREP_DATA = {
       "previewEndsOn": "2026-10-30",
       "cardMemory": false,
       "prepLabel": "Limited guide",
-      "prepDefaultFormat": "sealed",
-      "archetypeDefaultFormat": "sealed",
+      "prepDefaultFormat": "draft",
+      "archetypeDefaultFormat": "draft",
       "archetypesTitle": "Ten plans for your crew",
-      "subtitle": "Prepare your Sealed pool. Learn the crew, the ships and the interactions.",
+      "subtitle": "Practise Draft tiers and learn how the crew and ships fit together.",
       "guideTitle": "Build a crew with a plan.",
-      "guideBody": "Learn the mechanics, explore the colour pairs and prepare to build from six Play Boosters.",
+      "guideBody": "Practise published Draft tiers, compare the colour pairs and learn which cards make each plan work.",
       "guideFacts": [
-        "Sealed-first preparation",
+        "Premier Draft tiers",
         "Main set + Stardates bonus sheet",
-        "Draft archetypes and rules practice"
+        "Draft and Sealed reference"
       ],
       "rating": {
         "status": "pending",
@@ -41569,6 +41569,12 @@ window.LIMITED_PREP_DATA = {
         "label": "Scryfall · TRK and SDS card files",
         "url": "https://scryfall.com/search?q=set%3Atrk+or+set%3Asds"
       },
+      "observedRatingsFile": "trk_observed_ratings.json",
+      "observedTraining": {
+        "scope": "rated-cards",
+        "confirmedAt": "2026-11-30"
+      },
+      "observedRatingsUrl": "https://mtga.untapped.gg/limited/draft/star-trek/pick-order",
       "officialUrl": "https://magic.wizards.com/en/products/star-trek/card-image-gallery",
       "cardSources": [
         {
@@ -41588,12 +41594,22 @@ window.LIMITED_PREP_DATA = {
       "cardCount": 341,
       "browseCardCount": 336,
       "previewCapturedAt": "2026-10-31T09:23:50.690Z",
-      "observedRatings": null,
+      "observedRatings": {
+        "source": "Untapped.gg",
+        "url": "https://mtga.untapped.gg/limited/draft/star-trek/pick-order",
+        "format": "Premier Draft",
+        "rankRange": "Bronze–Platinum",
+        "metric": "In Hand WR",
+        "capturedAt": "2026-11-30T15:08:27.481451+00:00",
+        "sourceUpdatedAt": 1796045950000,
+        "matches": 363512,
+        "ratedCards": 313
+      },
       "draftDecisions": null,
       "archetypes": {
         "version": 1,
         "set": "TRK",
-        "status": "provisional",
+        "status": "observed",
         "official": {
           "label": "Wizards of the Coast prerelease archetype guide",
           "url": "https://magic.wizards.com/en/news/feature/star-trek-prerelease-guide"
@@ -41604,20 +41620,121 @@ window.LIMITED_PREP_DATA = {
             "shortLabel": "Draft",
             "eventType": "PremierDraft",
             "headline": "Learn what each colour pair is trying to do.",
-            "guidance": "These are the official Draft themes. Check that the enablers and payoffs reach you before committing; the order below is not a power ranking.",
+            "guidance": "Use the results to compare colour pairs, then check which enablers and payoffs reach you before committing to a plan.",
             "source": {
               "label": "17Lands deck colour data",
               "url": "https://www.17lands.com/deck_color_data?expansion=TRK&format=PremierDraft&time_period=ALL_TIME",
               "scope": "17Lands users · all ranks · all time"
             },
             "observed": {
-              "status": "pending",
-              "capturedAt": null,
-              "twoColourGames": 0,
-              "supportedGames": 0,
-              "supportedShare": null,
-              "topPair": null,
-              "pairs": []
+              "status": "available",
+              "capturedAt": "2026-11-30T15:07:47.618Z",
+              "twoColourGames": 160611,
+              "supportedGames": 160611,
+              "supportedShare": 100,
+              "topPair": "BR",
+              "pairs": [
+                {
+                  "id": "BR",
+                  "name": "Rakdos (BR)",
+                  "wins": 19761,
+                  "games": 34027,
+                  "winRate": 58.07,
+                  "supported": true,
+                  "overallRank": 1,
+                  "supportedRank": 1
+                },
+                {
+                  "id": "RG",
+                  "name": "Gruul (RG)",
+                  "wins": 15071,
+                  "games": 26044,
+                  "winRate": 57.87,
+                  "supported": true,
+                  "overallRank": 2,
+                  "supportedRank": 2
+                },
+                {
+                  "id": "BG",
+                  "name": "Golgari (BG)",
+                  "wins": 7919,
+                  "games": 13719,
+                  "winRate": 57.72,
+                  "supported": true,
+                  "overallRank": 3,
+                  "supportedRank": 3
+                },
+                {
+                  "id": "RW",
+                  "name": "Boros (RW)",
+                  "wins": 10324,
+                  "games": 18258,
+                  "winRate": 56.55,
+                  "supported": true,
+                  "overallRank": 4,
+                  "supportedRank": 4
+                },
+                {
+                  "id": "UR",
+                  "name": "Izzet (UR)",
+                  "wins": 7782,
+                  "games": 13826,
+                  "winRate": 56.29,
+                  "supported": true,
+                  "overallRank": 5,
+                  "supportedRank": 5
+                },
+                {
+                  "id": "WU",
+                  "name": "Azorius (WU)",
+                  "wins": 4368,
+                  "games": 8009,
+                  "winRate": 54.54,
+                  "supported": true,
+                  "overallRank": 6,
+                  "supportedRank": 6
+                },
+                {
+                  "id": "GU",
+                  "name": "Simic (GU)",
+                  "wins": 2638,
+                  "games": 4873,
+                  "winRate": 54.14,
+                  "supported": true,
+                  "overallRank": 7,
+                  "supportedRank": 7
+                },
+                {
+                  "id": "WB",
+                  "name": "Orzhov (WB)",
+                  "wins": 11901,
+                  "games": 22023,
+                  "winRate": 54.04,
+                  "supported": true,
+                  "overallRank": 8,
+                  "supportedRank": 8
+                },
+                {
+                  "id": "GW",
+                  "name": "Selesnya (GW)",
+                  "wins": 4735,
+                  "games": 8866,
+                  "winRate": 53.41,
+                  "supported": true,
+                  "overallRank": 9,
+                  "supportedRank": 9
+                },
+                {
+                  "id": "UB",
+                  "name": "Dimir (UB)",
+                  "wins": 5462,
+                  "games": 10966,
+                  "winRate": 49.81,
+                  "supported": true,
+                  "overallRank": 10,
+                  "supportedRank": 10
+                }
+              ]
             }
           },
           "sealed": {
@@ -41632,13 +41749,114 @@ window.LIMITED_PREP_DATA = {
               "scope": "17Lands users · all ranks · all time"
             },
             "observed": {
-              "status": "pending",
-              "capturedAt": null,
-              "twoColourGames": 0,
-              "supportedGames": 0,
-              "supportedShare": null,
-              "topPair": null,
-              "pairs": []
+              "status": "available",
+              "capturedAt": "2026-11-30T15:07:47.618Z",
+              "twoColourGames": 14897,
+              "supportedGames": 14897,
+              "supportedShare": 100,
+              "topPair": "BG",
+              "pairs": [
+                {
+                  "id": "BG",
+                  "name": "Golgari (BG)",
+                  "wins": 844,
+                  "games": 1398,
+                  "winRate": 60.37,
+                  "supported": true,
+                  "overallRank": 1,
+                  "supportedRank": 1
+                },
+                {
+                  "id": "RW",
+                  "name": "Boros (RW)",
+                  "wins": 947,
+                  "games": 1573,
+                  "winRate": 60.2,
+                  "supported": true,
+                  "overallRank": 2,
+                  "supportedRank": 2
+                },
+                {
+                  "id": "RG",
+                  "name": "Gruul (RG)",
+                  "wins": 1371,
+                  "games": 2293,
+                  "winRate": 59.79,
+                  "supported": true,
+                  "overallRank": 3,
+                  "supportedRank": 3
+                },
+                {
+                  "id": "BR",
+                  "name": "Rakdos (BR)",
+                  "wins": 1879,
+                  "games": 3184,
+                  "winRate": 59.01,
+                  "supported": true,
+                  "overallRank": 4,
+                  "supportedRank": 4
+                },
+                {
+                  "id": "WU",
+                  "name": "Azorius (WU)",
+                  "wins": 325,
+                  "games": 560,
+                  "winRate": 58.04,
+                  "supported": true,
+                  "overallRank": 5,
+                  "supportedRank": 5
+                },
+                {
+                  "id": "GW",
+                  "name": "Selesnya (GW)",
+                  "wins": 594,
+                  "games": 1034,
+                  "winRate": 57.45,
+                  "supported": true,
+                  "overallRank": 6,
+                  "supportedRank": 6
+                },
+                {
+                  "id": "UR",
+                  "name": "Izzet (UR)",
+                  "wins": 342,
+                  "games": 599,
+                  "winRate": 57.1,
+                  "supported": true,
+                  "overallRank": 7,
+                  "supportedRank": 7
+                },
+                {
+                  "id": "GU",
+                  "name": "Simic (GU)",
+                  "wins": 240,
+                  "games": 425,
+                  "winRate": 56.47,
+                  "supported": true,
+                  "overallRank": 8,
+                  "supportedRank": 8
+                },
+                {
+                  "id": "WB",
+                  "name": "Orzhov (WB)",
+                  "wins": 1488,
+                  "games": 2704,
+                  "winRate": 55.03,
+                  "supported": true,
+                  "overallRank": 9,
+                  "supportedRank": 9
+                },
+                {
+                  "id": "UB",
+                  "name": "Dimir (UB)",
+                  "wins": 599,
+                  "games": 1127,
+                  "winRate": 53.15,
+                  "supported": true,
+                  "overallRank": 10,
+                  "supportedRank": 10
+                }
+              ]
             }
           }
         },
@@ -41663,16 +41881,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Hemmer, Fixing What Is Broken",
                 "image": "assets/cards/trk/f3e730d7-3fd1-4bd2-a35b-6fb85bfd3c65.jpg",
                 "trainingImage": "assets/cards-large/trk/f3e730d7-3fd1-4bd2-a35b-6fb85bfd3c65.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 177,
+                "tier": "C-"
               },
               {
                 "cardId": "3df582e4-3bfb-4413-9b39-898f33a5c1fd",
                 "name": "Constable Odo",
                 "image": "assets/cards/trk/3df582e4-3bfb-4413-9b39-898f33a5c1fd.jpg",
                 "trainingImage": "assets/cards-large/trk/3df582e4-3bfb-4413-9b39-898f33a5c1fd.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 101,
+                "tier": "C+"
               }
             ],
             "formatNotes": {
@@ -41700,16 +41918,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Seven of Nine",
                 "image": "assets/cards/trk/6204cfdb-6fb4-4030-96b6-9306c8266bcf.jpg",
                 "trainingImage": "assets/cards-large/trk/6204cfdb-6fb4-4030-96b6-9306c8266bcf.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 284,
+                "tier": "D-"
               },
               {
                 "cardId": "62afa55d-d4ba-48d5-9991-0f8408f9c92c",
                 "name": "Lore, Positronic Provocateur",
                 "image": "assets/cards/trk/62afa55d-d4ba-48d5-9991-0f8408f9c92c.jpg",
                 "trainingImage": "assets/cards-large/trk/62afa55d-d4ba-48d5-9991-0f8408f9c92c.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 259,
+                "tier": "D"
               }
             ],
             "formatNotes": {
@@ -41737,16 +41955,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "L'Rell, Fierce Visionary",
                 "image": "assets/cards/trk/7b06bbb9-7c6d-4889-b55a-1de77c27fd18.jpg",
                 "trainingImage": "assets/cards-large/trk/7b06bbb9-7c6d-4889-b55a-1de77c27fd18.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 41,
+                "tier": "B"
               },
               {
                 "cardId": "7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb",
                 "name": "The Duras Sisters",
                 "image": "assets/cards/trk/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg",
                 "trainingImage": "assets/cards-large/trk/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 26,
+                "tier": "A-"
               }
             ],
             "formatNotes": {
@@ -41774,16 +41992,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Dal R'El, Augment Orphan",
                 "image": "assets/cards/trk/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg",
                 "trainingImage": "assets/cards-large/trk/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 35,
+                "tier": "B+"
               },
               {
                 "cardId": "6b2e52e2-5cb9-4360-92d6-5c0d9e435d09",
                 "name": "Cleveland Booker, Empath",
                 "image": "assets/cards/trk/6b2e52e2-5cb9-4360-92d6-5c0d9e435d09.jpg",
                 "trainingImage": "assets/cards-large/trk/6b2e52e2-5cb9-4360-92d6-5c0d9e435d09.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 133,
+                "tier": "C"
               }
             ],
             "formatNotes": {
@@ -41811,16 +42029,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Phlox, Unorthodox Doctor",
                 "image": "assets/cards/trk/2695e76e-c27d-49fc-9ef2-d9eaff449f3d.jpg",
                 "trainingImage": "assets/cards-large/trk/2695e76e-c27d-49fc-9ef2-d9eaff449f3d.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 270,
+                "tier": "D"
               },
               {
                 "cardId": "8fbad0dd-5f74-40c0-9e3e-c06be8eabb14",
                 "name": "The Doctor, EMH",
                 "image": "assets/cards/trk/8fbad0dd-5f74-40c0-9e3e-c06be8eabb14.jpg",
                 "trainingImage": "assets/cards-large/trk/8fbad0dd-5f74-40c0-9e3e-c06be8eabb14.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 243,
+                "tier": "D"
               }
             ],
             "formatNotes": {
@@ -41848,16 +42066,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Locutus, the One Who Speaks",
                 "image": "assets/cards/trk/296f1127-14a0-42c4-9e4a-c0d929720748.jpg",
                 "trainingImage": "assets/cards-large/trk/296f1127-14a0-42c4-9e4a-c0d929720748.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 95,
+                "tier": "C+"
               },
               {
                 "cardId": "93f616fe-6906-4e5d-b9fe-b432cccdb0ec",
                 "name": "Zero, Incorporeal Sensate",
                 "image": "assets/cards/trk/93f616fe-6906-4e5d-b9fe-b432cccdb0ec.jpg",
                 "trainingImage": "assets/cards-large/trk/93f616fe-6906-4e5d-b9fe-b432cccdb0ec.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 139,
+                "tier": "C"
               }
             ],
             "formatNotes": {
@@ -41885,16 +42103,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Spock, Always Your Friend",
                 "image": "assets/cards/trk/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg",
                 "trainingImage": "assets/cards-large/trk/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 54,
+                "tier": "B"
               },
               {
                 "cardId": "eede6822-c8bc-4344-81a9-bc608245d5b6",
                 "name": "Gray and Adira, Forever Joined",
                 "image": "assets/cards/trk/eede6822-c8bc-4344-81a9-bc608245d5b6.jpg",
                 "trainingImage": "assets/cards-large/trk/eede6822-c8bc-4344-81a9-bc608245d5b6.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 231,
+                "tier": "D+"
               }
             ],
             "formatNotes": {
@@ -41922,16 +42140,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Vash, Freelance Archaeologist",
                 "image": "assets/cards/trk/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg",
                 "trainingImage": "assets/cards-large/trk/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 33,
+                "tier": "B+"
               },
               {
                 "cardId": "b64dd792-7dc7-4d22-9776-9b9e25e1173d",
                 "name": "Daniels, Temporal Agent",
                 "image": "assets/cards/trk/b64dd792-7dc7-4d22-9776-9b9e25e1173d.jpg",
                 "trainingImage": "assets/cards-large/trk/b64dd792-7dc7-4d22-9776-9b9e25e1173d.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 155,
+                "tier": "C"
               }
             ],
             "formatNotes": {
@@ -41959,16 +42177,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "Kirk, Commanding Officer",
                 "image": "assets/cards/trk/245d0430-0967-44f1-8c59-985104a8db30.jpg",
                 "trainingImage": "assets/cards-large/trk/245d0430-0967-44f1-8c59-985104a8db30.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 169,
+                "tier": "C"
               },
               {
                 "cardId": "b2d1955f-e834-4157-a139-9b6ec94bcd2a",
                 "name": "Worf, Honor-Bound Warrior",
                 "image": "assets/cards/trk/b2d1955f-e834-4157-a139-9b6ec94bcd2a.jpg",
                 "trainingImage": "assets/cards-large/trk/b2d1955f-e834-4157-a139-9b6ec94bcd2a.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 202,
+                "tier": "D+"
               }
             ],
             "formatNotes": {
@@ -41996,16 +42214,16 @@ window.LIMITED_PREP_DATA = {
                 "name": "The Traveler",
                 "image": "assets/cards/trk/171932ba-26da-48e9-b8a2-c71aafe5c6a6.jpg",
                 "trainingImage": "assets/cards-large/trk/171932ba-26da-48e9-b8a2-c71aafe5c6a6.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 22,
+                "tier": "A-"
               },
               {
                 "cardId": "206239ca-341a-4f07-8149-a24ccf20ee45",
                 "name": "D'Vana Tendi, Optimistic Ensign",
                 "image": "assets/cards/trk/206239ca-341a-4f07-8149-a24ccf20ee45.jpg",
                 "trainingImage": "assets/cards-large/trk/206239ca-341a-4f07-8149-a24ccf20ee45.jpg",
-                "rank": null,
-                "tier": null
+                "rank": 127,
+                "tier": "C+"
               }
             ],
             "formatNotes": {
@@ -42014,14 +42232,14 @@ window.LIMITED_PREP_DATA = {
             }
           }
         ],
-        "authoredAt": "2026-10-31"
+        "authoredAt": "2026-11-30"
       },
       "earlyDraftSignals": null,
       "prep": {
         "version": 1,
         "set": "TRK",
         "status": "published",
-        "authoredAt": "2026-10-31",
+        "authoredAt": "2026-11-30",
         "publishedAt": "2026-10-31",
         "assessment": "Editorial preparation based on the official rules and card file. Card selections explain roles and requirements; they are not ratings or observed results.",
         "sources": [
@@ -42073,7 +42291,7 @@ window.LIMITED_PREP_DATA = {
             ]
           },
           "draft": {
-            "intro": "Use the official colour-pair plans to recognise how cards fit together. Build early plays and interaction while reading which useful cards reach you. No observed archetype ranking or card tiers are available in this guide yet.",
+            "intro": "Use the colour-pair plans to see which cards fit together. Compare published Arena tiers in All cards and colour-pair results in Archetypes. During the draft, watch which enablers, early plays and removal reach you.",
             "steps": [
               {
                 "title": "Start with useful cards",
@@ -42643,9 +42861,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/2/02080f42-863a-471b-992b-67e35ef1b7b7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/2/02080f42-863a-471b-992b-67e35ef1b7b7.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/1/70000-light-years-from-home?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 257,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12698,
+            "inHandWins": 6490,
+            "inHandWinRate": 51.1,
+            "openingHandGames": 5162,
+            "openingHandWinRate": 47.7
+          }
         },
         {
           "id": "fc386662-0fe3-432f-85a8-9a06e1274245",
@@ -42670,9 +42895,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/c/fc386662-0fe3-432f-85a8-9a06e1274245.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/c/fc386662-0fe3-432f-85a8-9a06e1274245.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/2/andromedan-automatons?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 166,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 8946,
+            "inHandWins": 4791,
+            "inHandWinRate": 53.6,
+            "openingHandGames": 4590,
+            "openingHandWinRate": 53.3
+          }
         },
         {
           "id": "63918e59-0c03-4d98-9216-e58ee157b7ea",
@@ -42697,9 +42929,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/3/63918e59-0c03-4d98-9216-e58ee157b7ea.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/3/63918e59-0c03-4d98-9216-e58ee157b7ea.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/3/antagonist-incorporator?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 29,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 5752,
+            "inHandWins": 3356,
+            "inHandWinRate": 58.3,
+            "openingHandGames": 2339,
+            "openingHandWinRate": 60.7
+          }
         },
         {
           "id": "a4d339a5-198c-49bd-845e-2632476746e0",
@@ -42724,9 +42963,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/4/a4d339a5-198c-49bd-845e-2632476746e0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/4/a4d339a5-198c-49bd-845e-2632476746e0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/4/assembly-specialist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 141,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 11344,
+            "inHandWins": 6156,
+            "inHandWinRate": 54.3,
+            "openingHandGames": 4988,
+            "openingHandWinRate": 55.2
+          }
         },
         {
           "id": "a6bf1525-2212-46d0-ad4d-1dbaa2e3b3cd",
@@ -42753,9 +42999,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/6/a6bf1525-2212-46d0-ad4d-1dbaa2e3b3cd.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/6/a6bf1525-2212-46d0-ad4d-1dbaa2e3b3cd.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/5/brad-boimler-eager-ensign?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 105,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 12250,
+            "inHandWins": 6770,
+            "inHandWinRate": 55.3,
+            "openingHandGames": 5309,
+            "openingHandWinRate": 56.2
+          }
         },
         {
           "id": "51338fb2-13a3-41b8-981f-05fa35e87e2e",
@@ -42784,9 +43037,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/1/51338fb2-13a3-41b8-981f-05fa35e87e2e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/1/51338fb2-13a3-41b8-981f-05fa35e87e2e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/6/captain-benjamin-sisko?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 256,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3179,
+            "inHandWins": 1627,
+            "inHandWinRate": 51.2,
+            "openingHandGames": 1284,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "b7114271-eb05-41e2-ad96-a34f53492312",
@@ -42811,9 +43071,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/7/b7114271-eb05-41e2-ad96-a34f53492312.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/7/b7114271-eb05-41e2-ad96-a34f53492312.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/7/captain-jean-luc-picard?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 2,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3369,
+            "inHandWins": 2183,
+            "inHandWinRate": 64.8,
+            "openingHandGames": 1377,
+            "openingHandWinRate": 65.4
+          }
         },
         {
           "id": "9f1f789b-5c08-4a4d-b3a3-4d51ad9f1a4d",
@@ -42838,9 +43105,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/f/9f1f789b-5c08-4a4d-b3a3-4d51ad9f1a4d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/f/9f1f789b-5c08-4a4d-b3a3-4d51ad9f1a4d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/8/command-decision?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 220,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 26920,
+            "inHandWins": 14093,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 11540,
+            "openingHandWinRate": 49.7
+          }
         },
         {
           "id": "853bf74d-0b61-43df-9018-0b40b624a9d1",
@@ -42865,9 +43139,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/5/853bf74d-0b61-43df-9018-0b40b624a9d1.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/5/853bf74d-0b61-43df-9018-0b40b624a9d1.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/9/command-subadjunct?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 76,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 9661,
+            "inHandWins": 5406,
+            "inHandWinRate": 56,
+            "openingHandGames": 4195,
+            "openingHandWinRate": 59.6
+          }
         },
         {
           "id": "f91755d7-6fb9-4caf-b4b4-f21ed5572d52",
@@ -42892,9 +43173,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/9/f91755d7-6fb9-4caf-b4b4-f21ed5572d52.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/9/f91755d7-6fb9-4caf-b4b4-f21ed5572d52.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/10/conquest-mission?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 206,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 7343,
+            "inHandWins": 3857,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 3197,
+            "openingHandWinRate": 54.9
+          }
         },
         {
           "id": "1a027761-84e7-4cbf-a629-ae9bd3d8467b",
@@ -42919,9 +43207,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/a/1a027761-84e7-4cbf-a629-ae9bd3d8467b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/a/1a027761-84e7-4cbf-a629-ae9bd3d8467b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/11/deanna-troi-psychic-counsel?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 64,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6238,
+            "inHandWins": 3514,
+            "inHandWinRate": 56.3,
+            "openingHandGames": 2629,
+            "openingHandWinRate": 59.3
+          }
         },
         {
           "id": "fca1528c-84cc-42d2-99ae-9f10f0e28743",
@@ -42948,9 +43243,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/c/fca1528c-84cc-42d2-99ae-9f10f0e28743.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/c/fca1528c-84cc-42d2-99ae-9f10f0e28743.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/12/dot-7-repair-squad?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 208,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 9212,
+            "inHandWins": 4836,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 3753,
+            "openingHandWinRate": 50.9
+          }
         },
         {
           "id": "ef9c5790-d909-4271-90bd-5fa4816ddd6b",
@@ -42975,9 +43277,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/f/ef9c5790-d909-4271-90bd-5fa4816ddd6b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/f/ef9c5790-d909-4271-90bd-5fa4816ddd6b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/13/dr-beverly-crusher?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 286,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 926,
+            "inHandWins": 458,
+            "inHandWinRate": 49.5,
+            "openingHandGames": 366,
+            "openingHandWinRate": 45.6
+          }
         },
         {
           "id": "b300d814-cf74-44ba-b253-ec179ec54a20",
@@ -43004,9 +43313,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/3/b300d814-cf74-44ba-b253-ec179ec54a20.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/3/b300d814-cf74-44ba-b253-ec179ec54a20.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/14/dr-mccoy-surly-surgeon?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 267,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12331,
+            "inHandWins": 6247,
+            "inHandWinRate": 50.7,
+            "openingHandGames": 4905,
+            "openingHandWinRate": 47.9
+          }
         },
         {
           "id": "dda6f965-cbdf-4dbc-b0b1-00c27e32f5f2",
@@ -43031,9 +43347,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/d/dda6f965-cbdf-4dbc-b0b1-00c27e32f5f2.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/d/dda6f965-cbdf-4dbc-b0b1-00c27e32f5f2.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/15/emergency-medical-hologram?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 223,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 15246,
+            "inHandWins": 7975,
+            "inHandWinRate": 52.3,
+            "openingHandGames": 6817,
+            "openingHandWinRate": 52.5
+          }
         },
         {
           "id": "31b5780c-8c5f-4836-8848-1eea1d416a93",
@@ -43060,9 +43383,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/1/31b5780c-8c5f-4836-8848-1eea1d416a93.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/1/31b5780c-8c5f-4836-8848-1eea1d416a93.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/16/excalbian-gamemaster?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 3,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3479,
+            "inHandWins": 2250,
+            "inHandWinRate": 64.7,
+            "openingHandGames": 1220,
+            "openingHandWinRate": 60.7
+          }
         },
         {
           "id": "b312dacd-b87f-44c1-a804-bee221e70f52",
@@ -43089,9 +43419,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/3/b312dacd-b87f-44c1-a804-bee221e70f52.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/3/b312dacd-b87f-44c1-a804-bee221e70f52.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/17/federation-field-medic?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 253,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 9254,
+            "inHandWins": 4748,
+            "inHandWinRate": 51.3,
+            "openingHandGames": 3972,
+            "openingHandWinRate": 50.8
+          }
         },
         {
           "id": "5626c58f-9245-437a-9844-b023320cf709",
@@ -43118,7 +43455,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/trk/18/federation-resupply?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 469,
+            "inHandWins": 255,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 199,
+            "openingHandWinRate": 52.3
+          }
         },
         {
           "id": "6711e910-e5a8-4602-9559-de5374bffff2",
@@ -43148,9 +43492,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/7/6711e910-e5a8-4602-9559-de5374bffff2.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/7/6711e910-e5a8-4602-9559-de5374bffff2.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/19/free-borg-revolutionaries?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 232,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 24302,
+            "inHandWins": 12654,
+            "inHandWinRate": 52.1,
+            "openingHandGames": 10204,
+            "openingHandWinRate": 50.7
+          }
         },
         {
           "id": "99830058-c97a-4326-8c2f-8658cf8a1561",
@@ -43177,9 +43528,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/9/99830058-c97a-4326-8c2f-8658cf8a1561.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/9/99830058-c97a-4326-8c2f-8658cf8a1561.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/20/ghost-of-illyria?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 126,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 14351,
+            "inHandWins": 7847,
+            "inHandWinRate": 54.7,
+            "openingHandGames": 5842,
+            "openingHandWinRate": 52
+          }
         },
         {
           "id": "02d29047-a7b8-43fb-8b90-b35ba34da5f9",
@@ -43204,9 +43562,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/2/02d29047-a7b8-43fb-8b90-b35ba34da5f9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/2/02d29047-a7b8-43fb-8b90-b35ba34da5f9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/21/hologram-janeway?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 71,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 18180,
+            "inHandWins": 10197,
+            "inHandWinRate": 56.1,
+            "openingHandGames": 7540,
+            "openingHandWinRate": 55.8
+          }
         },
         {
           "id": "0faeffee-bb07-4b9d-8cdd-e9731bbd2396",
@@ -43233,9 +43598,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/f/0faeffee-bb07-4b9d-8cdd-e9731bbd2396.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/f/0faeffee-bb07-4b9d-8cdd-e9731bbd2396.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/22/malfunctioning-holodeck?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 122,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 39452,
+            "inHandWins": 21605,
+            "inHandWinRate": 54.8,
+            "openingHandGames": 16588,
+            "openingHandWinRate": 52.4
+          }
         },
         {
           "id": "e9e6b01d-7eb5-4632-9d51-0012b58006da",
@@ -43262,9 +43634,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/9/e9e6b01d-7eb5-4632-9d51-0012b58006da.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/9/e9e6b01d-7eb5-4632-9d51-0012b58006da.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/23/the-measure-of-a-man?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 276,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3933,
+            "inHandWins": 1980,
+            "inHandWinRate": 50.3,
+            "openingHandGames": 1590,
+            "openingHandWinRate": 47.2
+          }
         },
         {
           "id": "e4f041b3-e785-45ba-9a7e-33878614d3b0",
@@ -43289,9 +43668,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/4/e4f041b3-e785-45ba-9a7e-33878614d3b0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/4/e4f041b3-e785-45ba-9a7e-33878614d3b0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/24/miles-obrien-transporter-ops?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 196,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5448,
+            "inHandWins": 2877,
+            "inHandWinRate": 52.8,
+            "openingHandGames": 2144,
+            "openingHandWinRate": 51.5
+          }
         },
         {
           "id": "c779279f-681b-4107-b62c-5202c544d3e8",
@@ -43316,9 +43702,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/7/c779279f-681b-4107-b62c-5202c544d3e8.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/7/c779279f-681b-4107-b62c-5202c544d3e8.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/25/the-needs-of-the-many?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 307,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 844,
+            "inHandWins": 387,
+            "inHandWinRate": 45.9,
+            "openingHandGames": 346,
+            "openingHandWinRate": 39.6
+          }
         },
         {
           "id": "7efe3788-ecf7-4b56-8970-bc324092941c",
@@ -43345,9 +43738,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/e/7efe3788-ecf7-4b56-8970-bc324092941c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/e/7efe3788-ecf7-4b56-8970-bc324092941c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/26/oberth-class-starship?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 185,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 31081,
+            "inHandWins": 16528,
+            "inHandWinRate": 53.2,
+            "openingHandGames": 13465,
+            "openingHandWinRate": 54.1
+          }
         },
         {
           "id": "9dd522dd-a894-496e-9d31-68583dba7ecc",
@@ -43372,9 +43772,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/d/9dd522dd-a894-496e-9d31-68583dba7ecc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/d/9dd522dd-a894-496e-9d31-68583dba7ecc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/27/peace-in-our-time?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 304,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 868,
+            "inHandWins": 407,
+            "inHandWinRate": 46.9,
+            "openingHandGames": 322,
+            "openingHandWinRate": 43.2
+          }
         },
         {
           "id": "477a6a46-7fda-4666-87d9-a35c953dd94d",
@@ -43399,9 +43806,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/7/477a6a46-7fda-4666-87d9-a35c953dd94d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/7/477a6a46-7fda-4666-87d9-a35c953dd94d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/28/pet-sehlat?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 252,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 10917,
+            "inHandWins": 5602,
+            "inHandWinRate": 51.3,
+            "openingHandGames": 4802,
+            "openingHandWinRate": 51
+          }
         },
         {
           "id": "f9fa20c5-f241-4da2-9c99-c9b650095d74",
@@ -43426,9 +43840,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/9/f9fa20c5-f241-4da2-9c99-c9b650095d74.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/9/f9fa20c5-f241-4da2-9c99-c9b650095d74.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/29/picard-leading-by-example?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 236,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 17328,
+            "inHandWins": 8995,
+            "inHandWinRate": 51.9,
+            "openingHandGames": 7372,
+            "openingHandWinRate": 52.2
+          }
         },
         {
           "id": "b94a582c-11bb-4463-a826-bd0c79366752",
@@ -43453,9 +43874,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/9/b94a582c-11bb-4463-a826-bd0c79366752.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/9/b94a582c-11bb-4463-a826-bd0c79366752.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/30/primary-unimatrix-adjunct?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 17,
+          "tier": "A",
+          "band": "top",
+          "stats": {
+            "inHandGames": 5958,
+            "inHandWins": 3586,
+            "inHandWinRate": 60.2,
+            "openingHandGames": 2364,
+            "openingHandWinRate": 57.7
+          }
         },
         {
           "id": "215709a8-044f-4fdb-b3ca-bd5a394b2a0f",
@@ -43480,9 +43908,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/1/215709a8-044f-4fdb-b3ca-bd5a394b2a0f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/1/215709a8-044f-4fdb-b3ca-bd5a394b2a0f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/31/pure-energy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 298,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 10520,
+            "inHandWins": 5090,
+            "inHandWinRate": 48.4,
+            "openingHandGames": 4252,
+            "openingHandWinRate": 46.9
+          }
         },
         {
           "id": "16a4d8ed-a918-4dfe-9976-0b68adb26afa",
@@ -43507,9 +43942,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/6/16a4d8ed-a918-4dfe-9976-0b68adb26afa.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/6/16a4d8ed-a918-4dfe-9976-0b68adb26afa.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/32/rutherford-upgraded-ensign?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 121,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 12203,
+            "inHandWins": 6687,
+            "inHandWinRate": 54.8,
+            "openingHandGames": 5196,
+            "openingHandWinRate": 55.1
+          }
         },
         {
           "id": "3783c530-a2da-4dc1-811a-0a9a412c8e78",
@@ -43536,9 +43978,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/7/3783c530-a2da-4dc1-811a-0a9a412c8e78.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/7/3783c530-a2da-4dc1-811a-0a9a412c8e78.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/33/saavik-stoic-student?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 269,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4560,
+            "inHandWins": 2308,
+            "inHandWinRate": 50.6,
+            "openingHandGames": 1661,
+            "openingHandWinRate": 48.7
+          }
         },
         {
           "id": "54dbf416-973d-46c8-b9be-e863283d328b",
@@ -43566,9 +44015,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/4/54dbf416-973d-46c8-b9be-e863283d328b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/4/54dbf416-973d-46c8-b9be-e863283d328b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/34/set-phasers-to-?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 258,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 18947,
+            "inHandWins": 9683,
+            "inHandWinRate": 51.1,
+            "openingHandGames": 8034,
+            "openingHandWinRate": 49.8
+          }
         },
         {
           "id": "0b60c9af-8ea9-491d-a4a4-226a2143e7f3",
@@ -43593,9 +44049,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/b/0b60c9af-8ea9-491d-a4a4-226a2143e7f3.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/b/0b60c9af-8ea9-491d-a4a4-226a2143e7f3.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/35/shields-up!?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 217,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 20319,
+            "inHandWins": 10639,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 8363,
+            "openingHandWinRate": 51.1
+          }
         },
         {
           "id": "559f838a-24ac-4f18-8c40-23cfde6f65cc",
@@ -43620,9 +44083,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/5/559f838a-24ac-4f18-8c40-23cfde6f65cc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/5/559f838a-24ac-4f18-8c40-23cfde6f65cc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/36/shuttle-ace?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 182,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6154,
+            "inHandWins": 3277,
+            "inHandWinRate": 53.2,
+            "openingHandGames": 2449,
+            "openingHandWinRate": 49.6
+          }
         },
         {
           "id": "9b16f967-4bc5-4508-8433-b46323ce2e71",
@@ -43649,9 +44119,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/b/9b16f967-4bc5-4508-8433-b46323ce2e71.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/b/9b16f967-4bc5-4508-8433-b46323ce2e71.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/37/sulu-space-swashbuckler?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 183,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5415,
+            "inHandWins": 2883,
+            "inHandWinRate": 53.2,
+            "openingHandGames": 2300,
+            "openingHandWinRate": 55.3
+          }
         },
         {
           "id": "317704a8-a3c2-400c-bbe0-2cbc6fe10710",
@@ -43676,9 +44153,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/1/317704a8-a3c2-400c-bbe0-2cbc6fe10710.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/1/317704a8-a3c2-400c-bbe0-2cbc6fe10710.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/38/tactical-officer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 199,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 18818,
+            "inHandWins": 9927,
+            "inHandWinRate": 52.8,
+            "openingHandGames": 8888,
+            "openingHandWinRate": 53.4
+          }
         },
         {
           "id": "837d7cec-f3f8-4555-86f2-c5ea1849d7d1",
@@ -43706,9 +44190,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/3/837d7cec-f3f8-4555-86f2-c5ea1849d7d1.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/3/837d7cec-f3f8-4555-86f2-c5ea1849d7d1.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/39/test-of-conviction?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 300,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 11751,
+            "inHandWins": 5616,
+            "inHandWinRate": 47.8,
+            "openingHandGames": 4836,
+            "openingHandWinRate": 45.9
+          }
         },
         {
           "id": "8dd7e0c6-84f6-4570-af93-4c64e78c2868",
@@ -43733,9 +44224,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/d/8dd7e0c6-84f6-4570-af93-4c64e78c2868.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/d/8dd7e0c6-84f6-4570-af93-4c64e78c2868.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/40/theres-coffee-in-that-nebula?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 285,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4751,
+            "inHandWins": 2351,
+            "inHandWinRate": 49.5,
+            "openingHandGames": 1916,
+            "openingHandWinRate": 48.7
+          }
         },
         {
           "id": "0af3e535-83e6-422b-85c5-39d830cb072c",
@@ -43760,9 +44258,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/a/0af3e535-83e6-422b-85c5-39d830cb072c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/a/0af3e535-83e6-422b-85c5-39d830cb072c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/41/troubling-tribbles?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 308,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1146,
+            "inHandWins": 525,
+            "inHandWinRate": 45.8,
+            "openingHandGames": 446,
+            "openingHandWinRate": 46.6
+          }
         },
         {
           "id": "5585c90d-3fe7-41f4-9728-36b9410ecc53",
@@ -43787,9 +44292,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/5/5585c90d-3fe7-41f4-9728-36b9410ecc53.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/5/5585c90d-3fe7-41f4-9728-36b9410ecc53.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/42/una-chin-riley-number-one?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 115,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7245,
+            "inHandWins": 3979,
+            "inHandWinRate": 54.9,
+            "openingHandGames": 2880,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "99429015-6e5d-4ecf-aaf7-eba181bcffc7",
@@ -43817,9 +44329,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/9/99429015-6e5d-4ecf-aaf7-eba181bcffc7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/9/99429015-6e5d-4ecf-aaf7-eba181bcffc7.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/43/uss-enterprise-a-free-spirit?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 1,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3398,
+            "inHandWins": 2297,
+            "inHandWinRate": 67.6,
+            "openingHandGames": 1218,
+            "openingHandWinRate": 66.3
+          }
         },
         {
           "id": "de62b452-3780-4eeb-8163-f44176495615",
@@ -43846,9 +44365,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/e/de62b452-3780-4eeb-8163-f44176495615.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/e/de62b452-3780-4eeb-8163-f44176495615.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/44/uss-excelsior-cutting-edge?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 146,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 10524,
+            "inHandWins": 5685,
+            "inHandWinRate": 54,
+            "openingHandGames": 4108,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "6f4b2476-8f93-4d4e-b664-233e82fcf212",
@@ -43873,9 +44399,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/f/6f4b2476-8f93-4d4e-b664-233e82fcf212.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/f/6f4b2476-8f93-4d4e-b664-233e82fcf212.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/45/vexing-drone?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 226,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 17001,
+            "inHandWins": 8880,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 7675,
+            "openingHandWinRate": 52.3
+          }
         },
         {
           "id": "93b458aa-a928-48ef-b685-1306cc65ad06",
@@ -43900,9 +44433,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/3/93b458aa-a928-48ef-b685-1306cc65ad06.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/46/anthropological-mission?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 313,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 6634,
+            "inHandWins": 2895,
+            "inHandWinRate": 43.6,
+            "openingHandGames": 2395,
+            "openingHandWinRate": 41.8
+          }
         },
         {
           "id": "ec6a1967-78fc-4ef4-9816-6d9a9dde61fb",
@@ -43931,9 +44471,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/c/ec6a1967-78fc-4ef4-9816-6d9a9dde61fb.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/c/ec6a1967-78fc-4ef4-9816-6d9a9dde61fb.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/47/the-caretaker?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 245,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 6653,
+            "inHandWins": 3435,
+            "inHandWinRate": 51.6,
+            "openingHandGames": 2222,
+            "openingHandWinRate": 48.1
+          }
         },
         {
           "id": "a8dc7ecd-e6f0-4050-9d5b-8436f60a1395",
@@ -43960,9 +44507,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/8/a8dc7ecd-e6f0-4050-9d5b-8436f60a1395.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/8/a8dc7ecd-e6f0-4050-9d5b-8436f60a1395.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/48/cetacean-ops?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 277,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 7480,
+            "inHandWins": 3764,
+            "inHandWinRate": 50.3,
+            "openingHandGames": 2642,
+            "openingHandWinRate": 48.7
+          }
         },
         {
           "id": "2d9fb7e7-582d-41e7-be9e-98372505ea44",
@@ -43989,9 +44543,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/49/cloak-and-phaser?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 27,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 17500,
+            "inHandWins": 10260,
+            "inHandWinRate": 58.6,
+            "openingHandGames": 6336,
+            "openingHandWinRate": 55.5
+          }
         },
         {
           "id": "959318c1-3f7e-4418-91ce-be529af27972",
@@ -44018,9 +44579,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/5/959318c1-3f7e-4418-91ce-be529af27972.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/5/959318c1-3f7e-4418-91ce-be529af27972.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/50/cloistered-telepath?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 216,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 13359,
+            "inHandWins": 6997,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 5415,
+            "openingHandWinRate": 51
+          }
         },
         {
           "id": "4e8f75b8-cca7-4ed3-90db-bcac02e74611",
@@ -44048,9 +44616,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/e/4e8f75b8-cca7-4ed3-90db-bcac02e74611.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/e/4e8f75b8-cca7-4ed3-90db-bcac02e74611.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/51/consider-the-prime-directive?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 128,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 32718,
+            "inHandWins": 17861,
+            "inHandWinRate": 54.6,
+            "openingHandGames": 12630,
+            "openingHandWinRate": 51.3
+          }
         },
         {
           "id": "96b7e757-c64d-48c8-bd9c-caad5f3c78fb",
@@ -44075,9 +44650,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/6/96b7e757-c64d-48c8-bd9c-caad5f3c78fb.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/6/96b7e757-c64d-48c8-bd9c-caad5f3c78fb.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/52/data-new-life?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 140,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 14935,
+            "inHandWins": 8109,
+            "inHandWinRate": 54.3,
+            "openingHandGames": 5793,
+            "openingHandWinRate": 56.1
+          }
         },
         {
           "id": "15ffeda3-28ac-4adf-9844-d7b051aae227",
@@ -44104,9 +44686,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/5/15ffeda3-28ac-4adf-9844-d7b051aae227.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/5/15ffeda3-28ac-4adf-9844-d7b051aae227.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/53/deep-space-scan?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 174,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 1383,
+            "inHandWins": 739,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 483,
+            "openingHandWinRate": 45.5
+          }
         },
         {
           "id": "207c4369-220a-4eff-81dc-65872d6fc264",
@@ -44131,9 +44720,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/0/207c4369-220a-4eff-81dc-65872d6fc264.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/0/207c4369-220a-4eff-81dc-65872d6fc264.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/54/dominion-saboteur?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 242,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 5854,
+            "inHandWins": 3028,
+            "inHandWinRate": 51.7,
+            "openingHandGames": 1976,
+            "openingHandWinRate": 48.1
+          }
         },
         {
           "id": "53943948-8f24-495a-b6eb-e788fa169fcd",
@@ -44160,9 +44756,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/3/53943948-8f24-495a-b6eb-e788fa169fcd.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/3/53943948-8f24-495a-b6eb-e788fa169fcd.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/55/emergency-holographic-crew?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 263,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 9595,
+            "inHandWins": 4873,
+            "inHandWinRate": 50.8,
+            "openingHandGames": 3437,
+            "openingHandWinRate": 46.7
+          }
         },
         {
           "id": "24e72db3-a8d9-4553-92fe-ba6e40c4f62e",
@@ -44187,9 +44790,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/4/24e72db3-a8d9-4553-92fe-ba6e40c4f62e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/4/24e72db3-a8d9-4553-92fe-ba6e40c4f62e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/56/energize?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 147,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 14520,
+            "inHandWins": 7837,
+            "inHandWinRate": 54,
+            "openingHandGames": 5037,
+            "openingHandWinRate": 49.1
+          }
         },
         {
           "id": "a441c12e-1a2f-4b04-83dd-407bf6040efe",
@@ -44216,9 +44826,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/4/a441c12e-1a2f-4b04-83dd-407bf6040efe.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/4/a441c12e-1a2f-4b04-83dd-407bf6040efe.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/57/ensign-pavel-chekov?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 130,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 14071,
+            "inHandWins": 7668,
+            "inHandWinRate": 54.5,
+            "openingHandGames": 5146,
+            "openingHandWinRate": 49.9
+          }
         },
         {
           "id": "385638fe-cafb-4541-ba37-19bc57520c48",
@@ -44245,9 +44862,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/8/385638fe-cafb-4541-ba37-19bc57520c48.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/8/385638fe-cafb-4541-ba37-19bc57520c48.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/58/enterprise-nx-01?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 159,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5140,
+            "inHandWins": 2762,
+            "inHandWinRate": 53.7,
+            "openingHandGames": 1777,
+            "openingHandWinRate": 47.6
+          }
         },
         {
           "id": "f988ba84-fc78-41a2-b2f2-eebf78cee591",
@@ -44275,9 +44899,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/9/f988ba84-fc78-41a2-b2f2-eebf78cee591.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/9/f988ba84-fc78-41a2-b2f2-eebf78cee591.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/59/federation-probe?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 200,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 20465,
+            "inHandWins": 10786,
+            "inHandWinRate": 52.7,
+            "openingHandGames": 8506,
+            "openingHandWinRate": 51.6
+          }
         },
         {
           "id": "86b790e6-3c99-4a95-8327-eb90ed9380f2",
@@ -44302,9 +44933,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/6/86b790e6-3c99-4a95-8327-eb90ed9380f2.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/6/86b790e6-3c99-4a95-8327-eb90ed9380f2.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/60/guidance-failure?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 157,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 30674,
+            "inHandWins": 16487,
+            "inHandWinRate": 53.7,
+            "openingHandGames": 11363,
+            "openingHandWinRate": 50.3
+          }
         },
         {
           "id": "a82f5db5-787e-4e4a-ab3c-4a488c6f4990",
@@ -44329,9 +44967,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/8/a82f5db5-787e-4e4a-ab3c-4a488c6f4990.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/8/a82f5db5-787e-4e4a-ab3c-4a488c6f4990.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/61/gwyndala-the-progeny?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 228,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4712,
+            "inHandWins": 2458,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 1798,
+            "openingHandWinRate": 52.1
+          }
         },
         {
           "id": "11c94c5f-abf4-429e-8703-c5db9abd79bf",
@@ -44358,9 +45003,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/1/11c94c5f-abf4-429e-8703-c5db9abd79bf.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/1/11c94c5f-abf4-429e-8703-c5db9abd79bf.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/62/highly-illogical?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 271,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 6235,
+            "inHandWins": 3146,
+            "inHandWinRate": 50.5,
+            "openingHandGames": 2320,
+            "openingHandWinRate": 48.2
+          }
         },
         {
           "id": "d75f0991-39a3-474e-8c01-9b3363c41a9f",
@@ -44387,9 +45039,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/7/d75f0991-39a3-474e-8c01-9b3363c41a9f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/7/d75f0991-39a3-474e-8c01-9b3363c41a9f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/63/hms-bounty-unlikely-timeship?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 247,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 2565,
+            "inHandWins": 1320,
+            "inHandWinRate": 51.5,
+            "openingHandGames": 844,
+            "openingHandWinRate": 49.5
+          }
         },
         {
           "id": "24589f4d-c530-4f6a-b2d0-450ef70fca71",
@@ -44414,9 +45073,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/4/24589f4d-c530-4f6a-b2d0-450ef70fca71.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/4/24589f4d-c530-4f6a-b2d0-450ef70fca71.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/64/hoshi-sato-exolinguist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 171,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15069,
+            "inHandWins": 8063,
+            "inHandWinRate": 53.5,
+            "openingHandGames": 5266,
+            "openingHandWinRate": 49
+          }
         },
         {
           "id": "605263f0-08b6-4cc7-aba7-eb49850f8832",
@@ -44448,9 +45114,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/0/605263f0-08b6-4cc7-aba7-eb49850f8832.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/0/605263f0-08b6-4cc7-aba7-eb49850f8832.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/65/humpback-whales?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 244,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 28904,
+            "inHandWins": 14938,
+            "inHandWinRate": 51.7,
+            "openingHandGames": 10909,
+            "openingHandWinRate": 48.6
+          }
         },
         {
           "id": "4b7d505f-2a6b-4525-87c7-19e06d49c9df",
@@ -44475,9 +45148,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/b/4b7d505f-2a6b-4525-87c7-19e06d49c9df.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/b/4b7d505f-2a6b-4525-87c7-19e06d49c9df.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/66/interstellar-effigy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 62,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 42449,
+            "inHandWins": 23919,
+            "inHandWinRate": 56.3,
+            "openingHandGames": 15849,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "6dc34d44-397a-4dda-a8e3-0c2ff7da110f",
@@ -44505,9 +45185,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/d/6dc34d44-397a-4dda-a8e3-0c2ff7da110f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/d/6dc34d44-397a-4dda-a8e3-0c2ff7da110f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/67/jett-reno-problem-solver?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 186,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5740,
+            "inHandWins": 3052,
+            "inHandWinRate": 53.2,
+            "openingHandGames": 2263,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "c7fb72cc-1bc6-4774-9798-44824de46c72",
@@ -44537,9 +45224,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/7/c7fb72cc-1bc6-4774-9798-44824de46c72.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/7/c7fb72cc-1bc6-4774-9798-44824de46c72.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/68/kobayashi-maru-scenario?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 234,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 592,
+            "inHandWins": 308,
+            "inHandWinRate": 52,
+            "openingHandGames": 200,
+            "openingHandWinRate": 47
+          }
         },
         {
           "id": "c6d5da51-6c74-4dd5-a532-cf4c2a7b601c",
@@ -44564,9 +45258,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/6/c6d5da51-6c74-4dd5-a532-cf4c2a7b601c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/6/c6d5da51-6c74-4dd5-a532-cf4c2a7b601c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/69/lieutenant-commander-data?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 111,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 3346,
+            "inHandWins": 1841,
+            "inHandWinRate": 55,
+            "openingHandGames": 1278,
+            "openingHandWinRate": 54.4
+          }
         },
         {
           "id": "3a558d82-7efd-49b3-9f7b-ace639b44a35",
@@ -44591,9 +45292,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/a/3a558d82-7efd-49b3-9f7b-ace639b44a35.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/a/3a558d82-7efd-49b3-9f7b-ace639b44a35.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/70/lt-cmdr-geordi-la-forge?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 265,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 896,
+            "inHandWins": 455,
+            "inHandWinRate": 50.8,
+            "openingHandGames": 308,
+            "openingHandWinRate": 43.8
+          }
         },
         {
           "id": "7149df19-4833-47ca-8add-b897f55b930c",
@@ -44618,9 +45326,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/1/7149df19-4833-47ca-8add-b897f55b930c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/1/7149df19-4833-47ca-8add-b897f55b930c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/71/make-it-so?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 167,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 38914,
+            "inHandWins": 20839,
+            "inHandWinRate": 53.6,
+            "openingHandGames": 15376,
+            "openingHandWinRate": 50.8
+          }
         },
         {
           "id": "0820a78e-e392-423c-9d62-ddfda5cb3f03",
@@ -44647,9 +45362,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/8/0820a78e-e392-423c-9d62-ddfda5cb3f03.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/8/0820a78e-e392-423c-9d62-ddfda5cb3f03.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/72/marooned?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 225,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 39923,
+            "inHandWins": 20859,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 15965,
+            "openingHandWinRate": 48.8
+          }
         },
         {
           "id": "873c9933-7939-4376-873c-6a5b3bbc98d4",
@@ -44678,9 +45400,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/7/873c9933-7939-4376-873c-6a5b3bbc98d4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/7/873c9933-7939-4376-873c-6a5b3bbc98d4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/73/melkotian-adjudicator?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 264,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 14313,
+            "inHandWins": 7269,
+            "inHandWinRate": 50.8,
+            "openingHandGames": 5890,
+            "openingHandWinRate": 48.6
+          }
         },
         {
           "id": "d19fc127-669e-4264-935a-e5991e6c0964",
@@ -44705,9 +45434,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/1/d19fc127-669e-4264-935a-e5991e6c0964.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/1/d19fc127-669e-4264-935a-e5991e6c0964.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/74/mr-spock-science-officer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 120,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 3147,
+            "inHandWins": 1725,
+            "inHandWinRate": 54.8,
+            "openingHandGames": 1115,
+            "openingHandWinRate": 54.9
+          }
         },
         {
           "id": "b04066ef-ad43-4b40-b4ae-5d94f154261f",
@@ -44735,9 +45471,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/0/b04066ef-ad43-4b40-b4ae-5d94f154261f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/0/b04066ef-ad43-4b40-b4ae-5d94f154261f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/75/nyota-uhura-communications?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 77,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7099,
+            "inHandWins": 3967,
+            "inHandWinRate": 55.9,
+            "openingHandGames": 2664,
+            "openingHandWinRate": 57
+          }
         },
         {
           "id": "8eeec269-13f0-4923-9f13-e995acd73e00",
@@ -44762,9 +45505,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/e/8eeec269-13f0-4923-9f13-e995acd73e00.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/e/8eeec269-13f0-4923-9f13-e995acd73e00.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/76/open-communications?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 230,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 27836,
+            "inHandWins": 14516,
+            "inHandWinRate": 52.1,
+            "openingHandGames": 10619,
+            "openingHandWinRate": 49.4
+          }
         },
         {
           "id": "6a461d90-6b7b-4777-958a-8a5d8365ad8c",
@@ -44792,9 +45542,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/a/6a461d90-6b7b-4777-958a-8a5d8365ad8c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/a/6a461d90-6b7b-4777-958a-8a5d8365ad8c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/77/romulan-bird-of-prey?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 227,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 7012,
+            "inHandWins": 3660,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 2617,
+            "openingHandWinRate": 52.8
+          }
         },
         {
           "id": "307c36ec-6fa1-4d4b-afcd-c3c83b876ee8",
@@ -44821,9 +45578,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/0/307c36ec-6fa1-4d4b-afcd-c3c83b876ee8.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/78/rules-of-acquisition?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 274,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1147,
+            "inHandWins": 578,
+            "inHandWinRate": 50.4,
+            "openingHandGames": 405,
+            "openingHandWinRate": 45.2
+          }
         },
         {
           "id": "42f77f9e-5e56-45ac-aa93-36353c92bca9",
@@ -44848,9 +45612,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/2/42f77f9e-5e56-45ac-aa93-36353c92bca9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/2/42f77f9e-5e56-45ac-aa93-36353c92bca9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/79/scotty-miracle-worker?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 168,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 3029,
+            "inHandWins": 1622,
+            "inHandWinRate": 53.5,
+            "openingHandGames": 1039,
+            "openingHandWinRate": 48
+          }
         },
         {
           "id": "ddc517bd-27e1-4688-8941-a41c312bd782",
@@ -44875,9 +45646,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/d/ddc517bd-27e1-4688-8941-a41c312bd782.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/d/ddc517bd-27e1-4688-8941-a41c312bd782.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/80/seven-of-nine-unassimilated?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 23,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3457,
+            "inHandWins": 2048,
+            "inHandWinRate": 59.2,
+            "openingHandGames": 1307,
+            "openingHandWinRate": 60.9
+          }
         },
         {
           "id": "16bc9660-2bef-4926-b0e6-f49b22817bea",
@@ -44904,9 +45682,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/6/16bc9660-2bef-4926-b0e6-f49b22817bea.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/6/16bc9660-2bef-4926-b0e6-f49b22817bea.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/81/starfleet-spanner-jockey?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 189,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 16759,
+            "inHandWins": 8882,
+            "inHandWinRate": 53,
+            "openingHandGames": 6810,
+            "openingHandWinRate": 53.1
+          }
         },
         {
           "id": "7d90016d-c2cb-457b-9d97-c3b9411c46e3",
@@ -44933,9 +45718,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/d/7d90016d-c2cb-457b-9d97-c3b9411c46e3.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/d/7d90016d-c2cb-457b-9d97-c3b9411c46e3.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/82/subcommander-tpol?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 55,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6858,
+            "inHandWins": 3890,
+            "inHandWinRate": 56.7,
+            "openingHandGames": 2503,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "7608943e-329e-41f9-b098-a0a94b01e6a1",
@@ -44962,9 +45754,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/6/7608943e-329e-41f9-b098-a0a94b01e6a1.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/6/7608943e-329e-41f9-b098-a0a94b01e6a1.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/83/suurok-class-science-vessel?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 164,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 23272,
+            "inHandWins": 12470,
+            "inHandWinRate": 53.6,
+            "openingHandGames": 8947,
+            "openingHandWinRate": 52.1
+          }
         },
         {
           "id": "cb204e41-06a9-4ad2-81f2-a4d62f771cfa",
@@ -44991,9 +45790,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/b/cb204e41-06a9-4ad2-81f2-a4d62f771cfa.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/b/cb204e41-06a9-4ad2-81f2-a4d62f771cfa.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/84/suus-mahna-practitioner?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 222,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 8915,
+            "inHandWins": 4667,
+            "inHandWinRate": 52.3,
+            "openingHandGames": 3230,
+            "openingHandWinRate": 48.4
+          }
         },
         {
           "id": "89e3ec23-e4dc-4d58-aeda-9f73ed4504a5",
@@ -45022,9 +45828,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/9/89e3ec23-e4dc-4d58-aeda-9f73ed4504a5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/9/89e3ec23-e4dc-4d58-aeda-9f73ed4504a5.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/85/test-of-priorities?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 251,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12308,
+            "inHandWins": 6316,
+            "inHandWinRate": 51.3,
+            "openingHandGames": 4601,
+            "openingHandWinRate": 47.5
+          }
         },
         {
           "id": "44280b43-b07e-43a4-9ae3-2eac0baeb918",
@@ -45049,9 +45862,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/4/44280b43-b07e-43a4-9ae3-2eac0baeb918.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/4/44280b43-b07e-43a4-9ae3-2eac0baeb918.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/86/those-old-scientists?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 248,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1955,
+            "inHandWins": 1005,
+            "inHandWinRate": 51.4,
+            "openingHandGames": 698,
+            "openingHandWinRate": 45
+          }
         },
         {
           "id": "b082d454-d331-4960-8120-754f107ffa42",
@@ -45078,9 +45898,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/0/b082d454-d331-4960-8120-754f107ffa42.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/0/b082d454-d331-4960-8120-754f107ffa42.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/87/vger-the-intruder?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 72,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 14670,
+            "inHandWins": 8219,
+            "inHandWinRate": 56,
+            "openingHandGames": 4878,
+            "openingHandWinRate": 51.8
+          }
         },
         {
           "id": "dd6c0c12-01b8-4f68-9401-7430a7f94bf7",
@@ -45105,9 +45932,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/d/dd6c0c12-01b8-4f68-9401-7430a7f94bf7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/d/dd6c0c12-01b8-4f68-9401-7430a7f94bf7.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/88/vulcan-mind-meld?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 306,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 649,
+            "inHandWins": 298,
+            "inHandWinRate": 45.9,
+            "openingHandGames": 255,
+            "openingHandWinRate": 41.2
+          }
         },
         {
           "id": "956eeb71-fd5f-4a26-aff6-77127c0ad4e7",
@@ -45134,9 +45968,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/5/956eeb71-fd5f-4a26-aff6-77127c0ad4e7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/5/956eeb71-fd5f-4a26-aff6-77127c0ad4e7.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/89/wesley-crusher-starfleet-cadet?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 100,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6970,
+            "inHandWins": 3860,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 2471,
+            "openingHandWinRate": 51.8
+          }
         },
         {
           "id": "43ce2e91-9dce-4e86-a4b8-8d21e4e368ea",
@@ -45161,9 +46002,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/3/43ce2e91-9dce-4e86-a4b8-8d21e4e368ea.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/3/43ce2e91-9dce-4e86-a4b8-8d21e4e368ea.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/90/zefram-cochrane-warp-pioneer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 235,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3546,
+            "inHandWins": 1841,
+            "inHandWinRate": 51.9,
+            "openingHandGames": 1379,
+            "openingHandWinRate": 52.1
+          }
         },
         {
           "id": "c3ba1e0d-5e3d-4fa7-9b58-5b90944b43c5",
@@ -45190,9 +46038,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/3/c3ba1e0d-5e3d-4fa7-9b58-5b90944b43c5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/3/c3ba1e0d-5e3d-4fa7-9b58-5b90944b43c5.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/91/armus-skin-of-evil?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 24,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 7160,
+            "inHandWins": 4227,
+            "inHandWinRate": 59,
+            "openingHandGames": 2619,
+            "openingHandWinRate": 55.8
+          }
         },
         {
           "id": "5ca2da7a-afbf-4b32-8ff6-ae899b9f70ad",
@@ -45217,9 +46072,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/c/5ca2da7a-afbf-4b32-8ff6-ae899b9f70ad.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/c/5ca2da7a-afbf-4b32-8ff6-ae899b9f70ad.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/92/assault-drone?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 213,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 18890,
+            "inHandWins": 9900,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 8136,
+            "openingHandWinRate": 51.3
+          }
         },
         {
           "id": "3deae89b-b207-487b-9e82-1fa7fcd7854b",
@@ -45246,9 +46108,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/d/3deae89b-b207-487b-9e82-1fa7fcd7854b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/d/3deae89b-b207-487b-9e82-1fa7fcd7854b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/93/automated-warfare-system?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 266,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 25407,
+            "inHandWins": 12880,
+            "inHandWinRate": 50.7,
+            "openingHandGames": 10932,
+            "openingHandWinRate": 49.1
+          }
         },
         {
           "id": "888e6e0f-43c3-4516-88ff-8a8d814478d4",
@@ -45275,9 +46144,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/8/888e6e0f-43c3-4516-88ff-8a8d814478d4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/8/888e6e0f-43c3-4516-88ff-8a8d814478d4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/94/batleth?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 211,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 17235,
+            "inHandWins": 9043,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 6861,
+            "openingHandWinRate": 51.3
+          }
         },
         {
           "id": "c567253e-a2ee-45de-b3c6-3aeafbf8237b",
@@ -45304,9 +46180,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/5/c567253e-a2ee-45de-b3c6-3aeafbf8237b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/5/c567253e-a2ee-45de-b3c6-3aeafbf8237b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/95/battle-scarred-survivalist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 173,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 19411,
+            "inHandWins": 10378,
+            "inHandWinRate": 53.5,
+            "openingHandGames": 9033,
+            "openingHandWinRate": 54.2
+          }
         },
         {
           "id": "c1855a4c-c7d1-407c-b134-4c43968cbdd3",
@@ -45333,9 +46216,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/1/c1855a4c-c7d1-407c-b134-4c43968cbdd3.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/1/c1855a4c-c7d1-407c-b134-4c43968cbdd3.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/96/blastoneuron?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 52,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 13999,
+            "inHandWins": 7947,
+            "inHandWinRate": 56.8,
+            "openingHandGames": 5366,
+            "openingHandWinRate": 52.3
+          }
         },
         {
           "id": "16281200-4660-4871-afd2-d4720e6a3197",
@@ -45360,9 +46250,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/6/16281200-4660-4871-afd2-d4720e6a3197.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/6/16281200-4660-4871-afd2-d4720e6a3197.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/97/chadich-investigator?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 61,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 16334,
+            "inHandWins": 9206,
+            "inHandWinRate": 56.4,
+            "openingHandGames": 6538,
+            "openingHandWinRate": 56.3
+          }
         },
         {
           "id": "92c19351-0592-4269-90f4-2475d5529400",
@@ -45387,9 +46284,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/2/92c19351-0592-4269-90f4-2475d5529400.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/2/92c19351-0592-4269-90f4-2475d5529400.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/98/collation-trimatrix?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 224,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4749,
+            "inHandWins": 2483,
+            "inHandWinRate": 52.3,
+            "openingHandGames": 1931,
+            "openingHandWinRate": 53.9
+          }
         },
         {
           "id": "65b74daa-4606-4118-9752-b0dcd7a3f486",
@@ -45414,9 +46318,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/5/65b74daa-4606-4118-9752-b0dcd7a3f486.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/5/65b74daa-4606-4118-9752-b0dcd7a3f486.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/99/collective-drone?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 283,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 10150,
+            "inHandWins": 5035,
+            "inHandWinRate": 49.6,
+            "openingHandGames": 4428,
+            "openingHandWinRate": 48.7
+          }
         },
         {
           "id": "7e60bd56-3da1-4211-b790-320471eef242",
@@ -45443,9 +46354,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/e/7e60bd56-3da1-4211-b790-320471eef242.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/e/7e60bd56-3da1-4211-b790-320471eef242.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/100/commander-raffi-musiker?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 192,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15127,
+            "inHandWins": 7999,
+            "inHandWinRate": 52.9,
+            "openingHandGames": 6038,
+            "openingHandWinRate": 50.5
+          }
         },
         {
           "id": "5075645d-ef69-4559-953e-c3140153bd75",
@@ -45470,9 +46388,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/0/5075645d-ef69-4559-953e-c3140153bd75.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/0/5075645d-ef69-4559-953e-c3140153bd75.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/101/dghor-bloodletter?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 58,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 17983,
+            "inHandWins": 10168,
+            "inHandWinRate": 56.5,
+            "openingHandGames": 7147,
+            "openingHandWinRate": 55.6
+          }
         },
         {
           "id": "408cb5dd-1a79-47a9-98ea-41f3f4502c5e",
@@ -45499,9 +46424,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/0/408cb5dd-1a79-47a9-98ea-41f3f4502c5e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/0/408cb5dd-1a79-47a9-98ea-41f3f4502c5e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/102/death-is-irrelevant?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 113,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 2105,
+            "inHandWins": 1158,
+            "inHandWinRate": 55,
+            "openingHandGames": 755,
+            "openingHandWinRate": 49.8
+          }
         },
         {
           "id": "3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76",
@@ -45528,9 +46460,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/d/3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/d/3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/103/the-destruction-of-praxis?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 16,
+          "tier": "A",
+          "band": "top",
+          "stats": {
+            "inHandGames": 5256,
+            "inHandWins": 3165,
+            "inHandWinRate": 60.2,
+            "openingHandGames": 1866,
+            "openingHandWinRate": 56.2
+          }
         },
         {
           "id": "81d798f1-07dd-46b1-b0b3-411280a2e257",
@@ -45558,9 +46497,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/1/81d798f1-07dd-46b1-b0b3-411280a2e257.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/1/81d798f1-07dd-46b1-b0b3-411280a2e257.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/104/de-evolve?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 198,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 10273,
+            "inHandWins": 5424,
+            "inHandWinRate": 52.8,
+            "openingHandGames": 3963,
+            "openingHandWinRate": 48
+          }
         },
         {
           "id": "04a479be-8093-4775-a5d9-8b0e1683bf12",
@@ -45587,9 +46533,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/4/04a479be-8093-4775-a5d9-8b0e1683bf12.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/4/04a479be-8093-4775-a5d9-8b0e1683bf12.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/105/eject-the-warp-core?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 103,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 44617,
+            "inHandWins": 24679,
+            "inHandWinRate": 55.3,
+            "openingHandGames": 18757,
+            "openingHandWinRate": 52.8
+          }
         },
         {
           "id": "113bd51a-dfbb-4106-adf3-e567057fcd06",
@@ -45617,9 +46570,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/1/113bd51a-dfbb-4106-adf3-e567057fcd06.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/1/113bd51a-dfbb-4106-adf3-e567057fcd06.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/106/elim-garak-simple-tailor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 78,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6083,
+            "inHandWins": 3398,
+            "inHandWinRate": 55.9,
+            "openingHandGames": 2348,
+            "openingHandWinRate": 55.2
+          }
         },
         {
           "id": "bd04c738-b4e3-481e-9a68-d257524bf40e",
@@ -45644,9 +46604,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/d/bd04c738-b4e3-481e-9a68-d257524bf40e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/d/bd04c738-b4e3-481e-9a68-d257524bf40e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/107/fugitive-listener?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 106,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 39628,
+            "inHandWins": 21896,
+            "inHandWinRate": 55.3,
+            "openingHandGames": 17281,
+            "openingHandWinRate": 54.9
+          }
         },
         {
           "id": "a98d0f01-8e5e-4ff1-88e5-684b8f4c015c",
@@ -45674,9 +46641,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/9/a98d0f01-8e5e-4ff1-88e5-684b8f4c015c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/9/a98d0f01-8e5e-4ff1-88e5-684b8f4c015c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/108/gabriel-lorca-mirror-menace?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 289,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 8936,
+            "inHandWins": 4391,
+            "inHandWinRate": 49.1,
+            "openingHandGames": 3176,
+            "openingHandWinRate": 46.5
+          }
         },
         {
           "id": "c46a0910-215c-4757-8bfe-7eca479157a5",
@@ -45701,9 +46675,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/4/c46a0910-215c-4757-8bfe-7eca479157a5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/4/c46a0910-215c-4757-8bfe-7eca479157a5.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/109/general-chang-cold-warrior?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 60,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 5540,
+            "inHandWins": 3129,
+            "inHandWinRate": 56.5,
+            "openingHandGames": 2321,
+            "openingHandWinRate": 57.9
+          }
         },
         {
           "id": "a68361a3-83fa-44b5-92b5-b7905866fc99",
@@ -45728,9 +46709,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/6/a68361a3-83fa-44b5-92b5-b7905866fc99.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/6/a68361a3-83fa-44b5-92b5-b7905866fc99.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/110/georgiou-terran-emperor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 10,
+          "tier": "A+",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3430,
+            "inHandWins": 2131,
+            "inHandWinRate": 62.1,
+            "openingHandGames": 1227,
+            "openingHandWinRate": 60.8
+          }
         },
         {
           "id": "e2b350b2-0eda-4c2b-b9d6-b58ab4848545",
@@ -45755,9 +46743,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/2/e2b350b2-0eda-4c2b-b9d6-b58ab4848545.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/2/e2b350b2-0eda-4c2b-b9d6-b58ab4848545.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/111/a-good-day-to-die?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 292,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3717,
+            "inHandWins": 1819,
+            "inHandWinRate": 48.9,
+            "openingHandGames": 1504,
+            "openingHandWinRate": 47.3
+          }
         },
         {
           "id": "47488f1e-512d-4dc6-a82d-1ead24d3276a",
@@ -45784,9 +46779,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/7/47488f1e-512d-4dc6-a82d-1ead24d3276a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/7/47488f1e-512d-4dc6-a82d-1ead24d3276a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/112/grand-nagus-zek?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 219,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 2296,
+            "inHandWins": 1202,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 912,
+            "openingHandWinRate": 51.2
+          }
         },
         {
           "id": "7adc6373-1196-448f-8aee-cee7a890c724",
@@ -45813,9 +46815,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/a/7adc6373-1196-448f-8aee-cee7a890c724.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/a/7adc6373-1196-448f-8aee-cee7a890c724.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/113/gul-dukat-colonial-prefect?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 280,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1594,
+            "inHandWins": 795,
+            "inHandWinRate": 49.9,
+            "openingHandGames": 538,
+            "openingHandWinRate": 47.8
+          }
         },
         {
           "id": "2c309b0d-94b4-405e-be6c-18b407323e51",
@@ -45842,9 +46851,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/c/2c309b0d-94b4-405e-be6c-18b407323e51.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/c/2c309b0d-94b4-405e-be6c-18b407323e51.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/114/hes-dead-jim?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 90,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 43247,
+            "inHandWins": 24065,
+            "inHandWinRate": 55.6,
+            "openingHandGames": 17542,
+            "openingHandWinRate": 52.7
+          }
         },
         {
           "id": "a4734c59-ff41-47ac-bbb4-c8c3bf052fe6",
@@ -45869,9 +46885,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/4/a4734c59-ff41-47ac-bbb4-c8c3bf052fe6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/4/a4734c59-ff41-47ac-bbb4-c8c3bf052fe6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/115/hive-mind-coprocessor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 291,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12304,
+            "inHandWins": 6029,
+            "inHandWinRate": 49,
+            "openingHandGames": 4740,
+            "openingHandWinRate": 47.9
+          }
         },
         {
           "id": "6c5a87cf-7790-4335-8497-ff793bbdcb05",
@@ -45899,9 +46922,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/c/6c5a87cf-7790-4335-8497-ff793bbdcb05.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/c/6c5a87cf-7790-4335-8497-ff793bbdcb05.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/116/impossible-choice?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 275,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12923,
+            "inHandWins": 6508,
+            "inHandWinRate": 50.4,
+            "openingHandGames": 4981,
+            "openingHandWinRate": 46.2
+          }
         },
         {
           "id": "47c8262c-e0c6-4c1a-b1c1-3b5fe5252a9c",
@@ -45928,9 +46958,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/7/47c8262c-e0c6-4c1a-b1c1-3b5fe5252a9c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/7/47c8262c-e0c6-4c1a-b1c1-3b5fe5252a9c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/117/in-the-pale-moonlight?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 214,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 17818,
+            "inHandWins": 9338,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 6857,
+            "openingHandWinRate": 50.9
+          }
         },
         {
           "id": "973ab6cd-fc23-4816-aa08-f77c93e1b1d6",
@@ -45955,9 +46992,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/7/973ab6cd-fc23-4816-aa08-f77c93e1b1d6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/7/973ab6cd-fc23-4816-aa08-f77c93e1b1d6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/118/kai-winn-faithless-leader?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 212,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4751,
+            "inHandWins": 2492,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 1898,
+            "openingHandWinRate": 51.4
+          }
         },
         {
           "id": "a6f47b34-02fb-41d2-978a-a6d0a47ee8ba",
@@ -45982,9 +47026,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/6/a6f47b34-02fb-41d2-978a-a6d0a47ee8ba.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/6/a6f47b34-02fb-41d2-978a-a6d0a47ee8ba.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/119/khan-vengeful-heart?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 138,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 3328,
+            "inHandWins": 1808,
+            "inHandWinRate": 54.3,
+            "openingHandGames": 1219,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "17a7b0a8-baaf-4e6a-8536-f511c796a713",
@@ -46011,9 +47062,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/7/17a7b0a8-baaf-4e6a-8536-f511c796a713.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/7/17a7b0a8-baaf-4e6a-8536-f511c796a713.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/120/obsidian-order-operative?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 302,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 5235,
+            "inHandWins": 2470,
+            "inHandWinRate": 47.2,
+            "openingHandGames": 2018,
+            "openingHandWinRate": 45
+          }
         },
         {
           "id": "8cc06121-6ecd-44c3-90f9-34d492b031d4",
@@ -46038,9 +47096,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/c/8cc06121-6ecd-44c3-90f9-34d492b031d4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/c/8cc06121-6ecd-44c3-90f9-34d492b031d4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/121/organic-avulsion-unit?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 273,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 7896,
+            "inHandWins": 3979,
+            "inHandWinRate": 50.4,
+            "openingHandGames": 3218,
+            "openingHandWinRate": 49
+          }
         },
         {
           "id": "7e5654a7-ce83-4801-8978-7294a39dbef8",
@@ -46065,9 +47130,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/e/7e5654a7-ce83-4801-8978-7294a39dbef8.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/e/7e5654a7-ce83-4801-8978-7294a39dbef8.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/122/overflow-submatrix?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 81,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6170,
+            "inHandWins": 3443,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 2374,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "23166580-9676-4025-916b-864568c2e59d",
@@ -46092,9 +47164,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 145,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 35402,
+            "inHandWins": 19130,
+            "inHandWinRate": 54,
+            "openingHandGames": 14153,
+            "openingHandWinRate": 52
+          }
         },
         {
           "id": "ce538db8-373d-4554-821e-cd96e795e37a",
@@ -46121,9 +47200,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/e/ce538db8-373d-4554-821e-cd96e795e37a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/e/ce538db8-373d-4554-821e-cd96e795e37a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/124/relentless-drednok?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 178,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 29493,
+            "inHandWins": 15742,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 13174,
+            "openingHandWinRate": 54.8
+          }
         },
         {
           "id": "81d88257-466d-4729-862f-591885b3d875",
@@ -46148,9 +47234,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/1/81d88257-466d-4729-862f-591885b3d875.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/1/81d88257-466d-4729-862f-591885b3d875.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/125/resistance-is-futile?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 79,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 17714,
+            "inHandWins": 9891,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 6933,
+            "openingHandWinRate": 52.4
+          }
         },
         {
           "id": "edcce061-88c9-40bf-97f8-d0d3018e24dd",
@@ -46181,9 +47274,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/d/edcce061-88c9-40bf-97f8-d0d3018e24dd.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/d/edcce061-88c9-40bf-97f8-d0d3018e24dd.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/126/rogue-artificial-intelligence?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 193,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 31611,
+            "inHandWins": 16710,
+            "inHandWinRate": 52.9,
+            "openingHandGames": 12647,
+            "openingHandWinRate": 50.6
+          }
         },
         {
           "id": "78faba81-01a3-489f-927e-1adaa8fe4436",
@@ -46210,9 +47310,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/8/78faba81-01a3-489f-927e-1adaa8fe4436.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/8/78faba81-01a3-489f-927e-1adaa8fe4436.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/127/salt-vampire?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 28,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7095,
+            "inHandWins": 4140,
+            "inHandWinRate": 58.4,
+            "openingHandGames": 2848,
+            "openingHandWinRate": 59.1
+          }
         },
         {
           "id": "cb680a44-3395-4c96-a73d-af1e0b7b8a9f",
@@ -46237,9 +47344,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/b/cb680a44-3395-4c96-a73d-af1e0b7b8a9f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/b/cb680a44-3395-4c96-a73d-af1e0b7b8a9f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/128/sela-tal-shiar-paradox?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 239,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 6023,
+            "inHandWins": 3123,
+            "inHandWinRate": 51.9,
+            "openingHandGames": 2258,
+            "openingHandWinRate": 49.7
+          }
         },
         {
           "id": "3b80995c-8e9a-4a9c-8854-59439a58166f",
@@ -46264,9 +47378,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/b/3b80995c-8e9a-4a9c-8854-59439a58166f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/b/3b80995c-8e9a-4a9c-8854-59439a58166f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/129/storied-veteran?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 42,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 11772,
+            "inHandWins": 6769,
+            "inHandWinRate": 57.5,
+            "openingHandGames": 4986,
+            "openingHandWinRate": 61.8
+          }
         },
         {
           "id": "aac57a7f-a28b-486a-8d85-c620702a9cc0",
@@ -46291,9 +47412,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/a/aac57a7f-a28b-486a-8d85-c620702a9cc0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/a/aac57a7f-a28b-486a-8d85-c620702a9cc0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/130/stray-from-history?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 250,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 20095,
+            "inHandWins": 10329,
+            "inHandWinRate": 51.4,
+            "openingHandGames": 7552,
+            "openingHandWinRate": 46.6
+          }
         },
         {
           "id": "ebe9c7bd-5528-41fd-9c51-2306086c7887",
@@ -46320,9 +47448,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/b/ebe9c7bd-5528-41fd-9c51-2306086c7887.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/b/ebe9c7bd-5528-41fd-9c51-2306086c7887.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/131/tal-shiar-operative?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 187,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 23658,
+            "inHandWins": 12563,
+            "inHandWinRate": 53.1,
+            "openingHandGames": 10408,
+            "openingHandWinRate": 54.5
+          }
         },
         {
           "id": "e339c8fb-26d2-4514-aeb7-014274df0c9c",
@@ -46350,9 +47485,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/3/e339c8fb-26d2-4514-aeb7-014274df0c9c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/3/e339c8fb-26d2-4514-aeb7-014274df0c9c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/132/tell-me-what-you-see?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 312,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 6572,
+            "inHandWins": 2879,
+            "inHandWinRate": 43.8,
+            "openingHandGames": 2586,
+            "openingHandWinRate": 38.1
+          }
         },
         {
           "id": "206ae042-09af-4fc1-8441-69cecdd087de",
@@ -46377,9 +47519,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/0/206ae042-09af-4fc1-8441-69cecdd087de.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/0/206ae042-09af-4fc1-8441-69cecdd087de.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/133/tenacious-drone?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 153,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 37700,
+            "inHandWins": 20302,
+            "inHandWinRate": 53.9,
+            "openingHandGames": 17358,
+            "openingHandWinRate": 54.8
+          }
         },
         {
           "id": "722eeb21-be3c-4ae6-abd2-c3281d53c035",
@@ -46407,9 +47556,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/2/722eeb21-be3c-4ae6-abd2-c3281d53c035.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/2/722eeb21-be3c-4ae6-abd2-c3281d53c035.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/134/test-of-loyalty?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 282,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 10493,
+            "inHandWins": 5214,
+            "inHandWinRate": 49.7,
+            "openingHandGames": 3976,
+            "openingHandWinRate": 45.9
+          }
         },
         {
           "id": "a4c6fc55-f585-4529-b549-31d4d838c9af",
@@ -46436,9 +47592,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/4/a4c6fc55-f585-4529-b549-31d4d838c9af.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/4/a4c6fc55-f585-4529-b549-31d4d838c9af.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/135/uss-reliant-from-hells-heart?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 102,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6944,
+            "inHandWins": 3845,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 2528,
+            "openingHandWinRate": 51.9
+          }
         },
         {
           "id": "059e3331-43bc-43a8-90e9-86fef37e032a",
@@ -46463,9 +47626,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/5/059e3331-43bc-43a8-90e9-86fef37e032a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/5/059e3331-43bc-43a8-90e9-86fef37e032a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/136/vengeance-mission?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 272,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4141,
+            "inHandWins": 2087,
+            "inHandWinRate": 50.4,
+            "openingHandGames": 1683,
+            "openingHandWinRate": 47.9
+          }
         },
         {
           "id": "660ec8bc-dc03-4b42-84f3-091c19e2a853",
@@ -46490,9 +47660,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/6/660ec8bc-dc03-4b42-84f3-091c19e2a853.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/6/660ec8bc-dc03-4b42-84f3-091c19e2a853.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/137/academy-instructor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 124,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 13936,
+            "inHandWins": 7628,
+            "inHandWinRate": 54.7,
+            "openingHandGames": 5767,
+            "openingHandWinRate": 56.1
+          }
         },
         {
           "id": "f2001bbd-63ee-4a6e-8e01-3a91aaf1e3b9",
@@ -46520,9 +47697,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/2/f2001bbd-63ee-4a6e-8e01-3a91aaf1e3b9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/2/f2001bbd-63ee-4a6e-8e01-3a91aaf1e3b9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/138/beckett-mariner-impetuous-ensign?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 184,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15103,
+            "inHandWins": 8038,
+            "inHandWinRate": 53.2,
+            "openingHandGames": 6573,
+            "openingHandWinRate": 54.1
+          }
         },
         {
           "id": "3a0d33cd-f81c-4950-81ed-9536061eca8a",
@@ -46547,9 +47731,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/139/boarding-action?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 97,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 35372,
+            "inHandWins": 19596,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 15669,
+            "openingHandWinRate": 55.7
+          }
         },
         {
           "id": "5b306901-1bba-488b-866e-83aa162dab5a",
@@ -46576,7 +47767,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/trk/140/brazen-bluff?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 255,
+            "inHandWins": 92,
+            "inHandWinRate": 36.1,
+            "openingHandGames": 96,
+            "openingHandWinRate": 35.4
+          }
         },
         {
           "id": "2c053ec5-d1ea-4526-8a0d-e4dfafb8ecdf",
@@ -46601,9 +47799,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/c/2c053ec5-d1ea-4526-8a0d-e4dfafb8ecdf.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/c/2c053ec5-d1ea-4526-8a0d-e4dfafb8ecdf.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/141/cantankerous-captain?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 46,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 27937,
+            "inHandWins": 16000,
+            "inHandWinRate": 57.3,
+            "openingHandGames": 12814,
+            "openingHandWinRate": 57.9
+          }
         },
         {
           "id": "40a0466d-20bb-4ed5-858d-947fb9144580",
@@ -46628,9 +47833,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/0/40a0466d-20bb-4ed5-858d-947fb9144580.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/142/captain-james-t-kirk?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 15,
+          "tier": "A",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3402,
+            "inHandWins": 2063,
+            "inHandWinRate": 60.6,
+            "openingHandGames": 1381,
+            "openingHandWinRate": 59.8
+          }
         },
         {
           "id": "e10d6d71-9360-4ecf-97c8-22afb22aaeb7",
@@ -46658,9 +47870,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/1/e10d6d71-9360-4ecf-97c8-22afb22aaeb7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/1/e10d6d71-9360-4ecf-97c8-22afb22aaeb7.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/143/captain-michael-burnham?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 123,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15859,
+            "inHandWins": 8683,
+            "inHandWinRate": 54.8,
+            "openingHandGames": 6598,
+            "openingHandWinRate": 54.7
+          }
         },
         {
           "id": "0c340eba-645d-416a-9ed4-f2303aa8c919",
@@ -46688,9 +47907,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/c/0c340eba-645d-416a-9ed4-f2303aa8c919.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/c/0c340eba-645d-416a-9ed4-f2303aa8c919.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/144/captains-tutelage?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 135,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 8286,
+            "inHandWins": 4504,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 3479,
+            "openingHandWinRate": 54.3
+          }
         },
         {
           "id": "6c22998d-7bd7-433d-95b8-50f2fd8b7b7f",
@@ -46717,9 +47943,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/c/6c22998d-7bd7-433d-95b8-50f2fd8b7b7f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/c/6c22998d-7bd7-433d-95b8-50f2fd8b7b7f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/145/d-7-battle-cruiser?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 104,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7234,
+            "inHandWins": 4001,
+            "inHandWinRate": 55.3,
+            "openingHandGames": 3003,
+            "openingHandWinRate": 56.2
+          }
         },
         {
           "id": "1122fe1c-97f7-409d-ad37-0fed46f9f963",
@@ -46744,9 +47977,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/1/1122fe1c-97f7-409d-ad37-0fed46f9f963.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/1/1122fe1c-97f7-409d-ad37-0fed46f9f963.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/146/dahar-master?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 134,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 22387,
+            "inHandWins": 12169,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 9491,
+            "openingHandWinRate": 53.8
+          }
         },
         {
           "id": "38b7cc7c-e6f0-4460-83c0-0bcd1ab5b4cf",
@@ -46771,9 +48011,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/8/38b7cc7c-e6f0-4460-83c0-0bcd1ab5b4cf.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/8/38b7cc7c-e6f0-4460-83c0-0bcd1ab5b4cf.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/147/dominion-infiltration?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 255,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 2776,
+            "inHandWins": 1421,
+            "inHandWinRate": 51.2,
+            "openingHandGames": 1033,
+            "openingHandWinRate": 47.7
+          }
         },
         {
           "id": "9a49f66c-7017-4ddd-8787-21d68fe1bff5",
@@ -46801,9 +48048,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/a/9a49f66c-7017-4ddd-8787-21d68fe1bff5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/a/9a49f66c-7017-4ddd-8787-21d68fe1bff5.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/148/encounter-the-unknown?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 181,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 4979,
+            "inHandWins": 2653,
+            "inHandWinRate": 53.3,
+            "openingHandGames": 1990,
+            "openingHandWinRate": 50.1
+          }
         },
         {
           "id": "3667eb41-598e-4543-97ed-6da961f8b567",
@@ -46830,9 +48084,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/6/3667eb41-598e-4543-97ed-6da961f8b567.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/6/3667eb41-598e-4543-97ed-6da961f8b567.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/149/erica-ortegas-plucky-pilot?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 281,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3090,
+            "inHandWins": 1539,
+            "inHandWinRate": 49.8,
+            "openingHandGames": 1265,
+            "openingHandWinRate": 48.5
+          }
         },
         {
           "id": "61bb2ec5-5f04-4c34-ba72-7fa226922c5c",
@@ -46859,9 +48120,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/1/61bb2ec5-5f04-4c34-ba72-7fa226922c5c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/1/61bb2ec5-5f04-4c34-ba72-7fa226922c5c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/150/exploratory-mission?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 301,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 14668,
+            "inHandWins": 6969,
+            "inHandWinRate": 47.5,
+            "openingHandGames": 5895,
+            "openingHandWinRate": 46.2
+          }
         },
         {
           "id": "f0996bab-c2e4-4483-a76e-1355c81f1577",
@@ -46886,9 +48154,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/0/f0996bab-c2e4-4483-a76e-1355c81f1577.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/0/f0996bab-c2e4-4483-a76e-1355c81f1577.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/151/genesis-effect?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 149,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 34865,
+            "inHandWins": 18800,
+            "inHandWinRate": 53.9,
+            "openingHandGames": 13907,
+            "openingHandWinRate": 51.9
+          }
         },
         {
           "id": "abf44662-62ad-47fb-9cfe-6bed47133de5",
@@ -46919,9 +48194,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/b/abf44662-62ad-47fb-9cfe-6bed47133de5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/b/abf44662-62ad-47fb-9cfe-6bed47133de5.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/152/horta?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 210,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 22707,
+            "inHandWins": 11916,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 9670,
+            "openingHandWinRate": 51.9
+          }
         },
         {
           "id": "33ade614-3593-4055-8ecc-2d9e4858ba19",
@@ -46948,7 +48230,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/trk/153/infinite-diversity?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 233,
+            "inHandWins": 105,
+            "inHandWinRate": 45.1,
+            "openingHandGames": 82,
+            "openingHandWinRate": 40.2
+          }
         },
         {
           "id": "22c60c17-74ec-460b-bf7a-e56e42239826",
@@ -46973,9 +48262,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/2/22c60c17-74ec-460b-bf7a-e56e42239826.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/2/22c60c17-74ec-460b-bf7a-e56e42239826.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/154/khaaaaaaaaaaaannn!?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 44,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 20289,
+            "inHandWins": 11641,
+            "inHandWinRate": 57.4,
+            "openingHandGames": 8202,
+            "openingHandWinRate": 55.9
+          }
         },
         {
           "id": "fd283ef1-fd8c-4288-8efa-6e81c92b3415",
@@ -47002,9 +48298,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/d/fd283ef1-fd8c-4288-8efa-6e81c92b3415.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/d/fd283ef1-fd8c-4288-8efa-6e81c92b3415.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/155/khan-despot-by-design?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 19,
+          "tier": "A",
+          "band": "top",
+          "stats": {
+            "inHandGames": 15676,
+            "inHandWins": 9391,
+            "inHandWinRate": 59.9,
+            "openingHandGames": 6200,
+            "openingHandWinRate": 59.7
+          }
         },
         {
           "id": "afe08bef-b184-4b91-8d69-0101e183c3ff",
@@ -47029,9 +48332,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/f/afe08bef-b184-4b91-8d69-0101e183c3ff.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/f/afe08bef-b184-4b91-8d69-0101e183c3ff.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/156/laan-noonien-singh-security?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 118,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 17567,
+            "inHandWins": 9640,
+            "inHandWinRate": 54.9,
+            "openingHandGames": 7081,
+            "openingHandWinRate": 54.2
+          }
         },
         {
           "id": "19bf2f2f-4be2-4958-bfab-eb46c9ca1995",
@@ -47056,9 +48366,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/9/19bf2f2f-4be2-4958-bfab-eb46c9ca1995.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/9/19bf2f2f-4be2-4958-bfab-eb46c9ca1995.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/157/lwaxana-troi-charming-guest?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 296,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1538,
+            "inHandWins": 747,
+            "inHandWinRate": 48.6,
+            "openingHandGames": 634,
+            "openingHandWinRate": 49.2
+          }
         },
         {
           "id": "6d73bb1c-39e3-429c-b6bb-96dae2254708",
@@ -47085,9 +48402,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/d/6d73bb1c-39e3-429c-b6bb-96dae2254708.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/d/6d73bb1c-39e3-429c-b6bb-96dae2254708.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/158/munitions-enthusiast?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 21,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 18022,
+            "inHandWins": 10692,
+            "inHandWinRate": 59.3,
+            "openingHandGames": 8048,
+            "openingHandWinRate": 61.8
+          }
         },
         {
           "id": "627c2ff6-88be-4c37-a676-0eddf453e8c6",
@@ -47112,9 +48436,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/2/627c2ff6-88be-4c37-a676-0eddf453e8c6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/2/627c2ff6-88be-4c37-a676-0eddf453e8c6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/159/the-naked-time?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 246,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12507,
+            "inHandWins": 6441,
+            "inHandWinRate": 51.5,
+            "openingHandGames": 5320,
+            "openingHandWinRate": 53.2
+          }
         },
         {
           "id": "24c7e179-c016-4db8-ad8b-aa5629152b5c",
@@ -47143,9 +48474,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/4/24c7e179-c016-4db8-ad8b-aa5629152b5c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/4/24c7e179-c016-4db8-ad8b-aa5629152b5c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/160/pah-wraith?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 37,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7566,
+            "inHandWins": 4361,
+            "inHandWinRate": 57.6,
+            "openingHandGames": 2696,
+            "openingHandWinRate": 53
+          }
         },
         {
           "id": "3df10e9a-efb6-4945-9b1b-29200688702a",
@@ -47173,9 +48511,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/d/3df10e9a-efb6-4945-9b1b-29200688702a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/d/3df10e9a-efb6-4945-9b1b-29200688702a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/161/perils-of-the-past?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 99,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 14859,
+            "inHandWins": 8230,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 6158,
+            "openingHandWinRate": 54.2
+          }
         },
         {
           "id": "4d9c39ce-f598-48d1-afa0-22f9513f1483",
@@ -47200,9 +48545,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/d/4d9c39ce-f598-48d1-afa0-22f9513f1483.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/d/4d9c39ce-f598-48d1-afa0-22f9513f1483.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/162/planetary-bombardment?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 107,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 43531,
+            "inHandWins": 24043,
+            "inHandWinRate": 55.2,
+            "openingHandGames": 19107,
+            "openingHandWinRate": 54.5
+          }
         },
         {
           "id": "163f5474-138d-4b47-a6f5-b1a0974e56a4",
@@ -47229,9 +48581,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/6/163f5474-138d-4b47-a6f5-b1a0974e56a4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/6/163f5474-138d-4b47-a6f5-b1a0974e56a4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/163/planetary-patrol?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 70,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 24665,
+            "inHandWins": 13845,
+            "inHandWinRate": 56.1,
+            "openingHandGames": 11934,
+            "openingHandWinRate": 59
+          }
         },
         {
           "id": "3c786a2f-3de4-4b24-a3a0-15b1f2a07324",
@@ -47256,9 +48615,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/c/3c786a2f-3de4-4b24-a3a0-15b1f2a07324.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/c/3c786a2f-3de4-4b24-a3a0-15b1f2a07324.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/164/plasma-cascade?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 63,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 43773,
+            "inHandWins": 24663,
+            "inHandWinRate": 56.3,
+            "openingHandGames": 19186,
+            "openingHandWinRate": 55
+          }
         },
         {
           "id": "dcbe34db-0065-4960-92b8-3ea1d336e803",
@@ -47283,9 +48649,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/c/dcbe34db-0065-4960-92b8-3ea1d336e803.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/c/dcbe34db-0065-4960-92b8-3ea1d336e803.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/165/q-stacking-the-deck?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 50,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 3722,
+            "inHandWins": 2116,
+            "inHandWinRate": 56.9,
+            "openingHandGames": 1464,
+            "openingHandWinRate": 57.4
+          }
         },
         {
           "id": "96104754-57e2-46e9-948d-628aab2aa0ad",
@@ -47312,9 +48685,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/6/96104754-57e2-46e9-948d-628aab2aa0ad.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/6/96104754-57e2-46e9-948d-628aab2aa0ad.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/166/quark-humble-proprietor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 297,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1325,
+            "inHandWins": 643,
+            "inHandWinRate": 48.5,
+            "openingHandGames": 556,
+            "openingHandWinRate": 44.1
+          }
         },
         {
           "id": "8eeb471b-412d-4ea1-bec0-d7dd0a557d76",
@@ -47342,9 +48722,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/e/8eeb471b-412d-4ea1-bec0-d7dd0a557d76.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/e/8eeb471b-412d-4ea1-bec0-d7dd0a557d76.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/167/ravenous-cosmozoan?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 176,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 9402,
+            "inHandWins": 5020,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 3570,
+            "openingHandWinRate": 50.8
+          }
         },
         {
           "id": "5bca43d8-7c69-47f4-8f82-48dd2b6a7cba",
@@ -47369,9 +48756,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/b/5bca43d8-7c69-47f4-8f82-48dd2b6a7cba.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/b/5bca43d8-7c69-47f4-8f82-48dd2b6a7cba.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/168/reckless-impulse?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 188,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 12336,
+            "inHandWins": 6542,
+            "inHandWinRate": 53,
+            "openingHandGames": 5294,
+            "openingHandWinRate": 51.8
+          }
         },
         {
           "id": "0f9b10d3-ba76-45ec-a85c-fb7b26da5561",
@@ -47396,9 +48790,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/f/0f9b10d3-ba76-45ec-a85c-fb7b26da5561.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/f/0f9b10d3-ba76-45ec-a85c-fb7b26da5561.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/169/red-alert!?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 309,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1937,
+            "inHandWins": 887,
+            "inHandWinRate": 45.8,
+            "openingHandGames": 796,
+            "openingHandWinRate": 47.6
+          }
         },
         {
           "id": "b5ea32b5-aa58-4f87-ac2e-4e3b8dd4a752",
@@ -47425,9 +48826,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/5/b5ea32b5-aa58-4f87-ac2e-4e3b8dd4a752.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/5/b5ea32b5-aa58-4f87-ac2e-4e3b8dd4a752.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/170/sarcophagus-ship-of-the-dead?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 88,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 12692,
+            "inHandWins": 7064,
+            "inHandWinRate": 55.7,
+            "openingHandGames": 5117,
+            "openingHandWinRate": 54.1
+          }
         },
         {
           "id": "8256376f-011f-4cc8-9be4-47f5121ca75e",
@@ -47454,9 +48862,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/2/8256376f-011f-4cc8-9be4-47f5121ca75e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/2/8256376f-011f-4cc8-9be4-47f5121ca75e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/171/savvy-profiteer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 161,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 45407,
+            "inHandWins": 24379,
+            "inHandWinRate": 53.7,
+            "openingHandGames": 21073,
+            "openingHandWinRate": 55.9
+          }
         },
         {
           "id": "6359ab5d-4151-4a0c-af13-d59c1b381bb0",
@@ -47483,9 +48898,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/3/6359ab5d-4151-4a0c-af13-d59c1b381bb0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/3/6359ab5d-4151-4a0c-af13-d59c1b381bb0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/172/silicate-surveyor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 93,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 20408,
+            "inHandWins": 11333,
+            "inHandWinRate": 55.5,
+            "openingHandGames": 8357,
+            "openingHandWinRate": 54.1
+          }
         },
         {
           "id": "62acde0e-791d-4259-83bc-3690e498f3b0",
@@ -47513,9 +48935,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/2/62acde0e-791d-4259-83bc-3690e498f3b0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/2/62acde0e-791d-4259-83bc-3690e498f3b0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/173/starfleet-security?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 207,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12404,
+            "inHandWins": 6513,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 5722,
+            "openingHandWinRate": 54.6
+          }
         },
         {
           "id": "66daae4f-8024-4d87-b42f-e5271d29e646",
@@ -47540,9 +48969,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/6/66daae4f-8024-4d87-b42f-e5271d29e646.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/6/66daae4f-8024-4d87-b42f-e5271d29e646.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/174/tal-shiar-analyst?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 195,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 13548,
+            "inHandWins": 7157,
+            "inHandWinRate": 52.8,
+            "openingHandGames": 5807,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "eabc4252-cf58-48c3-9483-7862450e03d0",
@@ -47569,9 +49005,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/a/eabc4252-cf58-48c3-9483-7862450e03d0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/a/eabc4252-cf58-48c3-9483-7862450e03d0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/175/targ-wrangler?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 143,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 10721,
+            "inHandWins": 5809,
+            "inHandWinRate": 54.2,
+            "openingHandGames": 4589,
+            "openingHandWinRate": 53.3
+          }
         },
         {
           "id": "5f6cbe6c-5cd8-4eec-82b7-25d5bf5641c0",
@@ -47598,9 +49041,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/f/5f6cbe6c-5cd8-4eec-82b7-25d5bf5641c0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/f/5f6cbe6c-5cd8-4eec-82b7-25d5bf5641c0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/176/tasha-yar-out-of-time?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 45,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7348,
+            "inHandWins": 4213,
+            "inHandWinRate": 57.3,
+            "openingHandGames": 3080,
+            "openingHandWinRate": 57.9
+          }
         },
         {
           "id": "7e1c0423-bf58-47a1-a838-c15bbf40eaba",
@@ -47625,9 +49075,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/e/7e1c0423-bf58-47a1-a838-c15bbf40eaba.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/e/7e1c0423-bf58-47a1-a838-c15bbf40eaba.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/177/test-of-identity?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 249,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 8501,
+            "inHandWins": 4370,
+            "inHandWinRate": 51.4,
+            "openingHandGames": 3579,
+            "openingHandWinRate": 50.6
+          }
         },
         {
           "id": "85b108c3-00b5-4dfb-90de-57fa483c4926",
@@ -47652,9 +49109,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/5/85b108c3-00b5-4dfb-90de-57fa483c4926.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/5/85b108c3-00b5-4dfb-90de-57fa483c4926.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/178/transporter-malfunction?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 30,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 19795,
+            "inHandWins": 11485,
+            "inHandWinRate": 58,
+            "openingHandGames": 7812,
+            "openingHandWinRate": 56.9
+          }
         },
         {
           "id": "9422d025-9460-44b6-8071-d896f20b87ea",
@@ -47679,9 +49143,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/4/9422d025-9460-44b6-8071-d896f20b87ea.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/4/9422d025-9460-44b6-8071-d896f20b87ea.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/179/will-riker-first-in-the-field?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 25,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 7674,
+            "inHandWins": 4523,
+            "inHandWinRate": 58.9,
+            "openingHandGames": 3001,
+            "openingHandWinRate": 58.6
+          }
         },
         {
           "id": "7df6c8c1-1f85-4c5d-a4f6-9ffcdad1b12e",
@@ -47706,9 +49177,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/d/7df6c8c1-1f85-4c5d-a4f6-9ffcdad1b12e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/d/7df6c8c1-1f85-4c5d-a4f6-9ffcdad1b12e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/180/worf-intelligence-contractor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 67,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6942,
+            "inHandWins": 3903,
+            "inHandWinRate": 56.2,
+            "openingHandGames": 2885,
+            "openingHandWinRate": 54.1
+          }
         },
         {
           "id": "426d627e-bb88-4879-8d9f-db1babf22b15",
@@ -47733,9 +49211,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/2/426d627e-bb88-4879-8d9f-db1babf22b15.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/2/426d627e-bb88-4879-8d9f-db1babf22b15.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/181/the-wrath-of-khan?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 7,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 7607,
+            "inHandWins": 4772,
+            "inHandWinRate": 62.7,
+            "openingHandGames": 2934,
+            "openingHandWinRate": 63.5
+          }
         },
         {
           "id": "41644f06-d08f-406c-a56a-47e1b5273982",
@@ -47760,9 +49245,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/1/41644f06-d08f-406c-a56a-47e1b5273982.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/1/41644f06-d08f-406c-a56a-47e1b5273982.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/182/adversary-by-algorithm?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 112,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 16870,
+            "inHandWins": 9282,
+            "inHandWinRate": 55,
+            "openingHandGames": 6147,
+            "openingHandWinRate": 53.2
+          }
         },
         {
           "id": "d31447b6-484f-4dda-b6af-ab068a84f896",
@@ -47789,9 +49281,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/3/d31447b6-484f-4dda-b6af-ab068a84f896.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/3/d31447b6-484f-4dda-b6af-ab068a84f896.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/183/amok-time?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 39,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 17617,
+            "inHandWins": 10146,
+            "inHandWinRate": 57.6,
+            "openingHandGames": 6835,
+            "openingHandWinRate": 53.8
+          }
         },
         {
           "id": "2ef7c30c-3ee6-413d-bd24-476322f36cb8",
@@ -47818,9 +49317,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 109,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 42449,
+            "inHandWins": 23361,
+            "inHandWinRate": 55,
+            "openingHandGames": 18817,
+            "openingHandWinRate": 54.8
+          }
         },
         {
           "id": "4a2231ff-677d-4041-9413-b8d683846920",
@@ -47847,9 +49353,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/a/4a2231ff-677d-4041-9413-b8d683846920.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/a/4a2231ff-677d-4041-9413-b8d683846920.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/185/branching-timeline?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 238,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1528,
+            "inHandWins": 793,
+            "inHandWinRate": 51.9,
+            "openingHandGames": 536,
+            "openingHandWinRate": 47
+          }
         },
         {
           "id": "a4518ea3-5f56-4f1d-9024-2bf06ac98786",
@@ -47874,9 +49387,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/4/a4518ea3-5f56-4f1d-9024-2bf06ac98786.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/4/a4518ea3-5f56-4f1d-9024-2bf06ac98786.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/186/captain-jonathan-archer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 8,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 7309,
+            "inHandWins": 4571,
+            "inHandWinRate": 62.5,
+            "openingHandGames": 2816,
+            "openingHandWinRate": 64.5
+          }
         },
         {
           "id": "d17ea45c-7f9c-411f-b7d3-ca7100ffe53b",
@@ -47903,9 +49423,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/1/d17ea45c-7f9c-411f-b7d3-ca7100ffe53b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/1/d17ea45c-7f9c-411f-b7d3-ca7100ffe53b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/187/captain-kathryn-janeway?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 12,
+          "tier": "A+",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3282,
+            "inHandWins": 2028,
+            "inHandWinRate": 61.8,
+            "openingHandGames": 1284,
+            "openingHandWinRate": 60.5
+          }
         },
         {
           "id": "743be4c4-5c91-42bb-9942-115e903041a9",
@@ -47932,9 +49459,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/4/743be4c4-5c91-42bb-9942-115e903041a9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/4/743be4c4-5c91-42bb-9942-115e903041a9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/188/captain-pike-fullness-of-time?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 31,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7307,
+            "inHandWins": 4238,
+            "inHandWinRate": 58,
+            "openingHandGames": 2783,
+            "openingHandWinRate": 56.3
+          }
         },
         {
           "id": "4f2d1830-baea-4735-b029-cb8c0b538d83",
@@ -47964,9 +49498,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/189/cold-blooded-crew?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 116,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 36427,
+            "inHandWins": 19994,
+            "inHandWinRate": 54.9,
+            "openingHandGames": 15139,
+            "openingHandWinRate": 53.1
+          }
         },
         {
           "id": "4fddc950-fbc5-4cf7-b694-dcd54ffccb31",
@@ -47991,9 +49532,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/f/4fddc950-fbc5-4cf7-b694-dcd54ffccb31.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/f/4fddc950-fbc5-4cf7-b694-dcd54ffccb31.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/190/common-goal?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 32,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 48596,
+            "inHandWins": 28123,
+            "inHandWinRate": 57.9,
+            "openingHandGames": 20421,
+            "openingHandWinRate": 55.7
+          }
         },
         {
           "id": "962752f7-5c94-41e4-ab7d-3e8741c7a502",
@@ -48018,9 +49566,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/6/962752f7-5c94-41e4-ab7d-3e8741c7a502.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/6/962752f7-5c94-41e4-ab7d-3e8741c7a502.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/191/culber-and-stamets-star-crossed?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 96,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7865,
+            "inHandWins": 4361,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 3026,
+            "openingHandWinRate": 55.1
+          }
         },
         {
           "id": "94e9d400-f2bb-46e7-8d41-6038ebdc6c8b",
@@ -48048,9 +49603,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/4/94e9d400-f2bb-46e7-8d41-6038ebdc6c8b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/4/94e9d400-f2bb-46e7-8d41-6038ebdc6c8b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/192/dathon-and-picard-at-el-adrel?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 209,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4577,
+            "inHandWins": 2402,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 1781,
+            "openingHandWinRate": 48.7
+          }
         },
         {
           "id": "55d21155-647e-4892-b349-86b8d4e6d9b9",
@@ -48075,9 +49637,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/5/55d21155-647e-4892-b349-86b8d4e6d9b9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/5/55d21155-647e-4892-b349-86b8d4e6d9b9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/193/david-and-carol-marcus-creators?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 56,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 18909,
+            "inHandWins": 10698,
+            "inHandWinRate": 56.6,
+            "openingHandGames": 7823,
+            "openingHandWinRate": 57.5
+          }
         },
         {
           "id": "28a55f63-1cbd-4362-a192-e42a06f44686",
@@ -48105,9 +49674,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/8/28a55f63-1cbd-4362-a192-e42a06f44686.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/8/28a55f63-1cbd-4362-a192-e42a06f44686.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/194/dominion-assault-force?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 91,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 28064,
+            "inHandWins": 15615,
+            "inHandWinRate": 55.6,
+            "openingHandGames": 11395,
+            "openingHandWinRate": 54.6
+          }
         },
         {
           "id": "5fa76320-24c0-4294-8ae4-fb39e171fbe6",
@@ -48132,9 +49708,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/f/5fa76320-24c0-4294-8ae4-fb39e171fbe6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/f/5fa76320-24c0-4294-8ae4-fb39e171fbe6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/195/dominion-supervisor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 175,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 18982,
+            "inHandWins": 10140,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 8186,
+            "openingHandWinRate": 52.3
+          }
         },
         {
           "id": "c27e6865-40ba-406c-9dce-d8a7a9b8035b",
@@ -48159,9 +49742,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/2/c27e6865-40ba-406c-9dce-d8a7a9b8035b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/2/c27e6865-40ba-406c-9dce-d8a7a9b8035b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/196/dr-joseph-mbenga?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 299,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1698,
+            "inHandWins": 815,
+            "inHandWinRate": 48,
+            "openingHandGames": 676,
+            "openingHandWinRate": 45.4
+          }
         },
         {
           "id": "d8593bf7-5248-4f4a-bf8b-9816d2f76c6b",
@@ -48188,9 +49778,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/8/d8593bf7-5248-4f4a-bf8b-9816d2f76c6b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/8/d8593bf7-5248-4f4a-bf8b-9816d2f76c6b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/197/dr-leonard-bones-mccoy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 36,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7288,
+            "inHandWins": 4201,
+            "inHandWinRate": 57.6,
+            "openingHandGames": 2721,
+            "openingHandWinRate": 54.2
+          }
         },
         {
           "id": "34ea6df3-36e3-42c5-a4ed-a4cd18ec6dd0",
@@ -48215,9 +49812,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/4/34ea6df3-36e3-42c5-a4ed-a4cd18ec6dd0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/4/34ea6df3-36e3-42c5-a4ed-a4cd18ec6dd0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/198/final-frontier?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 190,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 18006,
+            "inHandWins": 9541,
+            "inHandWinRate": 53,
+            "openingHandGames": 6557,
+            "openingHandWinRate": 49.7
+          }
         },
         {
           "id": "5407e8f4-0c8e-4e66-9d2f-f22277aa38f4",
@@ -48244,9 +49848,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/4/5407e8f4-0c8e-4e66-9d2f-f22277aa38f4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/4/5407e8f4-0c8e-4e66-9d2f-f22277aa38f4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/199/first-contact?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 87,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 13412,
+            "inHandWins": 7466,
+            "inHandWinRate": 55.7,
+            "openingHandGames": 5694,
+            "openingHandWinRate": 54.2
+          }
         },
         {
           "id": "6a5b94ba-ac1f-478e-981f-7dfc31ad02f9",
@@ -48271,9 +49882,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/a/6a5b94ba-ac1f-478e-981f-7dfc31ad02f9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/a/6a5b94ba-ac1f-478e-981f-7dfc31ad02f9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/200/genesis-device?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 268,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 2513,
+            "inHandWins": 1272,
+            "inHandWinRate": 50.6,
+            "openingHandGames": 1028,
+            "openingHandWinRate": 50.8
+          }
         },
         {
           "id": "acfaf5f3-a4f5-418a-a29a-211b33bf18ee",
@@ -48298,9 +49916,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/c/acfaf5f3-a4f5-418a-a29a-211b33bf18ee.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/c/acfaf5f3-a4f5-418a-a29a-211b33bf18ee.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/201/holo-engineer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 13,
+          "tier": "A+",
+          "band": "top",
+          "stats": {
+            "inHandGames": 7256,
+            "inHandWins": 4452,
+            "inHandWinRate": 61.4,
+            "openingHandGames": 2726,
+            "openingHandWinRate": 61.3
+          }
         },
         {
           "id": "6bd8a87b-ca7a-4a15-b96f-1a673ee44f3e",
@@ -48325,9 +49950,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/b/6bd8a87b-ca7a-4a15-b96f-1a673ee44f3e.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/b/6bd8a87b-ca7a-4a15-b96f-1a673ee44f3e.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/202/hologram-stalker?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 20,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 20234,
+            "inHandWins": 12014,
+            "inHandWinRate": 59.4,
+            "openingHandGames": 7463,
+            "openingHandWinRate": 55.9
+          }
         },
         {
           "id": "c07979d4-8a58-4cfb-bffa-74e8bd97c7ff",
@@ -48352,9 +49984,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/0/c07979d4-8a58-4cfb-bffa-74e8bd97c7ff.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/0/c07979d4-8a58-4cfb-bffa-74e8bd97c7ff.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/203/im-a-doctor-not-a-?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 156,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7375,
+            "inHandWins": 3967,
+            "inHandWinRate": 53.8,
+            "openingHandGames": 3032,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "bd342f8b-9072-487d-8a33-b1bb149f1502",
@@ -48381,9 +50020,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/d/bd342f8b-9072-487d-8a33-b1bb149f1502.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/d/bd342f8b-9072-487d-8a33-b1bb149f1502.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/204/jadzia-dax-living-legacy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 9,
+          "tier": "A+",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3354,
+            "inHandWins": 2084,
+            "inHandWinRate": 62.1,
+            "openingHandGames": 1376,
+            "openingHandWinRate": 68.4
+          }
         },
         {
           "id": "9e47c6b6-f99b-46be-98a1-92c98416aefe",
@@ -48411,9 +50057,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/e/9e47c6b6-f99b-46be-98a1-92c98416aefe.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/e/9e47c6b6-f99b-46be-98a1-92c98416aefe.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/205/jake-sisko-war-correspondent?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 89,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 13750,
+            "inHandWins": 7652,
+            "inHandWinRate": 55.7,
+            "openingHandGames": 5772,
+            "openingHandWinRate": 56.9
+          }
         },
         {
           "id": "98a38e3f-e5ff-402f-9bcd-a03edc264688",
@@ -48438,9 +50091,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/8/98a38e3f-e5ff-402f-9bcd-a03edc264688.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/8/98a38e3f-e5ff-402f-9bcd-a03edc264688.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/206/maco-strike-team?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 38,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6191,
+            "inHandWins": 3567,
+            "inHandWinRate": 57.6,
+            "openingHandGames": 2537,
+            "openingHandWinRate": 61.3
+          }
         },
         {
           "id": "dfbaf597-6be2-4aa0-88ae-cc4c94878add",
@@ -48467,9 +50127,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/f/dfbaf597-6be2-4aa0-88ae-cc4c94878add.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/f/dfbaf597-6be2-4aa0-88ae-cc4c94878add.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/207/moopsy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 82,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 36407,
+            "inHandWins": 20313,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 15808,
+            "openingHandWinRate": 56.4
+          }
         },
         {
           "id": "f3c68b20-f202-4d55-bef1-398d96e55c57",
@@ -48498,9 +50165,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/3/f3c68b20-f202-4d55-bef1-398d96e55c57.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/3/f3c68b20-f202-4d55-bef1-398d96e55c57.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/208/mugato?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 49,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 15533,
+            "inHandWins": 8844,
+            "inHandWinRate": 56.9,
+            "openingHandGames": 5888,
+            "openingHandWinRate": 55.6
+          }
         },
         {
           "id": "09c0daa9-9eca-4817-a427-868d1efcfa20",
@@ -48527,9 +50201,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/9/09c0daa9-9eca-4817-a427-868d1efcfa20.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/9/09c0daa9-9eca-4817-a427-868d1efcfa20.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/209/neelix-moral-support?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 194,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6747,
+            "inHandWins": 3566,
+            "inHandWinRate": 52.9,
+            "openingHandGames": 2860,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "88b87ddb-fbf8-4e6e-9895-1b30ae5ad63a",
@@ -48556,9 +50237,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/8/88b87ddb-fbf8-4e6e-9895-1b30ae5ad63a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/8/88b87ddb-fbf8-4e6e-9895-1b30ae5ad63a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/210/photosynthetic-physician?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 137,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 20868,
+            "inHandWins": 11342,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 8293,
+            "openingHandWinRate": 52.4
+          }
         },
         {
           "id": "787bd19b-586e-4451-850b-60e0857bada0",
@@ -48583,9 +50271,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/8/787bd19b-586e-4451-850b-60e0857bada0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/8/787bd19b-586e-4451-850b-60e0857bada0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/211/rok-tahk-budding-scientist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 66,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 2970,
+            "inHandWins": 1671,
+            "inHandWinRate": 56.3,
+            "openingHandGames": 1104,
+            "openingHandWinRate": 55.8
+          }
         },
         {
           "id": "445de44d-8af9-4ea3-b165-9e8eb8939820",
@@ -48612,9 +50307,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/4/445de44d-8af9-4ea3-b165-9e8eb8939820.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/4/445de44d-8af9-4ea3-b165-9e8eb8939820.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/212/saru-unthreatened?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 218,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 7451,
+            "inHandWins": 3901,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 2989,
+            "openingHandWinRate": 50.2
+          }
         },
         {
           "id": "197abe5e-cde2-4b29-a10f-d6b789776bfa",
@@ -48641,9 +50343,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/9/197abe5e-cde2-4b29-a10f-d6b789776bfa.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/9/197abe5e-cde2-4b29-a10f-d6b789776bfa.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/213/saurian-explorer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 160,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 36591,
+            "inHandWins": 19647,
+            "inHandWinRate": 53.7,
+            "openingHandGames": 14856,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "b3d74723-4c9e-4fe7-8276-05d5f1b7ba0c",
@@ -48670,9 +50379,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/3/b3d74723-4c9e-4fe7-8276-05d5f1b7ba0c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/3/b3d74723-4c9e-4fe7-8276-05d5f1b7ba0c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/214/species-8472?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 57,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 16186,
+            "inHandWins": 9156,
+            "inHandWinRate": 56.6,
+            "openingHandGames": 5873,
+            "openingHandWinRate": 53.8
+          }
         },
         {
           "id": "c6fc3447-55de-4f5d-8d06-8d9e2ff4d5d0",
@@ -48697,9 +50413,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/6/c6fc3447-55de-4f5d-8d06-8d9e2ff4d5d0.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/6/c6fc3447-55de-4f5d-8d06-8d9e2ff4d5d0.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/215/stable-wormhole?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 290,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 2978,
+            "inHandWins": 1462,
+            "inHandWinRate": 49.1,
+            "openingHandGames": 1216,
+            "openingHandWinRate": 49.4
+          }
         },
         {
           "id": "9e8b404c-6e2a-4966-ac4b-c9981c1c6fee",
@@ -48724,9 +50447,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/e/9e8b404c-6e2a-4966-ac4b-c9981c1c6fee.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/e/9e8b404c-6e2a-4966-ac4b-c9981c1c6fee.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/216/support-mission?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 310,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3824,
+            "inHandWins": 1717,
+            "inHandWinRate": 44.9,
+            "openingHandGames": 1547,
+            "openingHandWinRate": 41.6
+          }
         },
         {
           "id": "fe6e03b5-cd96-430b-9c74-96eca0212a81",
@@ -48753,9 +50483,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/e/fe6e03b5-cd96-430b-9c74-96eca0212a81.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/e/fe6e03b5-cd96-430b-9c74-96eca0212a81.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/217/sylvia-tilly-joy-of-discovery?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 59,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 17834,
+            "inHandWins": 10075,
+            "inHandWinRate": 56.5,
+            "openingHandGames": 7060,
+            "openingHandWinRate": 54.3
+          }
         },
         {
           "id": "18bb2edd-8dee-4714-a707-6542b6ebbd53",
@@ -48783,9 +50520,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/8/18bb2edd-8dee-4714-a707-6542b6ebbd53.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/8/18bb2edd-8dee-4714-a707-6542b6ebbd53.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/218/syndicate-liquidators?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 34,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 16963,
+            "inHandWins": 9800,
+            "inHandWinRate": 57.8,
+            "openingHandGames": 6528,
+            "openingHandWinRate": 56.4
+          }
         },
         {
           "id": "b0bb51a7-1ae2-45d0-8be9-5454a3c8f751",
@@ -48813,9 +50557,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/0/b0bb51a7-1ae2-45d0-8be9-5454a3c8f751.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/0/b0bb51a7-1ae2-45d0-8be9-5454a3c8f751.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/219/temporal-conqueror?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 53,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 42540,
+            "inHandWins": 24136,
+            "inHandWinRate": 56.7,
+            "openingHandGames": 18897,
+            "openingHandWinRate": 56.4
+          }
         },
         {
           "id": "291b9b6b-54bf-4e71-98f1-cb9301ea0727",
@@ -48843,9 +50594,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/9/291b9b6b-54bf-4e71-98f1-cb9301ea0727.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/9/291b9b6b-54bf-4e71-98f1-cb9301ea0727.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/220/test-of-courage?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 254,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3709,
+            "inHandWins": 1901,
+            "inHandWinRate": 51.3,
+            "openingHandGames": 1469,
+            "openingHandWinRate": 49.1
+          }
         },
         {
           "id": "69b1f87f-ff02-4945-9f07-18dab5035e2d",
@@ -48873,9 +50631,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/9/69b1f87f-ff02-4945-9f07-18dab5035e2d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/9/69b1f87f-ff02-4945-9f07-18dab5035e2d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/221/uss-discovery-at-black-alert?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 4,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 7551,
+            "inHandWins": 4851,
+            "inHandWinRate": 64.2,
+            "openingHandGames": 2818,
+            "openingHandWinRate": 64.8
+          }
         },
         {
           "id": "aaf8a0b2-c6cb-41cb-913d-7ae1d75e555d",
@@ -48902,9 +50667,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/a/aaf8a0b2-c6cb-41cb-913d-7ae1d75e555d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/a/aaf8a0b2-c6cb-41cb-913d-7ae1d75e555d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/222/uss-voyager-lone-wanderer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 75,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 15036,
+            "inHandWins": 8420,
+            "inHandWinRate": 56,
+            "openingHandGames": 5889,
+            "openingHandWinRate": 55.1
+          }
         },
         {
           "id": "fdb5b940-9f62-47ad-8e80-5996daad0c9b",
@@ -48932,9 +50704,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/d/fdb5b940-9f62-47ad-8e80-5996daad0c9b.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/d/fdb5b940-9f62-47ad-8e80-5996daad0c9b.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/223/warp-speed?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 148,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5810,
+            "inHandWins": 3134,
+            "inHandWinRate": 53.9,
+            "openingHandGames": 2197,
+            "openingHandWinRate": 49.9
+          }
         },
         {
           "id": "20a97cda-42b2-44f1-8e77-f64dd1c98f6f",
@@ -48959,9 +50738,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/0/20a97cda-42b2-44f1-8e77-f64dd1c98f6f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/0/20a97cda-42b2-44f1-8e77-f64dd1c98f6f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/224/xenobotanist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 51,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 43903,
+            "inHandWins": 24958,
+            "inHandWinRate": 56.8,
+            "openingHandGames": 20266,
+            "openingHandWinRate": 59.8
+          }
         },
         {
           "id": "803608aa-ae69-45d2-ae48-f1688d2a6a0d",
@@ -48988,9 +50774,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/0/803608aa-ae69-45d2-ae48-f1688d2a6a0d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/0/803608aa-ae69-45d2-ae48-f1688d2a6a0d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/225/xindi-surveyors?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 83,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 33377,
+            "inHandWins": 18621,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 14659,
+            "openingHandWinRate": 56.4
+          }
         },
         {
           "id": "fe5dda31-159c-49c7-962e-a04b771256ea",
@@ -49016,9 +50809,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/e/fe5dda31-159c-49c7-962e-a04b771256ea.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/e/fe5dda31-159c-49c7-962e-a04b771256ea.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/226/all-good-things?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 131,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6416,
+            "inHandWins": 3491,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 2288,
+            "openingHandWinRate": 52.2
+          }
         },
         {
           "id": "e58f7310-3fd5-48d5-b6b7-a5d3e1808bbc",
@@ -49048,9 +50848,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/5/e58f7310-3fd5-48d5-b6b7-a5d3e1808bbc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/5/e58f7310-3fd5-48d5-b6b7-a5d3e1808bbc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/227/borg-cube?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 18,
+          "tier": "A",
+          "band": "top",
+          "stats": {
+            "inHandGames": 3094,
+            "inHandWins": 1859,
+            "inHandWinRate": 60.1,
+            "openingHandGames": 1068,
+            "openingHandWinRate": 56.4
+          }
         },
         {
           "id": "aac6f64d-d39a-4994-bc70-6b477b2640f8",
@@ -49076,9 +50883,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/a/aac6f64d-d39a-4994-bc70-6b477b2640f8.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/a/aac6f64d-d39a-4994-bc70-6b477b2640f8.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/228/the-city-on-the-edge-of-forever?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 98,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 2047,
+            "inHandWins": 1134,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 778,
+            "openingHandWinRate": 51.9
+          }
         },
         {
           "id": "6b2e52e2-5cb9-4360-92d6-5c0d9e435d09",
@@ -49106,9 +50920,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/b/6b2e52e2-5cb9-4360-92d6-5c0d9e435d09.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/b/6b2e52e2-5cb9-4360-92d6-5c0d9e435d09.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/229/cleveland-booker-empath?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 133,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 10401,
+            "inHandWins": 5655,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 4129,
+            "openingHandWinRate": 52.8
+          }
         },
         {
           "id": "3df582e4-3bfb-4413-9b39-898f33a5c1fd",
@@ -49136,9 +50957,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/d/3df582e4-3bfb-4413-9b39-898f33a5c1fd.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/d/3df582e4-3bfb-4413-9b39-898f33a5c1fd.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/230/constable-odo?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 101,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 16121,
+            "inHandWins": 8927,
+            "inHandWinRate": 55.4,
+            "openingHandGames": 5925,
+            "openingHandWinRate": 51.9
+          }
         },
         {
           "id": "0da52d3a-dd83-4662-8e6d-3f4d4d389c3d",
@@ -49166,9 +50994,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/d/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/d/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/231/dal-rel-augment-orphan?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 35,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 13431,
+            "inHandWins": 7755,
+            "inHandWinRate": 57.7,
+            "openingHandGames": 5672,
+            "openingHandWinRate": 58.2
+          }
         },
         {
           "id": "b64dd792-7dc7-4d22-9776-9b9e25e1173d",
@@ -49194,9 +51029,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/6/b64dd792-7dc7-4d22-9776-9b9e25e1173d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/6/b64dd792-7dc7-4d22-9776-9b9e25e1173d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/232/daniels-temporal-agent?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 155,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 19132,
+            "inHandWins": 10297,
+            "inHandWinRate": 53.8,
+            "openingHandGames": 7157,
+            "openingHandWinRate": 49.6
+          }
         },
         {
           "id": "f2fe4663-eaaf-42c3-90f9-07e68129352c",
@@ -49225,7 +51067,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/trk/233/dathon-his-heart-open?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 457,
+            "inHandWins": 223,
+            "inHandWinRate": 48.8,
+            "openingHandGames": 153,
+            "openingHandWinRate": 42.5
+          }
         },
         {
           "id": "8fbad0dd-5f74-40c0-9e3e-c06be8eabb14",
@@ -49251,9 +51100,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/f/8fbad0dd-5f74-40c0-9e3e-c06be8eabb14.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/f/8fbad0dd-5f74-40c0-9e3e-c06be8eabb14.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/234/the-doctor-emh?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 243,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 9680,
+            "inHandWins": 5004,
+            "inHandWinRate": 51.7,
+            "openingHandGames": 3713,
+            "openingHandWinRate": 48.3
+          }
         },
         {
           "id": "7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb",
@@ -49279,9 +51135,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/e/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/e/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/235/the-duras-sisters?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 26,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 18653,
+            "inHandWins": 10979,
+            "inHandWinRate": 58.9,
+            "openingHandGames": 8188,
+            "openingHandWinRate": 61.6
+          }
         },
         {
           "id": "206239ca-341a-4f07-8149-a24ccf20ee45",
@@ -49309,9 +51172,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/0/206239ca-341a-4f07-8149-a24ccf20ee45.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/0/206239ca-341a-4f07-8149-a24ccf20ee45.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/236/dvana-tendi-optimistic-ensign?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 127,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 8566,
+            "inHandWins": 4677,
+            "inHandWinRate": 54.6,
+            "openingHandGames": 3356,
+            "openingHandWinRate": 52.8
+          }
         },
         {
           "id": "d60613c2-5655-4051-babd-fc0f3a73fc77",
@@ -49337,9 +51207,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/6/d60613c2-5655-4051-babd-fc0f3a73fc77.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/6/d60613c2-5655-4051-babd-fc0f3a73fc77.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/237/gowron-eager-for-battle?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 94,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6039,
+            "inHandWins": 3353,
+            "inHandWinRate": 55.5,
+            "openingHandGames": 2374,
+            "openingHandWinRate": 54.1
+          }
         },
         {
           "id": "eede6822-c8bc-4344-81a9-bc608245d5b6",
@@ -49365,9 +51242,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/e/eede6822-c8bc-4344-81a9-bc608245d5b6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/e/eede6822-c8bc-4344-81a9-bc608245d5b6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/238/gray-and-adira-forever-joined?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 231,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 5811,
+            "inHandWins": 3027,
+            "inHandWinRate": 52.1,
+            "openingHandGames": 2114,
+            "openingHandWinRate": 49.2
+          }
         },
         {
           "id": "f3e730d7-3fd1-4bd2-a35b-6fb85bfd3c65",
@@ -49393,9 +51277,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/3/f3e730d7-3fd1-4bd2-a35b-6fb85bfd3c65.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/3/f3e730d7-3fd1-4bd2-a35b-6fb85bfd3c65.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/239/hemmer-fixing-what-is-broken?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 177,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7607,
+            "inHandWins": 4061,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 2989,
+            "openingHandWinRate": 55.3
+          }
         },
         {
           "id": "6266506f-fabf-4b53-8f93-6e2115a3e5a4",
@@ -49421,9 +51312,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/2/6266506f-fabf-4b53-8f93-6e2115a3e5a4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/2/6266506f-fabf-4b53-8f93-6e2115a3e5a4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/240/hit-it!?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 240,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4964,
+            "inHandWins": 2571,
+            "inHandWinRate": 51.8,
+            "openingHandGames": 2032,
+            "openingHandWinRate": 52
+          }
         },
         {
           "id": "af92a773-b237-4cd8-b50d-4f7c3b9290ed",
@@ -49451,9 +51349,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/f/af92a773-b237-4cd8-b50d-4f7c3b9290ed.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/f/af92a773-b237-4cd8-b50d-4f7c3b9290ed.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/241/the-inner-light?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 142,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5169,
+            "inHandWins": 2802,
+            "inHandWinRate": 54.2,
+            "openingHandGames": 1980,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "81ad6427-e730-47c9-8310-6d3ca4b10c82",
@@ -49481,9 +51386,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/1/81ad6427-e730-47c9-8310-6d3ca4b10c82.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/1/81ad6427-e730-47c9-8310-6d3ca4b10c82.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/242/kira-nerys-firebrand?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 215,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3843,
+            "inHandWins": 2013,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 1653,
+            "openingHandWinRate": 55.7
+          }
         },
         {
           "id": "245d0430-0967-44f1-8c59-985104a8db30",
@@ -49509,9 +51421,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/4/245d0430-0967-44f1-8c59-985104a8db30.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/4/245d0430-0967-44f1-8c59-985104a8db30.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/243/kirk-commanding-officer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 169,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 9707,
+            "inHandWins": 5197,
+            "inHandWinRate": 53.5,
+            "openingHandGames": 4204,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "0fc50ffc-3b4d-4fb3-898f-c308a63eb6e9",
@@ -49539,9 +51458,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/f/0fc50ffc-3b4d-4fb3-898f-c308a63eb6e9.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/f/0fc50ffc-3b4d-4fb3-898f-c308a63eb6e9.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/244/live-long-and-prosper?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 294,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 3845,
+            "inHandWins": 1869,
+            "inHandWinRate": 48.6,
+            "openingHandGames": 1280,
+            "openingHandWinRate": 45.8
+          }
         },
         {
           "id": "296f1127-14a0-42c4-9e4a-c0d929720748",
@@ -49567,9 +51493,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/9/296f1127-14a0-42c4-9e4a-c0d929720748.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/9/296f1127-14a0-42c4-9e4a-c0d929720748.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/245/locutus-the-one-who-speaks?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 95,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 12591,
+            "inHandWins": 6983,
+            "inHandWinRate": 55.5,
+            "openingHandGames": 5279,
+            "openingHandWinRate": 55
+          }
         },
         {
           "id": "62afa55d-d4ba-48d5-9991-0f8408f9c92c",
@@ -49597,9 +51530,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/2/62afa55d-d4ba-48d5-9991-0f8408f9c92c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/2/62afa55d-d4ba-48d5-9991-0f8408f9c92c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/246/lore-positronic-provocateur?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 259,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 7575,
+            "inHandWins": 3871,
+            "inHandWinRate": 51.1,
+            "openingHandGames": 2783,
+            "openingHandWinRate": 47.6
+          }
         },
         {
           "id": "7b06bbb9-7c6d-4889-b55a-1de77c27fd18",
@@ -49627,9 +51567,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/b/7b06bbb9-7c6d-4889-b55a-1de77c27fd18.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/b/7b06bbb9-7c6d-4889-b55a-1de77c27fd18.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/247/lrell-fierce-visionary?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 41,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 14672,
+            "inHandWins": 8444,
+            "inHandWinRate": 57.6,
+            "openingHandGames": 6371,
+            "openingHandWinRate": 57.6
+          }
         },
         {
           "id": "3507f99b-15fb-4f66-9484-8e8115e7f5de",
@@ -49657,9 +51604,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/5/3507f99b-15fb-4f66-9484-8e8115e7f5de.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/5/3507f99b-15fb-4f66-9484-8e8115e7f5de.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/248/mirror-universe-intrusion?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 179,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7048,
+            "inHandWins": 3761,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 2521,
+            "openingHandWinRate": 46.1
+          }
         },
         {
           "id": "b513dd60-8573-467b-9c6a-855a0ba86fca",
@@ -49688,9 +51642,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/5/b513dd60-8573-467b-9c6a-855a0ba86fca.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/5/b513dd60-8573-467b-9c6a-855a0ba86fca.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/249/nog-ambitious-cadet?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 14,
+          "tier": "A+",
+          "band": "top",
+          "stats": {
+            "inHandGames": 6539,
+            "inHandWins": 3985,
+            "inHandWinRate": 60.9,
+            "openingHandGames": 2417,
+            "openingHandWinRate": 61
+          }
         },
         {
           "id": "2695e76e-c27d-49fc-9ef2-d9eaff449f3d",
@@ -49718,9 +51679,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/6/2695e76e-c27d-49fc-9ef2-d9eaff449f3d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/6/2695e76e-c27d-49fc-9ef2-d9eaff449f3d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/250/phlox-unorthodox-doctor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 270,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 8337,
+            "inHandWins": 4217,
+            "inHandWinRate": 50.6,
+            "openingHandGames": 3386,
+            "openingHandWinRate": 49.3
+          }
         },
         {
           "id": "94ad9063-9663-49d8-b7ba-05be865bd20a",
@@ -49747,9 +51715,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/4/94ad9063-9663-49d8-b7ba-05be865bd20a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/4/94ad9063-9663-49d8-b7ba-05be865bd20a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/251/sarek-federation-ambassador?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 260,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4392,
+            "inHandWins": 2239,
+            "inHandWinRate": 51,
+            "openingHandGames": 1564,
+            "openingHandWinRate": 47.6
+          }
         },
         {
           "id": "6204cfdb-6fb4-4030-96b6-9306c8266bcf",
@@ -49777,9 +51752,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/2/6204cfdb-6fb4-4030-96b6-9306c8266bcf.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/2/6204cfdb-6fb4-4030-96b6-9306c8266bcf.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/252/seven-of-nine?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 284,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 10025,
+            "inHandWins": 4962,
+            "inHandWinRate": 49.5,
+            "openingHandGames": 3724,
+            "openingHandWinRate": 47.8
+          }
         },
         {
           "id": "1be731d5-8b21-4883-91c0-dd9070b1eadd",
@@ -49805,9 +51787,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/b/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/b/1be731d5-8b21-4883-91c0-dd9070b1eadd.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/253/spock-always-your-friend?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 54,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 11345,
+            "inHandWins": 6436,
+            "inHandWinRate": 56.7,
+            "openingHandGames": 4355,
+            "openingHandWinRate": 56.1
+          }
         },
         {
           "id": "171932ba-26da-48e9-b8a2-c71aafe5c6a6",
@@ -49837,9 +51826,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/7/171932ba-26da-48e9-b8a2-c71aafe5c6a6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/7/171932ba-26da-48e9-b8a2-c71aafe5c6a6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/254/the-traveler?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 22,
+          "tier": "A-",
+          "band": "top",
+          "stats": {
+            "inHandGames": 13679,
+            "inHandWins": 8106,
+            "inHandWinRate": 59.3,
+            "openingHandGames": 5269,
+            "openingHandWinRate": 60.7
+          }
         },
         {
           "id": "d1f51765-f336-4ca2-a0f5-e42dc352c0fa",
@@ -49867,9 +51863,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/1/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/1/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/255/vash-freelance-archaeologist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 33,
+          "tier": "B+",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 15475,
+            "inHandWins": 8947,
+            "inHandWinRate": 57.8,
+            "openingHandGames": 6034,
+            "openingHandWinRate": 57.8
+          }
         },
         {
           "id": "b2d1955f-e834-4157-a139-9b6ec94bcd2a",
@@ -49897,9 +51900,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/2/b2d1955f-e834-4157-a139-9b6ec94bcd2a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/2/b2d1955f-e834-4157-a139-9b6ec94bcd2a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/256/worf-honor-bound-warrior?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 202,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 8039,
+            "inHandWins": 4229,
+            "inHandWinRate": 52.6,
+            "openingHandGames": 3470,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "4ab931e9-fb07-4da2-a0d9-acfec2ac9e19",
@@ -49927,7 +51937,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/trk/257/year-of-hell?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 287,
+            "inHandWins": 119,
+            "inHandWinRate": 41.5,
+            "openingHandGames": 91,
+            "openingHandWinRate": 31.9
+          }
         },
         {
           "id": "93f616fe-6906-4e5d-b9fe-b432cccdb0ec",
@@ -49955,9 +51972,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/3/93f616fe-6906-4e5d-b9fe-b432cccdb0ec.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/3/93f616fe-6906-4e5d-b9fe-b432cccdb0ec.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/258/zero-incorporeal-sensate?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 139,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 13954,
+            "inHandWins": 7577,
+            "inHandWinRate": 54.3,
+            "openingHandGames": 5504,
+            "openingHandWinRate": 54.9
+          }
         },
         {
           "id": "55e0a183-4145-472f-8bed-a1f247febe06",
@@ -49982,9 +52006,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/5/55e0a183-4145-472f-8bed-a1f247febe06.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/5/55e0a183-4145-472f-8bed-a1f247febe06.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/259/class-f-shuttlecraft?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 119,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15046,
+            "inHandWins": 8251,
+            "inHandWinRate": 54.8,
+            "openingHandGames": 6077,
+            "openingHandWinRate": 55.3
+          }
         },
         {
           "id": "8bcf6bb5-f689-4d61-8f69-3290eeab539d",
@@ -50009,9 +52040,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/b/8bcf6bb5-f689-4d61-8f69-3290eeab539d.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/b/8bcf6bb5-f689-4d61-8f69-3290eeab539d.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/260/combadge?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 303,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1086,
+            "inHandWins": 512,
+            "inHandWinRate": 47.1,
+            "openingHandGames": 373,
+            "openingHandWinRate": 40.2
+          }
         },
         {
           "id": "cbc4ac70-0a4c-4973-a366-dd67d8901e21",
@@ -50036,9 +52074,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/b/cbc4ac70-0a4c-4973-a366-dd67d8901e21.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/b/cbc4ac70-0a4c-4973-a366-dd67d8901e21.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/261/crystalline-entity?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 80,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 1983,
+            "inHandWins": 1107,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 684,
+            "openingHandWinRate": 50.1
+          }
         },
         {
           "id": "b147f16e-a2d6-4d43-9213-9a2723b0d3ef",
@@ -50063,9 +52108,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/1/b147f16e-a2d6-4d43-9213-9a2723b0d3ef.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/1/b147f16e-a2d6-4d43-9213-9a2723b0d3ef.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/262/cybernetic-specialist?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 165,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15600,
+            "inHandWins": 8355,
+            "inHandWinRate": 53.6,
+            "openingHandGames": 6626,
+            "openingHandWinRate": 52.1
+          }
         },
         {
           "id": "76b039c5-e0a1-410a-954b-52f304e31f7f",
@@ -50090,9 +52142,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/6/76b039c5-e0a1-410a-954b-52f304e31f7f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/6/76b039c5-e0a1-410a-954b-52f304e31f7f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/263/deep-space-9?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 279,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 969,
+            "inHandWins": 485,
+            "inHandWinRate": 50.1,
+            "openingHandGames": 351,
+            "openingHandWinRate": 47.3
+          }
         },
         {
           "id": "ef2d8db7-3f86-4d87-97ca-368444dc7f16",
@@ -50117,9 +52176,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/f/ef2d8db7-3f86-4d87-97ca-368444dc7f16.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/f/ef2d8db7-3f86-4d87-97ca-368444dc7f16.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/264/engineered-explosives?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 288,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1591,
+            "inHandWins": 783,
+            "inHandWinRate": 49.2,
+            "openingHandGames": 587,
+            "openingHandWinRate": 46.2
+          }
         },
         {
           "id": "57e830f5-564d-4899-87c0-74192c561fc8",
@@ -50142,9 +52208,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/7/57e830f5-564d-4899-87c0-74192c561fc8.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/7/57e830f5-564d-4899-87c0-74192c561fc8.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/265/the-holodeck?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 229,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 2623,
+            "inHandWins": 1368,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 940,
+            "openingHandWinRate": 45.4
+          }
         },
         {
           "id": "8c1a2c13-5e36-4707-9d90-18c2e58a2b26",
@@ -50167,9 +52240,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/c/8c1a2c13-5e36-4707-9d90-18c2e58a2b26.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/266/isolinear-processor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 293,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1770,
+            "inHandWins": 862,
+            "inHandWinRate": 48.7,
+            "openingHandGames": 698,
+            "openingHandWinRate": 44.4
+          }
         },
         {
           "id": "ae846f45-d87b-47d4-87f6-2d9aa19c3c40",
@@ -50194,9 +52274,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/e/ae846f45-d87b-47d4-87f6-2d9aa19c3c40.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/e/ae846f45-d87b-47d4-87f6-2d9aa19c3c40.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/267/replicator?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 311,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 1145,
+            "inHandWins": 510,
+            "inHandWinRate": 44.5,
+            "openingHandGames": 458,
+            "openingHandWinRate": 43.4
+          }
         },
         {
           "id": "05735357-3cca-42be-a3ae-5b4fc1fd5f47",
@@ -50219,9 +52306,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/5/05735357-3cca-42be-a3ae-5b4fc1fd5f47.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/5/05735357-3cca-42be-a3ae-5b4fc1fd5f47.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/268/sickbay?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 84,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 6944,
+            "inHandWins": 3873,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 2572,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "289e8ebe-ab0f-466b-a4e6-d5cf8411e724",
@@ -50244,9 +52338,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/8/289e8ebe-ab0f-466b-a4e6-d5cf8411e724.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/8/289e8ebe-ab0f-466b-a4e6-d5cf8411e724.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/269/tea-earl-grey-hot?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 261,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4769,
+            "inHandWins": 2430,
+            "inHandWinRate": 51,
+            "openingHandGames": 1857,
+            "openingHandWinRate": 48.2
+          }
         },
         {
           "id": "3c872f02-80ac-49e3-a777-3526d35ad7cc",
@@ -50272,9 +52373,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/c/3c872f02-80ac-49e3-a777-3526d35ad7cc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/c/3c872f02-80ac-49e3-a777-3526d35ad7cc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/270/tricorder?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 163,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 9680,
+            "inHandWins": 5188,
+            "inHandWinRate": 53.6,
+            "openingHandGames": 4045,
+            "openingHandWinRate": 53.8
+          }
         },
         {
           "id": "c704af22-7c42-45c7-b3a4-b414c4dd8e05",
@@ -50299,9 +52407,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/7/c704af22-7c42-45c7-b3a4-b414c4dd8e05.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/7/c704af22-7c42-45c7-b3a4-b414c4dd8e05.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/271/type-2-phaser?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 287,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4260,
+            "inHandWins": 2099,
+            "inHandWinRate": 49.3,
+            "openingHandGames": 1697,
+            "openingHandWinRate": 44.5
+          }
         },
         {
           "id": "76bf7521-5024-4fdc-9ea1-5e10f2647efb",
@@ -50326,9 +52441,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/6/76bf7521-5024-4fdc-9ea1-5e10f2647efb.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/6/76bf7521-5024-4fdc-9ea1-5e10f2647efb.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/272/uss-cerritos-following-up?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 69,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 20402,
+            "inHandWins": 11462,
+            "inHandWinRate": 56.2,
+            "openingHandGames": 7665,
+            "openingHandWinRate": 53.9
+          }
         },
         {
           "id": "057a4413-6a17-491e-bfd7-6cd427b1a442",
@@ -50353,9 +52475,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/5/057a4413-6a17-491e-bfd7-6cd427b1a442.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/5/057a4413-6a17-491e-bfd7-6cd427b1a442.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/273/uss-enterprise-d-galaxy-class?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 47,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7310,
+            "inHandWins": 4179,
+            "inHandWinRate": 57.2,
+            "openingHandGames": 2792,
+            "openingHandWinRate": 56.7
+          }
         },
         {
           "id": "de8e2bde-b368-4d10-8409-86f5da6997f6",
@@ -50378,9 +52507,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/e/de8e2bde-b368-4d10-8409-86f5da6997f6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/e/de8e2bde-b368-4d10-8409-86f5da6997f6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/274/warp-core?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 278,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12135,
+            "inHandWins": 6080,
+            "inHandWinRate": 50.1,
+            "openingHandGames": 4929,
+            "openingHandWinRate": 49.5
+          }
         },
         {
           "id": "0e9e72ef-3e34-4d19-aec0-b5e1ba84d244",
@@ -50406,9 +52542,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/e/0e9e72ef-3e34-4d19-aec0-b5e1ba84d244.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/e/0e9e72ef-3e34-4d19-aec0-b5e1ba84d244.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/275/andoria?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 92,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 18895,
+            "inHandWins": 10497,
+            "inHandWinRate": 55.6,
+            "openingHandGames": 7660,
+            "openingHandWinRate": 56.3
+          }
         },
         {
           "id": "7dfead74-0625-4f6a-b66b-6d5d363a387c",
@@ -50433,9 +52576,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/d/7dfead74-0625-4f6a-b66b-6d5d363a387c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/d/7dfead74-0625-4f6a-b66b-6d5d363a387c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/276/artificial-anomaly?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 203,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 15246,
+            "inHandWins": 8016,
+            "inHandWinRate": 52.6,
+            "openingHandGames": 5825,
+            "openingHandWinRate": 49.8
+          }
         },
         {
           "id": "ff5254a6-4961-4604-b65b-2eb0ce9b1c82",
@@ -50461,9 +52611,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/f/ff5254a6-4961-4604-b65b-2eb0ce9b1c82.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/f/ff5254a6-4961-4604-b65b-2eb0ce9b1c82.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/277/bajor?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 205,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 14655,
+            "inHandWins": 7699,
+            "inHandWinRate": 52.5,
+            "openingHandGames": 6250,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316",
@@ -50489,9 +52646,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/b/1b7eb998-3ec0-4cbc-a416-5a1e3e5a7316.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 154,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5325,
+            "inHandWins": 2866,
+            "inHandWinRate": 53.8,
+            "openingHandGames": 2257,
+            "openingHandWinRate": 54.4
+          }
         },
         {
           "id": "63e4dc07-c742-41bd-8301-861637908fd1",
@@ -50517,9 +52681,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/6/3/63e4dc07-c742-41bd-8301-861637908fd1.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/279/breeding-pool?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 110,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5686,
+            "inHandWins": 3129,
+            "inHandWinRate": 55,
+            "openingHandGames": 2262,
+            "openingHandWinRate": 55.4
+          }
         },
         {
           "id": "d634424f-9148-46a5-95e3-4965a9226bb4",
@@ -50545,9 +52716,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/6/d634424f-9148-46a5-95e3-4965a9226bb4.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/6/d634424f-9148-46a5-95e3-4965a9226bb4.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/280/cardassia-prime?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 201,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 16240,
+            "inHandWins": 8559,
+            "inHandWinRate": 52.7,
+            "openingHandGames": 6940,
+            "openingHandWinRate": 53.3
+          }
         },
         {
           "id": "5278d354-97c4-4c21-a902-2f9252b151eb",
@@ -50573,9 +52751,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/2/5278d354-97c4-4c21-a902-2f9252b151eb.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/2/5278d354-97c4-4c21-a902-2f9252b151eb.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/281/earth-sector-001?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 73,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 21448,
+            "inHandWins": 12016,
+            "inHandWinRate": 56,
+            "openingHandGames": 8588,
+            "openingHandWinRate": 56.6
+          }
         },
         {
           "id": "02e368bd-ece8-4201-8d1a-4c5287d5cfee",
@@ -50602,9 +52787,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/0/2/02e368bd-ece8-4201-8d1a-4c5287d5cfee.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/0/2/02e368bd-ece8-4201-8d1a-4c5287d5cfee.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/282/federation-outpost?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 237,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 5510,
+            "inHandWins": 2860,
+            "inHandWinRate": 51.9,
+            "openingHandGames": 2224,
+            "openingHandWinRate": 51.2
+          }
         },
         {
           "id": "17fab75f-7ff9-4c50-a6f7-03a85cd275bf",
@@ -50630,9 +52822,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/7/17fab75f-7ff9-4c50-a6f7-03a85cd275bf.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/7/17fab75f-7ff9-4c50-a6f7-03a85cd275bf.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/283/ferenginar?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 74,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 21409,
+            "inHandWins": 11989,
+            "inHandWinRate": 56,
+            "openingHandGames": 8990,
+            "openingHandWinRate": 55.9
+          }
         },
         {
           "id": "e6974579-7e88-4d7f-9b05-93d08167cb17",
@@ -50657,9 +52856,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/6/e6974579-7e88-4d7f-9b05-93d08167cb17.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/6/e6974579-7e88-4d7f-9b05-93d08167cb17.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/284/gaseous-anomaly?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 150,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 15888,
+            "inHandWins": 8565,
+            "inHandWinRate": 53.9,
+            "openingHandGames": 5758,
+            "openingHandWinRate": 50.6
+          }
         },
         {
           "id": "8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6",
@@ -50685,9 +52891,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/285/godless-shrine?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 241,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4175,
+            "inHandWins": 2160,
+            "inHandWinRate": 51.7,
+            "openingHandGames": 1781,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "b7285986-7e08-4969-86ef-452dc5bfdd9f",
@@ -50713,9 +52926,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 221,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4382,
+            "inHandWins": 2294,
+            "inHandWinRate": 52.4,
+            "openingHandGames": 1721,
+            "openingHandWinRate": 52.4
+          }
         },
         {
           "id": "a785dcd0-2df5-4d31-a01a-61fa7a1f1806",
@@ -50742,9 +52962,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/7/a785dcd0-2df5-4d31-a01a-61fa7a1f1806.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/7/a785dcd0-2df5-4d31-a01a-61fa7a1f1806.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/287/nivar-science-academy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 108,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 6541,
+            "inHandWins": 3601,
+            "inHandWinRate": 55.1,
+            "openingHandGames": 2502,
+            "openingHandWinRate": 52.4
+          }
         },
         {
           "id": "dec37ff4-d6e9-4b87-865b-125b17162465",
@@ -50770,9 +52997,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/288/orion?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 65,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 21489,
+            "inHandWins": 12093,
+            "inHandWinRate": 56.3,
+            "openingHandGames": 9134,
+            "openingHandWinRate": 57.7
+          }
         },
         {
           "id": "ad7e18e2-c033-4b6c-86e8-d0e5cc824cfd",
@@ -50798,9 +53032,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/d/ad7e18e2-c033-4b6c-86e8-d0e5cc824cfd.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/d/ad7e18e2-c033-4b6c-86e8-d0e5cc824cfd.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/289/overgrown-tomb?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 114,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5430,
+            "inHandWins": 2985,
+            "inHandWinRate": 55,
+            "openingHandGames": 2236,
+            "openingHandWinRate": 54.9
+          }
         },
         {
           "id": "cd424080-e8ad-4a56-a820-20d8534fba31",
@@ -50825,9 +53066,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/d/cd424080-e8ad-4a56-a820-20d8534fba31.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/d/cd424080-e8ad-4a56-a820-20d8534fba31.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/290/q-continuum?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 48,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 7369,
+            "inHandWins": 4203,
+            "inHandWinRate": 57,
+            "openingHandGames": 2888,
+            "openingHandWinRate": 55.4
+          }
         },
         {
           "id": "f1558d93-8a8a-45e0-bcdc-e6cd42f716dc",
@@ -50853,9 +53101,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/1/f1558d93-8a8a-45e0-bcdc-e6cd42f716dc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/1/f1558d93-8a8a-45e0-bcdc-e6cd42f716dc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/291/qonos?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 132,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 20642,
+            "inHandWins": 11229,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 8929,
+            "openingHandWinRate": 55.6
+          }
         },
         {
           "id": "8422ee4a-9845-429d-bda8-74852168dcba",
@@ -50882,9 +53137,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/8/4/8422ee4a-9845-429d-bda8-74852168dcba.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/8/4/8422ee4a-9845-429d-bda8-74852168dcba.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/292/quarks-bar?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 172,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7272,
+            "inHandWins": 3889,
+            "inHandWinRate": 53.5,
+            "openingHandGames": 2990,
+            "openingHandWinRate": 53.4
+          }
         },
         {
           "id": "c89e7680-9868-4fea-9aaf-6af03bfa0692",
@@ -50910,9 +53172,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/8/c89e7680-9868-4fea-9aaf-6af03bfa0692.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/8/c89e7680-9868-4fea-9aaf-6af03bfa0692.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/293/risa?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 117,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 17809,
+            "inHandWins": 9773,
+            "inHandWinRate": 54.9,
+            "openingHandGames": 7378,
+            "openingHandWinRate": 55.2
+          }
         },
         {
           "id": "1bce111b-b07c-4589-9b6d-f0b5f320808c",
@@ -50938,9 +53207,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/b/1bce111b-b07c-4589-9b6d-f0b5f320808c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/b/1bce111b-b07c-4589-9b6d-f0b5f320808c.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/294/romulus?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 136,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 19236,
+            "inHandWins": 10456,
+            "inHandWinRate": 54.4,
+            "openingHandGames": 7644,
+            "openingHandWinRate": 53.3
+          }
         },
         {
           "id": "a7758cc6-4e18-48a5-8720-5f42b5cd9d31",
@@ -50966,9 +53242,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/7/a7758cc6-4e18-48a5-8720-5f42b5cd9d31.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/7/a7758cc6-4e18-48a5-8720-5f42b5cd9d31.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/295/sacred-foundry?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 197,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 4049,
+            "inHandWins": 2138,
+            "inHandWinRate": 52.8,
+            "openingHandGames": 1707,
+            "openingHandWinRate": 52.4
+          }
         },
         {
           "id": "2f683f37-4291-410d-b179-ed6139c06877",
@@ -50993,9 +53276,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/f/2f683f37-4291-410d-b179-ed6139c06877.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/f/2f683f37-4291-410d-b179-ed6139c06877.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/296/spatial-anomaly?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 162,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 16573,
+            "inHandWins": 8886,
+            "inHandWinRate": 53.6,
+            "openingHandGames": 6412,
+            "openingHandWinRate": 51.9
+          }
         },
         {
           "id": "2da8d3bf-4397-4844-90d6-dd888becc804",
@@ -51018,9 +53308,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/d/2da8d3bf-4397-4844-90d6-dd888becc804.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/d/2da8d3bf-4397-4844-90d6-dd888becc804.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/297/starfleet-academy?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 305,
+          "tier": "F",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 675,
+            "inHandWins": 315,
+            "inHandWinRate": 46.7,
+            "openingHandGames": 250,
+            "openingHandWinRate": 44
+          }
         },
         {
           "id": "a83903c7-fd51-4526-aed2-359e946fea36",
@@ -51046,9 +53343,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/298/steam-vents?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 129,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 4698,
+            "inHandWins": 2562,
+            "inHandWinRate": 54.5,
+            "openingHandGames": 1833,
+            "openingHandWinRate": 54.8
+          }
         },
         {
           "id": "1ee8255a-44f6-4faa-9843-15432bf751ea",
@@ -51074,9 +53378,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/e/1ee8255a-44f6-4faa-9843-15432bf751ea.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/e/1ee8255a-44f6-4faa-9843-15432bf751ea.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/299/stomping-ground?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 125,
+          "tier": "C+",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 5334,
+            "inHandWins": 2919,
+            "inHandWinRate": 54.7,
+            "openingHandGames": 2161,
+            "openingHandWinRate": 54.7
+          }
         },
         {
           "id": "ed62600f-84ae-421e-970a-fd0682c8f280",
@@ -51101,9 +53412,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/d/ed62600f-84ae-421e-970a-fd0682c8f280.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/d/ed62600f-84ae-421e-970a-fd0682c8f280.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/300/subspace-anomaly?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 233,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 12202,
+            "inHandWins": 6350,
+            "inHandWinRate": 52,
+            "openingHandGames": 4763,
+            "openingHandWinRate": 51.1
+          }
         },
         {
           "id": "b9b0589d-f327-46a7-8bac-06b7654c547a",
@@ -51129,9 +53447,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/b/9/b9b0589d-f327-46a7-8bac-06b7654c547a.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/b/9/b9b0589d-f327-46a7-8bac-06b7654c547a.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/301/temple-garden?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 191,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 4762,
+            "inHandWins": 2522,
+            "inHandWinRate": 53,
+            "openingHandGames": 2057,
+            "openingHandWinRate": 52.6
+          }
         },
         {
           "id": "d2000219-0a57-48e6-ab0f-d5ad0fb7bcf6",
@@ -51158,9 +53483,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/2/d2000219-0a57-48e6-ab0f-d5ad0fb7bcf6.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/2/d2000219-0a57-48e6-ab0f-d5ad0fb7bcf6.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/302/temporal-anomaly?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 86,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 17727,
+            "inHandWins": 9877,
+            "inHandWinRate": 55.7,
+            "openingHandGames": 6741,
+            "openingHandWinRate": 53
+          }
         },
         {
           "id": "ca1e60f1-11a9-4bb8-9f6e-5b652b49c517",
@@ -51183,9 +53515,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/a/ca1e60f1-11a9-4bb8-9f6e-5b652b49c517.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/a/ca1e60f1-11a9-4bb8-9f6e-5b652b49c517.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/303/unexplored-territory?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 170,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 42943,
+            "inHandWins": 22983,
+            "inHandWinRate": 53.5,
+            "openingHandGames": 18136,
+            "openingHandWinRate": 52.3
+          }
         },
         {
           "id": "4c881efb-d55b-45fe-9e5a-8a61aec6fbbb",
@@ -51212,9 +53551,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/c/4c881efb-d55b-45fe-9e5a-8a61aec6fbbb.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/c/4c881efb-d55b-45fe-9e5a-8a61aec6fbbb.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/304/the-unicomplex?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 180,
+          "tier": "C-",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 7274,
+            "inHandWins": 3881,
+            "inHandWinRate": 53.4,
+            "openingHandGames": 2833,
+            "openingHandWinRate": 50.6
+          }
         },
         {
           "id": "fc3fe0da-8d93-4f1c-9aad-c2fdc9fe34fc",
@@ -51240,9 +53586,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/c/fc3fe0da-8d93-4f1c-9aad-c2fdc9fe34fc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/c/fc3fe0da-8d93-4f1c-9aad-c2fdc9fe34fc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/305/vulcan?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 152,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 16983,
+            "inHandWins": 9150,
+            "inHandWinRate": 53.9,
+            "openingHandGames": 6858,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "5525d6a6-e532-4047-9da4-bfae7927fecc",
@@ -51268,9 +53621,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg",
           "scryfallUrl": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 204,
+          "tier": "D+",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 4793,
+            "inHandWins": 2520,
+            "inHandWinRate": 52.6,
+            "openingHandGames": 1847,
+            "openingHandWinRate": 51.1
+          }
         },
         {
           "id": "6b2fba64-b85f-42bc-991e-4bb6201b78fb",
@@ -51435,9 +53795,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/f/5/f57d8134-4ec9-40f2-8d7b-560f246215a5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/f/5/f57d8134-4ec9-40f2-8d7b-560f246215a5.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/1/mikaeus-the-lunarch?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 158,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 508,
+            "inHandWins": 273,
+            "inHandWinRate": 53.7,
+            "openingHandGames": 192,
+            "openingHandWinRate": 53.6
+          }
         },
         {
           "id": "362e20d5-5e7f-4367-86d0-ac5fc556682d",
@@ -51464,7 +53831,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/2/flare-of-fortitude?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 69,
+            "inHandWins": 31,
+            "inHandWinRate": 44.9,
+            "openingHandGames": 24,
+            "openingHandWinRate": 29.2
+          }
         },
         {
           "id": "cac2da3a-b0a3-49c6-a988-4cd964e49bb5",
@@ -51493,9 +53867,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/a/cac2da3a-b0a3-49c6-a988-4cd964e49bb5.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/a/cac2da3a-b0a3-49c6-a988-4cd964e49bb5.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/3/kenrith-the-returned-king?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 151,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 670,
+            "inHandWins": 361,
+            "inHandWinRate": 53.9,
+            "openingHandGames": 268,
+            "openingHandWinRate": 50.4
+          }
         },
         {
           "id": "7002530b-41cf-4b2e-9ccd-4fd305364c6b",
@@ -51526,7 +53907,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/4/sisay-weatherlight-captain?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 113,
+            "inHandWins": 52,
+            "inHandWinRate": 46,
+            "openingHandGames": 39,
+            "openingHandWinRate": 41
+          }
         },
         {
           "id": "1ddcb7a0-d5ab-44e3-8579-657c2b6c0222",
@@ -51556,7 +53944,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/5/thada-adel-acquisitor?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 379,
+            "inHandWins": 185,
+            "inHandWinRate": 48.8,
+            "openingHandGames": 139,
+            "openingHandWinRate": 39.6
+          }
         },
         {
           "id": "9782a592-6c58-4c9b-af34-d1af28c97dac",
@@ -51583,7 +53978,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/6/empress-galina?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 450,
+            "inHandWins": 235,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 150,
+            "openingHandWinRate": 46.7
+          }
         },
         {
           "id": "158bbb41-a954-4bd2-8414-8bf1c275f7cf",
@@ -51610,7 +54012,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/7/arcum-dagsson?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 46,
+            "inHandWins": 22,
+            "inHandWinRate": 47.8,
+            "openingHandGames": 18,
+            "openingHandWinRate": 50
+          }
         },
         {
           "id": "426bd73c-67d2-4f9a-8fd9-214ccacb1d7d",
@@ -51639,7 +54048,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/8/bruvac-the-grandiloquent?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 19,
+            "inHandWins": 12,
+            "inHandWinRate": 63.2,
+            "openingHandGames": 3,
+            "openingHandWinRate": 33.3
+          }
         },
         {
           "id": "5d041b08-0021-438a-80fd-ca54839ffe5e",
@@ -51668,7 +54084,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/9/decree-of-pain?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 472,
+            "inHandWins": 282,
+            "inHandWinRate": 59.7,
+            "openingHandGames": 161,
+            "openingHandWinRate": 55.3
+          }
         },
         {
           "id": "40a91407-3463-4a72-9a5d-497a877e7125",
@@ -51693,9 +54116,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/10/drivnod-carnage-dominus?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 262,
+          "tier": "D",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 503,
+            "inHandWins": 256,
+            "inHandWinRate": 50.9,
+            "openingHandGames": 181,
+            "openingHandWinRate": 47
+          }
         },
         {
           "id": "c68629ff-72b3-40a2-b578-cddb6ddb4ccf",
@@ -51722,9 +54152,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/11/sheoldred-the-apocalypse?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 11,
+          "tier": "A+",
+          "band": "top",
+          "stats": {
+            "inHandGames": 610,
+            "inHandWins": 377,
+            "inHandWinRate": 61.8,
+            "openingHandGames": 247,
+            "openingHandWinRate": 59.5
+          }
         },
         {
           "id": "cb853023-8e88-4af6-9257-ef465c7844c6",
@@ -51751,7 +54188,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/12/torbran-thane-of-red-fell?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 446,
+            "inHandWins": 258,
+            "inHandWinRate": 57.8,
+            "openingHandGames": 175,
+            "openingHandWinRate": 64
+          }
         },
         {
           "id": "2c0b7e4c-5895-4fcf-809d-9be5fb69ecff",
@@ -51776,9 +54220,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/13/loot-exuberant-explorer?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 85,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 664,
+            "inHandWins": 370,
+            "inHandWinRate": 55.7,
+            "openingHandGames": 269,
+            "openingHandWinRate": 53.9
+          }
         },
         {
           "id": "1a4903bb-3df8-4852-a655-62d0757421c7",
@@ -51803,9 +54254,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/14/rishkar-peema-renegade?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 68,
+          "tier": "B-",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 662,
+            "inHandWins": 372,
+            "inHandWinRate": 56.2,
+            "openingHandGames": 275,
+            "openingHandWinRate": 53.5
+          }
         },
         {
           "id": "9845bd74-326f-4506-87f9-ead7d2fa6cfa",
@@ -51833,9 +54291,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/9/8/9845bd74-326f-4506-87f9-ead7d2fa6cfa.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/9/8/9845bd74-326f-4506-87f9-ead7d2fa6cfa.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/15/bristly-bill-spine-sower?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 6,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 695,
+            "inHandWins": 437,
+            "inHandWinRate": 62.9,
+            "openingHandGames": 279,
+            "openingHandWinRate": 66.3
+          }
         },
         {
           "id": "d25109e0-f9dd-4cc4-b58f-9e05fb979052",
@@ -51864,7 +54329,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/16/sen-triplets?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 415,
+            "inHandWins": 219,
+            "inHandWinRate": 52.8,
+            "openingHandGames": 153,
+            "openingHandWinRate": 46.4
+          }
         },
         {
           "id": "70a62c18-ccce-4c6a-8a72-9300c03b2c83",
@@ -51892,9 +54364,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/7/0/70a62c18-ccce-4c6a-8a72-9300c03b2c83.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/7/0/70a62c18-ccce-4c6a-8a72-9300c03b2c83.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/17/tatyova-benthic-druid?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 43,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 576,
+            "inHandWins": 331,
+            "inHandWinRate": 57.5,
+            "openingHandGames": 200,
+            "openingHandWinRate": 52
+          }
         },
         {
           "id": "2a22afed-3256-4f19-8f0a-d28461ea7263",
@@ -51922,7 +54401,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/18/hull-breach?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 124,
+            "inHandWins": 51,
+            "inHandWinRate": 41.1,
+            "openingHandGames": 54,
+            "openingHandWinRate": 40.7
+          }
         },
         {
           "id": "8a4eed16-2ac2-4d99-b2bf-7182e184c3cb",
@@ -51951,7 +54437,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/19/isshin-two-heavens-as-one?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 46,
+            "inHandWins": 24,
+            "inHandWinRate": 52.2,
+            "openingHandGames": 20,
+            "openingHandWinRate": 45
+          }
         },
         {
           "id": "528f2bfb-c09f-4bb9-a92f-6fcf23525046",
@@ -51979,9 +54472,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/5/2/528f2bfb-c09f-4bb9-a92f-6fcf23525046.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/5/2/528f2bfb-c09f-4bb9-a92f-6fcf23525046.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/20/ertai-resurrected?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 40,
+          "tier": "B",
+          "band": "strong",
+          "stats": {
+            "inHandGames": 554,
+            "inHandWins": 319,
+            "inHandWinRate": 57.6,
+            "openingHandGames": 180,
+            "openingHandWinRate": 51.7
+          }
         },
         {
           "id": "c452702c-4780-4f1f-aa96-38342943043c",
@@ -52009,7 +54509,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/21/jhoira-weatherlight-captain?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 405,
+            "inHandWins": 218,
+            "inHandWinRate": 53.8,
+            "openingHandGames": 152,
+            "openingHandWinRate": 55.3
+          }
         },
         {
           "id": "ed9010d9-3ebc-4374-b7d0-56660fbc49a2",
@@ -52037,7 +54544,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/22/captain-sisay?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 379,
+            "inHandWins": 205,
+            "inHandWinRate": 54.1,
+            "openingHandGames": 158,
+            "openingHandWinRate": 51.3
+          }
         },
         {
           "id": "8ffdcede-29bf-45c2-9f5a-dee72748c424",
@@ -52066,7 +54580,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/23/riku-of-many-paths?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 175,
+            "inHandWins": 85,
+            "inHandWinRate": 48.6,
+            "openingHandGames": 69,
+            "openingHandWinRate": 52.2
+          }
         },
         {
           "id": "e5fb20b1-2270-463a-b307-e337ceb1fd47",
@@ -52095,9 +54616,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/e/5/e5fb20b1-2270-463a-b307-e337ceb1fd47.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/e/5/e5fb20b1-2270-463a-b307-e337ceb1fd47.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/24/prosper-tome-bound?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 5,
+          "tier": "S",
+          "band": "top",
+          "stats": {
+            "inHandGames": 573,
+            "inHandWins": 364,
+            "inHandWinRate": 63.5,
+            "openingHandGames": 227,
+            "openingHandWinRate": 63.9
+          }
         },
         {
           "id": "54820d80-f32e-4e2f-a0e2-4db781444217",
@@ -52125,7 +54653,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/25/stella-lee-wild-card?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 419,
+            "inHandWins": 234,
+            "inHandWinRate": 55.8,
+            "openingHandGames": 145,
+            "openingHandWinRate": 53.8
+          }
         },
         {
           "id": "642ac210-8933-40bc-b8e0-c7461fdbe05b",
@@ -52155,7 +54690,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/26/mogis-god-of-slaughter?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 329,
+            "inHandWins": 151,
+            "inHandWinRate": 45.9,
+            "openingHandGames": 121,
+            "openingHandWinRate": 45.5
+          }
         },
         {
           "id": "d291660e-cbbc-4b69-bbc8-2c905f70dd0b",
@@ -52182,7 +54724,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/27/minamo-school-at-waters-edge?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 378,
+            "inHandWins": 180,
+            "inHandWinRate": 47.6,
+            "openingHandGames": 140,
+            "openingHandWinRate": 44.3
+          }
         },
         {
           "id": "3e2c6447-e599-4b89-8a34-e46aa306a3f7",
@@ -52205,9 +54754,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/28/talon-gates-of-madara?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 295,
+          "tier": "D-",
+          "band": "filler",
+          "stats": {
+            "inHandGames": 671,
+            "inHandWins": 326,
+            "inHandWinRate": 48.6,
+            "openingHandGames": 254,
+            "openingHandWinRate": 48
+          }
         },
         {
           "id": "c1649447-4442-44ce-90f6-a328c123623b",
@@ -52234,7 +54790,14 @@ window.LIMITED_PREP_DATA = {
           "scryfallUrl": "https://scryfall.com/card/sds/29/phyrexian-tower?utm_source=api",
           "rank": null,
           "tier": null,
-          "band": "unrated"
+          "band": "unrated",
+          "stats": {
+            "inHandGames": 200,
+            "inHandWins": 102,
+            "inHandWinRate": 51,
+            "openingHandGames": 66,
+            "openingHandWinRate": 57.6
+          }
         },
         {
           "id": "df6930d1-2ce3-4257-a212-0e562a1b152c",
@@ -52259,9 +54822,16 @@ window.LIMITED_PREP_DATA = {
           "imageSource": "https://cards.scryfall.io/small/front/d/f/df6930d1-2ce3-4257-a212-0e562a1b152c.jpg",
           "trainingImageSource": "https://cards.scryfall.io/normal/front/d/f/df6930d1-2ce3-4257-a212-0e562a1b152c.jpg",
           "scryfallUrl": "https://scryfall.com/card/sds/30/shizo-deaths-storehouse?utm_source=api",
-          "rank": null,
-          "tier": null,
-          "band": "unrated"
+          "rank": 144,
+          "tier": "C",
+          "band": "playable",
+          "stats": {
+            "inHandGames": 614,
+            "inHandWins": 332,
+            "inHandWinRate": 54.1,
+            "openingHandGames": 249,
+            "openingHandWinRate": 54.2
+          }
         }
       ]
     }

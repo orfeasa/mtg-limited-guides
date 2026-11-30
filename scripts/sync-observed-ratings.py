@@ -32,7 +32,12 @@ def stat(title_id, field):
         result += (values[j] or 0) if values and len(values) > j else 0
     return result
 cards = json.loads((ROOT / 'data' / config['dataFile']).read_text())['cards']
-by_front = {c['name'].split(' // ')[0]: c for c in cards if not c['typeLine'].startswith('Basic Land')}
+
+def card_name_key(name):
+    # Untapped and Scryfall can spell an ellipsis differently.
+    return re.sub(r'\s*(?:\.\s*\.\s*\.|…)', '...', name.split(' // ')[0])
+
+by_front = {card_name_key(c['name']): c for c in cards if not c['typeLine'].startswith('Basic Land')}
 assert len(by_front) == len([c for c in cards if not c['typeLine'].startswith('Basic Land')])
 rows = {}
 rank = 0
@@ -42,9 +47,9 @@ for chunk in re.split(r'<span[^>]*>Tier</span>', page)[1:]:
     assert tier in ['S','A+','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F','?'], tier
     for title_id, body in re.findall(r'<a href="[^" ]*/card-data\?includingCards=(\d+)"[^>]*>(.*?)</a>', chunk, re.S):
         name = html.unescape(re.search(r'<img alt="([^"]+)"', body)[1])
-        if name not in by_front:
-            continue  # Bonus-sheet cards are outside this guide's imported card file.
-        card = by_front[name]
+        card = by_front.get(card_name_key(name))
+        if card is None:
+            continue  # Source cards can fall outside the guide's imported card file.
         assert card['id'] not in rows, f'Duplicate source card: {name}'
         games, wins = stat(title_id, 'available_games'), stat(title_id, 'available_wins')
         opening, opening_wins = stat(title_id, 'in_opening_hands'), stat(title_id, 'in_opening_hand_wins')

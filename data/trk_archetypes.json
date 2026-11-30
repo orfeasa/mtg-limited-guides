@@ -1,7 +1,7 @@
 {
   "version": 1,
   "set": "TRK",
-  "status": "provisional",
+  "status": "observed",
   "official": {
     "label": "Wizards of the Coast prerelease archetype guide",
     "url": "https://magic.wizards.com/en/news/feature/star-trek-prerelease-guide"
@@ -12,20 +12,121 @@
       "shortLabel": "Draft",
       "eventType": "PremierDraft",
       "headline": "Learn what each colour pair is trying to do.",
-      "guidance": "These are the official Draft themes. Check that the enablers and payoffs reach you before committing; the order below is not a power ranking.",
+      "guidance": "Use the results to compare colour pairs, then check which enablers and payoffs reach you before committing to a plan.",
       "source": {
         "label": "17Lands deck colour data",
         "url": "https://www.17lands.com/deck_color_data?expansion=TRK&format=PremierDraft&time_period=ALL_TIME",
         "scope": "17Lands users · all ranks · all time"
       },
       "observed": {
-        "status": "pending",
-        "capturedAt": null,
-        "twoColourGames": 0,
-        "supportedGames": 0,
-        "supportedShare": null,
-        "topPair": null,
-        "pairs": []
+        "status": "available",
+        "capturedAt": "2026-11-30T15:07:47.618Z",
+        "twoColourGames": 160611,
+        "supportedGames": 160611,
+        "supportedShare": 100,
+        "topPair": "BR",
+        "pairs": [
+          {
+            "id": "BR",
+            "name": "Rakdos (BR)",
+            "wins": 19761,
+            "games": 34027,
+            "winRate": 58.07,
+            "supported": true,
+            "overallRank": 1,
+            "supportedRank": 1
+          },
+          {
+            "id": "RG",
+            "name": "Gruul (RG)",
+            "wins": 15071,
+            "games": 26044,
+            "winRate": 57.87,
+            "supported": true,
+            "overallRank": 2,
+            "supportedRank": 2
+          },
+          {
+            "id": "BG",
+            "name": "Golgari (BG)",
+            "wins": 7919,
+            "games": 13719,
+            "winRate": 57.72,
+            "supported": true,
+            "overallRank": 3,
+            "supportedRank": 3
+          },
+          {
+            "id": "RW",
+            "name": "Boros (RW)",
+            "wins": 10324,
+            "games": 18258,
+            "winRate": 56.55,
+            "supported": true,
+            "overallRank": 4,
+            "supportedRank": 4
+          },
+          {
+            "id": "UR",
+            "name": "Izzet (UR)",
+            "wins": 7782,
+            "games": 13826,
+            "winRate": 56.29,
+            "supported": true,
+            "overallRank": 5,
+            "supportedRank": 5
+          },
+          {
+            "id": "WU",
+            "name": "Azorius (WU)",
+            "wins": 4368,
+            "games": 8009,
+            "winRate": 54.54,
+            "supported": true,
+            "overallRank": 6,
+            "supportedRank": 6
+          },
+          {
+            "id": "GU",
+            "name": "Simic (GU)",
+            "wins": 2638,
+            "games": 4873,
+            "winRate": 54.14,
+            "supported": true,
+            "overallRank": 7,
+            "supportedRank": 7
+          },
+          {
+            "id": "WB",
+            "name": "Orzhov (WB)",
+            "wins": 11901,
+            "games": 22023,
+            "winRate": 54.04,
+            "supported": true,
+            "overallRank": 8,
+            "supportedRank": 8
+          },
+          {
+            "id": "GW",
+            "name": "Selesnya (GW)",
+            "wins": 4735,
+            "games": 8866,
+            "winRate": 53.41,
+            "supported": true,
+            "overallRank": 9,
+            "supportedRank": 9
+          },
+          {
+            "id": "UB",
+            "name": "Dimir (UB)",
+            "wins": 5462,
+            "games": 10966,
+            "winRate": 49.81,
+            "supported": true,
+            "overallRank": 10,
+            "supportedRank": 10
+          }
+        ]
       }
     },
     "sealed": {
@@ -40,13 +141,114 @@
         "scope": "17Lands users · all ranks · all time"
       },
       "observed": {
-        "status": "pending",
-        "capturedAt": null,
-        "twoColourGames": 0,
-        "supportedGames": 0,
-        "supportedShare": null,
-        "topPair": null,
-        "pairs": []
+        "status": "available",
+        "capturedAt": "2026-11-30T15:07:47.618Z",
+        "twoColourGames": 14897,
+        "supportedGames": 14897,
+        "supportedShare": 100,
+        "topPair": "BG",
+        "pairs": [
+          {
+            "id": "BG",
+            "name": "Golgari (BG)",
+            "wins": 844,
+            "games": 1398,
+            "winRate": 60.37,
+            "supported": true,
+            "overallRank": 1,
+            "supportedRank": 1
+          },
+          {
+            "id": "RW",
+            "name": "Boros (RW)",
+            "wins": 947,
+            "games": 1573,
+            "winRate": 60.2,
+            "supported": true,
+            "overallRank": 2,
+            "supportedRank": 2
+          },
+          {
+            "id": "RG",
+            "name": "Gruul (RG)",
+            "wins": 1371,
+            "games": 2293,
+            "winRate": 59.79,
+            "supported": true,
+            "overallRank": 3,
+            "supportedRank": 3
+          },
+          {
+            "id": "BR",
+            "name": "Rakdos (BR)",
+            "wins": 1879,
+            "games": 3184,
+            "winRate": 59.01,
+            "supported": true,
+            "overallRank": 4,
+            "supportedRank": 4
+          },
+          {
+            "id": "WU",
+            "name": "Azorius (WU)",
+            "wins": 325,
+            "games": 560,
+            "winRate": 58.04,
+            "supported": true,
+            "overallRank": 5,
+            "supportedRank": 5
+          },
+          {
+            "id": "GW",
+            "name": "Selesnya (GW)",
+            "wins": 594,
+            "games": 1034,
+            "winRate": 57.45,
+            "supported": true,
+            "overallRank": 6,
+            "supportedRank": 6
+          },
+          {
+            "id": "UR",
+            "name": "Izzet (UR)",
+            "wins": 342,
+            "games": 599,
+            "winRate": 57.1,
+            "supported": true,
+            "overallRank": 7,
+            "supportedRank": 7
+          },
+          {
+            "id": "GU",
+            "name": "Simic (GU)",
+            "wins": 240,
+            "games": 425,
+            "winRate": 56.47,
+            "supported": true,
+            "overallRank": 8,
+            "supportedRank": 8
+          },
+          {
+            "id": "WB",
+            "name": "Orzhov (WB)",
+            "wins": 1488,
+            "games": 2704,
+            "winRate": 55.03,
+            "supported": true,
+            "overallRank": 9,
+            "supportedRank": 9
+          },
+          {
+            "id": "UB",
+            "name": "Dimir (UB)",
+            "wins": 599,
+            "games": 1127,
+            "winRate": 53.15,
+            "supported": true,
+            "overallRank": 10,
+            "supportedRank": 10
+          }
+        ]
       }
     }
   },
@@ -282,5 +484,5 @@
       }
     }
   ],
-  "authoredAt": "2026-10-31"
+  "authoredAt": "2026-11-30"
 }

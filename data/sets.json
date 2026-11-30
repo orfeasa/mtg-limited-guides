@@ -175,16 +175,16 @@
       "previewEndsOn": "2026-10-30",
       "cardMemory": false,
       "prepLabel": "Limited guide",
-      "prepDefaultFormat": "sealed",
-      "archetypeDefaultFormat": "sealed",
+      "prepDefaultFormat": "draft",
+      "archetypeDefaultFormat": "draft",
       "archetypesTitle": "Ten plans for your crew",
-      "subtitle": "Prepare your Sealed pool. Learn the crew, the ships and the interactions.",
+      "subtitle": "Practise Draft tiers and learn how the crew and ships fit together.",
       "guideTitle": "Build a crew with a plan.",
-      "guideBody": "Learn the mechanics, explore the colour pairs and prepare to build from six Play Boosters.",
+      "guideBody": "Practise published Draft tiers, compare the colour pairs and learn which cards make each plan work.",
       "guideFacts": [
-        "Sealed-first preparation",
+        "Premier Draft tiers",
         "Main set + Stardates bonus sheet",
-        "Draft archetypes and rules practice"
+        "Draft and Sealed reference"
       ],
       "rating": {
         "status": "pending",
@@ -197,6 +197,9 @@
         "label": "Scryfall · TRK and SDS card files",
         "url": "https://scryfall.com/search?q=set%3Atrk+or+set%3Asds"
       },
+      "observedRatingsFile": "trk_observed_ratings.json",
+      "observedTraining": {"scope": "rated-cards", "confirmedAt": "2026-11-30"},
+      "observedRatingsUrl": "https://mtga.untapped.gg/limited/draft/star-trek/pick-order",
       "officialUrl": "https://magic.wizards.com/en/products/star-trek/card-image-gallery",
       "cardSources": [
         {
