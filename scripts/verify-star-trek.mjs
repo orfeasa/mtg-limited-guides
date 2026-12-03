@@ -46,9 +46,10 @@ assert(!set.prep.twoHeadedGiant);
 assert.equal(set.archetypes.archetypes.length, 10);
 assert(set.archetypes.archetypes.every((pair) => pair.signposts.length === 2));
 assert(set.prep.keyCards.every((card) => card.better && card.watch));
-for (const date of ["2026-10-31", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-30", "2027-01-01"]) {
+const observedCapturedOn = set.observedRatings?.capturedAt?.slice(0, 10);
+for (const date of [observedCapturedOn, "2026-10-31", "2026-11-06", "2026-11-10", "2026-11-13", "2026-11-30", "2027-01-01"]) {
   const state = context.window.SET_LIFECYCLE.resolve(set, date);
-  if (!manifest.observedTraining || date < manifest.observedTraining.confirmedAt) {
+  if (!manifest.observedTraining || date < manifest.observedTraining.confirmedAt || !observedCapturedOn || date < observedCapturedOn) {
     assert.equal(state.views.join(","), "prep,archetypes,atlas");
     assert.equal(state.defaultView, "atlas");
     assert.equal(state.training, false);
