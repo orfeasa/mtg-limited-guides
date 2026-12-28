@@ -1,5 +1,5 @@
 /* Generated static cache manifest. */
-const CACHE = "limited-prep-5fbed29c89f8";
+const CACHE = "limited-prep-39b54846c147";
 const ASSETS = [
   "./",
   "./index.html",
@@ -923,7 +923,14 @@ const ASSETS = [
   "./assets/cards/trk/d291660e-cbbc-4b69-bbc8-2c905f70dd0b.jpg",
   "./assets/cards/trk/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg",
   "./assets/cards/trk/c1649447-4442-44ce-90f6-a328c123623b.jpg",
-  "./assets/cards/trk/df6930d1-2ce3-4257-a212-0e562a1b152c.jpg"
+  "./assets/cards/trk/df6930d1-2ce3-4257-a212-0e562a1b152c.jpg",
+  "./assets/cards/nau/89906965-c35a-444e-8f18-535e8b428dfe.jpg",
+  "./assets/cards/nau/1ae63298-f198-4304-acca-d867835130d4.jpg",
+  "./assets/cards/nau/68803f4c-4be7-489d-9edf-474e15d70191.jpg",
+  "./assets/cards/nau/85960e36-fe7b-4ec2-8e97-bcb41966a3f7.jpg",
+  "./assets/cards/nau/5079439a-9acc-4460-bf75-f33400a318d3.jpg",
+  "./assets/cards/nau/44d033bb-4027-43d1-9ade-8c8ded1efaa6.jpg",
+  "./assets/cards/nau/5d24978d-05e2-4417-8d4b-3ffd688b1f24.jpg"
 ];
 
 const fetchAndCache = async (request) => {

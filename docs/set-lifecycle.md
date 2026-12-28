@@ -42,6 +42,7 @@ The existing `stage` field is a descriptive snapshot (`preview`, `complete`, `ob
 
 | Set | Final scheduled reveal | Full file verified | Prerelease | Arena | Retail release | Current ratings verified |
 | --- | --- | --- | --- | --- | --- | --- |
+| Nauctis: The Sunken Realm | Pending | Pending | 2027-01-29 | 2027-02-02 | 2027-02-05 | Pending |
 | Star Trek | 2026-10-30 | 2026-10-31 | 2026-11-06 | 2026-11-10 | 2026-11-13 | Pending |
 | Reality Fracture | 2026-09-18 | 2026-09-18 | 2026-09-25 | 2026-09-29 | 2026-10-02 | Pending |
 | The Hobbit | Not recorded | 2026-09-08 | Not recorded | Not recorded | 2026-08-14 | 2026-09-20 |

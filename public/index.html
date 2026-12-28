@@ -10,7 +10,7 @@
     <link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="stylesheet" href="styles.css?v=5dcacab672e4">
+    <link rel="stylesheet" href="styles.css?v=236418a711dc">
   </head>
   <body>
     <!--
@@ -27,6 +27,10 @@
       <div class="header-inner">
         <div class="brand-block">
           <svg class="brand-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <g class="mark-nauctis" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <circle cx="32" cy="32" r="27"/>
+              <path d="M6 37q7 6 13 0t13 0 13 0 13 0M10 46q6 4 11 0t11 0 11 0 11 0M32 36V12m-5 6 5-6 5 6M19 20q0 10 13 10t13-10"/>
+            </g>
             <g class="mark-atlas">
               <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="2"/>
               <path d="M32 10 38 28 54 32 38 36 32 54 26 36 10 32 26 28Z" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -338,6 +342,8 @@
               <select id="preview-since"></select>
             </label>
           </div>
+          <details id="atlas-options" open>
+            <summary hidden>Filter, sort and resize cards</summary>
           <div class="atlas-tools atlas-filters">
             <label for="atlas-colour"><span>Colour</span><select id="atlas-colour">
               <option value="all">All colours</option><option value="W">White</option><option value="U">Blue</option><option value="B">Black</option><option value="R">Red</option><option value="G">Green</option><option value="M">Multicolour</option><option value="C">Colourless</option>
@@ -361,6 +367,7 @@
             </select></label>
             <button id="atlas-clear-filters" class="text-button" type="button" hidden>Clear filters</button>
           </div>
+          </details>
           <div class="atlas-lookup" id="atlas-lookup">
             <nav id="color-navigation" class="color-navigation" aria-label="Jump to card colour"></nav>
             <div class="atlas-search-row">
@@ -405,7 +412,7 @@
       </div>
     </dialog>
     <noscript><p class="noscript">Enable JavaScript to choose a set, study its cards and archetypes, and save preparation progress on this browser.</p></noscript>
-    <script src="data.js?v=d88a16a62b9d"></script>
+    <script src="data.js?v=2c96ce9a3aa2"></script>
     <script src="lifecycle.js?v=4be9eb28eaf9"></script>
     <script src="rules-text.js?v=02607a96920a"></script>
     <script src="early-evidence.js?v=c98a7e977df0"></script>
@@ -413,6 +420,6 @@
     <script src="prep.js?v=4767d9b36a31"></script>
     <script src="memory.js?v=c06c6103e9f8"></script>
     <script src="archetype-study.js?v=6f7d8fa90081"></script>
-    <script src="app.js?v=17c11c19e544"></script>
+    <script src="app.js?v=ca15f9b1db73"></script>
   </body>
 </html>

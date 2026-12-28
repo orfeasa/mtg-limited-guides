@@ -54834,6 +54834,283 @@ window.LIMITED_PREP_DATA = {
           }
         }
       ]
+    },
+    {
+      "id": "nau",
+      "code": "NAU",
+      "adapter": "preview",
+      "dataFile": "nau_preview.json",
+      "sealedNotesFile": "nau_sealed.json",
+      "name": "Nauctis: The Sunken Realm",
+      "productName": "Nauctis: The Sunken Realm",
+      "theme": "nauctis",
+      "themeColor": "#06384a",
+      "stage": "preview",
+      "lifecycle": {
+        "fullSetConfirmedAt": null,
+        "ratingsConfirmedAt": null,
+        "source": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm"
+      },
+      "releaseDate": "2027-02-05",
+      "prereleaseDate": "2027-01-29",
+      "arenaDate": "2027-02-02",
+      "previewEndsOn": null,
+      "prepDefaultFormat": "sealed",
+      "archetypeDefaultFormat": "sealed",
+      "subtitle": "Sealed prep · Open a card for building tips.",
+      "rating": {
+        "status": "pending",
+        "label": "Ratings pending",
+        "source": null,
+        "capturedAt": null,
+        "url": null
+      },
+      "cardSource": {
+        "label": "Scryfall · NAU",
+        "url": "https://scryfall.com/sets/nau"
+      },
+      "cardSources": [
+        {
+          "code": "NAU",
+          "label": "Main set"
+        }
+      ],
+      "cardCount": 7,
+      "browseCardCount": 7,
+      "previewCapturedAt": "2026-12-28T17:43:56.915Z",
+      "observedRatings": null,
+      "draftDecisions": null,
+      "archetypes": null,
+      "earlyDraftSignals": null,
+      "prep": null,
+      "earlyEvidence": null,
+      "cards": [
+        {
+          "id": "89906965-c35a-444e-8f18-535e8b428dfe",
+          "name": "Calmwater Mentor",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "5",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "W",
+          "colors": [
+            "W"
+          ],
+          "manaCost": "{2}{W}{W}",
+          "manaValue": 4,
+          "typeLine": "Creature — Seal Monk",
+          "oracleText": "When this creature enters, you may search your library for up to two creature cards with power 2 or less, reveal them, put them into your hand, then shuffle.",
+          "rarity": "mythic",
+          "keywords": [],
+          "image": "assets/cards/nau/89906965-c35a-444e-8f18-535e8b428dfe.jpg",
+          "trainingImage": "assets/cards-large/nau/89906965-c35a-444e-8f18-535e8b428dfe.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/8/9/89906965-c35a-444e-8f18-535e8b428dfe.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/8/9/89906965-c35a-444e-8f18-535e8b428dfe.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/5/calmwater-mentor?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "Several small creatures that still matter late. Look for a flyer to finish the game and a creature with a useful enters ability.",
+            "watchFor": "Count power, not mana value. With only two hits in your deck, drawing either one early leaves Mentor short of a full refill."
+          }
+        },
+        {
+          "id": "1ae63298-f198-4304-acca-d867835130d4",
+          "name": "Salinae, the Ocean Mother",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "70",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "U",
+          "colors": [
+            "U"
+          ],
+          "manaCost": "{6}{U}{U}",
+          "manaValue": 8,
+          "typeLine": "Legendary Creature — Whale God",
+          "oracleText": "This spell costs {X} less to cast, where X is your devotion to blue. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)\nTrample\nWhenever you cast an artifact or creature spell, copy it, except the copy is a 1/1 Fish creature in addition to its other types. (The copy becomes a token.)",
+          "rarity": "mythic",
+          "keywords": [
+            "Trample"
+          ],
+          "image": "assets/cards/nau/1ae63298-f198-4304-acca-d867835130d4.jpg",
+          "trainingImage": "assets/cards-large/nau/1ae63298-f198-4304-acca-d867835130d4.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/1/a/1ae63298-f198-4304-acca-d867835130d4.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/1/a/1ae63298-f198-4304-acca-d867835130d4.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/70/salinae-the-ocean-mother?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "Cheap blue permanents that stick around. Three blue symbols on the battlefield bring Salinae down to five mana.",
+            "watchFor": "Save a cheap creature with an enters ability for after Salinae resolves. The Fish copy gets that ability too."
+          }
+        },
+        {
+          "id": "68803f4c-4be7-489d-9edf-474e15d70191",
+          "name": "Tecton, Malignant Ruin",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "121",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "B",
+          "colors": [
+            "B"
+          ],
+          "manaCost": "{6}{B}{B}",
+          "manaValue": 8,
+          "typeLine": "Legendary Creature — Elemental Kraken",
+          "oracleText": "Fathomless descent — This spell costs {1} less to cast for each permanent card in your graveyard.\nMenace, deathtouch\nWhenever you sacrifice another permanent, draw a card.",
+          "rarity": "mythic",
+          "keywords": [
+            "Fathomless descent",
+            "Menace",
+            "Deathtouch"
+          ],
+          "image": "assets/cards/nau/68803f4c-4be7-489d-9edf-474e15d70191.jpg",
+          "trainingImage": "assets/cards-large/nau/68803f4c-4be7-489d-9edf-474e15d70191.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/6/8/68803f4c-4be7-489d-9edf-474e15d70191.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/6/8/68803f4c-4be7-489d-9edf-474e15d70191.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/121/tecton-malignant-ruin?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "Early creatures that trade and ways to mill yourself. Four permanent cards in the graveyard bring Tecton down to four mana.",
+            "watchFor": "A sacrificed Blood token won’t reduce the cost. Save it until Tecton resolves if you can, then cash it in for an extra draw."
+          }
+        },
+        {
+          "id": "85960e36-fe7b-4ec2-8e97-bcb41966a3f7",
+          "name": "Goramou the Coral-Taken",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "220",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "M",
+          "colors": [
+            "G",
+            "R"
+          ],
+          "manaCost": "{1}{R}{G}",
+          "manaValue": 3,
+          "typeLine": "Legendary Creature — Shark",
+          "oracleText": "When Goramou enters, create a Blood token. (It's an artifact with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\nWhenever you discard one or more land cards, you may exile one of them from your graveyard. If you do, put that card onto the battlefield tapped at the beginning of the next end step.",
+          "rarity": "rare",
+          "keywords": [],
+          "image": "assets/cards/nau/85960e36-fe7b-4ec2-8e97-bcb41966a3f7.jpg",
+          "trainingImage": "assets/cards-large/nau/85960e36-fe7b-4ec2-8e97-bcb41966a3f7.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/8/5/85960e36-fe7b-4ec2-8e97-bcb41966a3f7.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/8/5/85960e36-fe7b-4ec2-8e97-bcb41966a3f7.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/220/goramou-the-coral-taken?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "A red-green deck with expensive threats. With four mana you can cast Goramou and use the Blood immediately to turn a spare land into a new card and a land drop at end of turn.",
+            "watchFor": "The land arrives tapped. Keep a land for your normal land drop if you need the mana this turn."
+          }
+        },
+        {
+          "id": "5079439a-9acc-4460-bf75-f33400a318d3",
+          "name": "Abyssal Lotus",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "234",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "C",
+          "colors": [],
+          "manaCost": "{0}",
+          "manaValue": 0,
+          "typeLine": "Artifact",
+          "oracleText": "This artifact enters tapped.\nDescend 8 — {T}, Exile this artifact: Add three mana of any one color. Activate only if there are eight or more permanent cards in your graveyard.",
+          "rarity": "mythic",
+          "keywords": [
+            "Descend"
+          ],
+          "image": "assets/cards/nau/5079439a-9acc-4460-bf75-f33400a318d3.jpg",
+          "trainingImage": "assets/cards-large/nau/5079439a-9acc-4460-bf75-f33400a318d3.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/5/0/5079439a-9acc-4460-bf75-f33400a318d3.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/5/0/5079439a-9acc-4460-bf75-f33400a318d3.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/234/abyssal-lotus?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "Heavy self-mill and something worth casting after eight permanents reach the graveyard. Leave it out of an ordinary two-colour pool.",
+            "watchFor": "Don’t count Lotus as a land or as fixing for an early splash. It may sit unused long after you needed the colour."
+          }
+        },
+        {
+          "id": "44d033bb-4027-43d1-9ade-8c8ded1efaa6",
+          "name": "Ring of Unity",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "238",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "C",
+          "colors": [],
+          "manaCost": "{7}",
+          "manaValue": 7,
+          "typeLine": "Artifact",
+          "oracleText": "Artifacts you control have \"{T}: Add {C}{C}.\"",
+          "rarity": "mythic",
+          "keywords": [],
+          "image": "assets/cards/nau/44d033bb-4027-43d1-9ade-8c8ded1efaa6.jpg",
+          "trainingImage": "assets/cards-large/nau/44d033bb-4027-43d1-9ade-8c8ded1efaa6.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/4/4/44d033bb-4027-43d1-9ade-8c8ded1efaa6.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/4/4/44d033bb-4027-43d1-9ade-8c8ded1efaa6.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/238/ring-of-unity?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "A slow pool with repeatable ways to spend large amounts of mana. Without those, give this seven-mana slot to a threat.",
+            "watchFor": "The Ring itself can tap for two immediately. That only helps you survive the turn if you have a play that can use the colourless mana."
+          }
+        },
+        {
+          "id": "5d24978d-05e2-4417-8d4b-3ffd688b1f24",
+          "name": "Shimmering Citadel",
+          "firstSeenAt": "2026-12-28",
+          "collectorNumber": "260",
+          "setCode": "NAU",
+          "setLabel": "Main set",
+          "isBonusSheet": false,
+          "color": "M",
+          "colors": [
+            "U",
+            "W"
+          ],
+          "manaCost": "",
+          "manaValue": 0,
+          "typeLine": "Land",
+          "oracleText": "This land enters tapped.\n{T}: Add {W} or {U}.\nExhaust — {3}{W}{U}, {T}: You draw two cards and gain 1 life. Put a depletion counter on this land. (Activate each exhaust ability only once.)",
+          "rarity": "rare",
+          "keywords": [
+            "Exhaust"
+          ],
+          "image": "assets/cards/nau/5d24978d-05e2-4417-8d4b-3ffd688b1f24.jpg",
+          "trainingImage": "assets/cards-large/nau/5d24978d-05e2-4417-8d4b-3ffd688b1f24.jpg",
+          "imageSource": "https://cards.scryfall.io/small/front/5/d/5d24978d-05e2-4417-8d4b-3ffd688b1f24.jpg",
+          "trainingImageSource": "https://cards.scryfall.io/normal/front/5/d/5d24978d-05e2-4417-8d4b-3ffd688b1f24.jpg",
+          "scryfallUrl": "https://scryfall.com/card/nau/260/shimmering-citadel?utm_source=api",
+          "rank": null,
+          "tier": null,
+          "band": "unrated",
+          "sealedNote": {
+            "bestWith": "White-blue decks that can play it on turn one and turn it into two fresh cards when both players run low.",
+            "watchFor": "You need five mana from other sources, including both colours. Hold up interaction and activate at the opponent’s end step if you didn’t need it."
+          }
+        }
+      ]
     }
   ]
 };

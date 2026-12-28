@@ -1,0 +1,30 @@
+{
+  "Calmwater Mentor": {
+    "bestWith": "Several small creatures that still matter late. Look for a flyer to finish the game and a creature with a useful enters ability.",
+    "watchFor": "Count power, not mana value. With only two hits in your deck, drawing either one early leaves Mentor short of a full refill."
+  },
+  "Salinae, the Ocean Mother": {
+    "bestWith": "Cheap blue permanents that stick around. Three blue symbols on the battlefield bring Salinae down to five mana.",
+    "watchFor": "Save a cheap creature with an enters ability for after Salinae resolves. The Fish copy gets that ability too."
+  },
+  "Tecton, Malignant Ruin": {
+    "bestWith": "Early creatures that trade and ways to mill yourself. Four permanent cards in the graveyard bring Tecton down to four mana.",
+    "watchFor": "A sacrificed Blood token won’t reduce the cost. Save it until Tecton resolves if you can, then cash it in for an extra draw."
+  },
+  "Goramou the Coral-Taken": {
+    "bestWith": "A red-green deck with expensive threats. With four mana you can cast Goramou and use the Blood immediately to turn a spare land into a new card and a land drop at end of turn.",
+    "watchFor": "The land arrives tapped. Keep a land for your normal land drop if you need the mana this turn."
+  },
+  "Abyssal Lotus": {
+    "bestWith": "Heavy self-mill and something worth casting after eight permanents reach the graveyard. Leave it out of an ordinary two-colour pool.",
+    "watchFor": "Don’t count Lotus as a land or as fixing for an early splash. It may sit unused long after you needed the colour."
+  },
+  "Ring of Unity": {
+    "bestWith": "A slow pool with repeatable ways to spend large amounts of mana. Without those, give this seven-mana slot to a threat.",
+    "watchFor": "The Ring itself can tap for two immediately. That only helps you survive the turn if you have a play that can use the colourless mana."
+  },
+  "Shimmering Citadel": {
+    "bestWith": "White-blue decks that can play it on turn one and turn it into two fresh cards when both players run low.",
+    "watchFor": "You need five mana from other sources, including both colours. Hold up interaction and activate at the opponent’s end step if you didn’t need it."
+  }
+}

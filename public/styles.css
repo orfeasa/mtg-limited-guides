@@ -4632,3 +4632,39 @@ body[data-theme="fracture"] .prep-section h3, body[data-theme="fracture"] .prep-
   .trainer-details .trainer-stat-ledger div { border-right: 0; }
   .trainer-details .trainer-stat-ledger div + div { border-top: 1px solid var(--line); }
 }
+
+/* Nauctis · tidal contours and a trident above the waterline */
+html[data-theme="nauctis"] { background: #bedbd8; }
+body[data-theme="nauctis"] {
+  --binding: #06384a;
+  --binding-deep: #072638;
+  --binding-soft: #145565;
+  --ground: #bedbd8;
+  --surface: #e2f1ed;
+  --surface-light: #f5fbf8;
+  --surface-deep: #c9e4df;
+  --ink: #0e3340;
+  --muted: #415e66;
+  --line: #98bcb9;
+  --accent: #a43f2d;
+  --accent-dark: #873023;
+  --signal: #006668;
+  --metal: #cd9356;
+  --metal-light: #ffd494;
+  --on-binding: #f4fffb;
+  --on-binding-muted: #bae9e5;
+  --surface-pattern: none;
+  --binding-pattern: repeating-radial-gradient(ellipse at 75% -160%, transparent 0 15px, #9de4dd18 16px, transparent 17px 23px), linear-gradient(115deg, #062838, #075363 70%, #073346);
+}
+.mark-nauctis, body[data-theme="nauctis"] :is(.mark-atlas, .theme-rule, .atlas-emblem) { display: none; }
+body[data-theme="nauctis"] .mark-nauctis { display: block; }
+body[data-theme="nauctis"] .brand-block h1 { max-width: none; }
+body[data-theme="nauctis"] .brand-block p { display: block; line-height: 1.4; }
+.sealed-advice { margin-top: 1rem; }
+.sealed-advice strong { display: block; color: var(--metal-light); }
+body[data-theme="nauctis"] .view-tab[aria-selected="true"] { background: var(--metal-light); color: var(--binding-deep); }
+body[data-theme="nauctis"] .atlas-page { padding: clamp(18px, 3vw, 42px); }
+body[data-theme="nauctis"] .atlas-heading { padding-bottom: 16px; }
+body[data-theme="nauctis"] .atlas-heading h2 { font-size: clamp(2rem, 5vw, 4rem); }
+#atlas-options summary { cursor: pointer; padding: 12px 0; font-weight: 700; color: var(--signal); }
+#atlas-options:not([open]) + .atlas-lookup { margin-top: 0; }

@@ -202,6 +202,16 @@ const sets = manifest.sets.map((set) => {
     const type = (card.typeLine || "").split("—")[0];
     if ((/\bBasic\b/.test(type) && /\bLand\b/.test(type)) || (!card.typeLine && (basicLandNames.has(card.name) || card.name === "Wastes" || /^Snow-Covered (Plains|Island|Swamp|Mountain|Forest)$/.test(card.name)))) card.isBasicLand = true;
   }
+  if (set.sealedNotesFile) {
+    const notes = readJson(set.sealedNotesFile);
+    for (const [name, note] of Object.entries(notes)) {
+      const card = cards.find(entry => entry.name === name);
+      if (!card || card.isBasicLand || !note.bestWith?.trim() || !note.watchFor?.trim()) {
+        throw new Error(`Invalid Sealed note for ${set.code}: ${name}`);
+      }
+      card.sealedNote = { bestWith: note.bestWith, watchFor: note.watchFor };
+    }
+  }
   const observedRatings = set.observedRatingsFile ? readJson(set.observedRatingsFile) : null;
   if (observedRatings) {
     if (!observedRatings.source || !observedRatings.url || !observedRatings.capturedAt || observedRatings.format !== 'Premier Draft') throw new Error('Missing observed tier provenance');

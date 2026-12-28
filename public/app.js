@@ -187,8 +187,9 @@
   let atlasSort = "mana";
   let atlasGrouping = "colour";
   let atlasSize = "compact";
+  let preferredSize;
   try {
-    if (localStorage.getItem("limited:atlas-size") === "large") atlasSize = "large";
+    preferredSize = localStorage.getItem("limited:atlas-size");
     const savedSort = localStorage.getItem("limited:atlas-sort");
     const savedGroup = localStorage.getItem("limited:atlas-group");
     if (atlasSortOptions.has(savedSort)) atlasSort = savedSort;
@@ -380,11 +381,7 @@
   }
 
   function previewCatchupAvailable() {
-    const previewEnd = Date.parse(`${currentSet.previewEndsOn || ""}T23:59:59Z`);
-    return !lifecycle().complete
-      && Number.isFinite(previewEnd)
-      && Date.now() <= previewEnd
-      && previewDates().length > 1;
+    return !lifecycle().complete && previewDates().length > 1;
   }
 
   function updateUrl({ replace = true } = {}) {
@@ -500,7 +497,7 @@
     const nextEvent = [["Prerelease", currentSet.prereleaseDate], ["Arena", currentSet.arenaDate], ["Release", currentSet.releaseDate]]
       .find(([, date]) => date && date >= new Date().toISOString().slice(0, 10));
     elements.productSubtitle.textContent = state.training ? currentSet.subtitle
-      : `${state.complete ? "Full card file available. Ratings pending." : "Discover the cards as they are revealed."}${nextEvent ? ` ${nextEvent[0]} · ${dateLabel(nextEvent[1])}.` : ""}`;
+      : `${state.complete ? "Full card file available. Ratings pending." : currentSet.subtitle || "Discover the cards as they are revealed."}${nextEvent ? ` ${nextEvent[0]} · ${dateLabel(nextEvent[1])}.` : ""}`;
     elements.setSelect.value = currentSet.id;
     elements.datasetCount.textContent = String(currentSet.browseCardCount);
     elements.datasetUnit.textContent = state.complete ? "cards" : "revealed";
@@ -707,6 +704,14 @@
     if (!metrics.length) return "";
     const scope = [source.format, dateLabel(source.capturedAt)].filter(Boolean).join(" · ");
     return `<section class="card-statistics" aria-label="Draft statistics">${!card.tier ? '<p class="card-unrated">Unrated · not enough games</p>' : ''}<dl>${metrics.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join("")}</dl><details class="card-stat-source"><summary>${escapeHtml(scope || "Data source")}</summary><p><a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.source)}</a> · ${escapeHtml(source.rankRange)} · All archetypes</p></details></section>`;
+  }
+
+  function sealedAdvice(card) {
+    if (!card.sealedNote) return "";
+    const { bestWith, watchFor } = card.sealedNote;
+    return `<section class="sealed-advice"><h3>Sealed · ${lifecycle().complete ? "Pool building" : "First impressions"}</h3>
+      <p><strong>Best with</strong> ${escapeHtml(bestWith)}</p>
+      <p><strong>Watch for</strong> ${escapeHtml(watchFor)}</p></section>`;
   }
 
   function trainerEvidence(card) {
@@ -1320,7 +1325,7 @@
       ? `#${card.rank} · Tier ${card.tier}`
       : `Unrated · ${card.rarity || "Preview"} · ${card.setCode || currentSet.code} #${card.collectorNumber || "—"}${card.isBonusSheet ? " · Stardates bonus sheet" : ""}`;
     const evidencePanel = document.getElementById("card-preview-evidence");
-    evidencePanel.innerHTML = imageOnly || hideDecisionRating || currentView === "memory" ? "" : observedCardEvidence(card) + window.EARLY_EVIDENCE.card(currentSet, card.id);
+    evidencePanel.innerHTML = imageOnly || hideDecisionRating || currentView === "memory" ? "" : observedCardEvidence(card) + sealedAdvice(card) + window.EARLY_EVIDENCE.card(currentSet, card.id);
     if (previewHistory.length) evidencePanel.insertAdjacentHTML("afterbegin", '<button type="button" class="card-preview-back">Back to previous card</button>');
     evidencePanel.hidden = !evidencePanel.innerHTML;
     elements.cardPreviewFrame.scrollTop = 0;
@@ -1551,6 +1556,13 @@
     archetypeStudy = useRouteState && routeParams.get("study") === "1";
     memoryStudySet = useRouteState ? routeParams.get("studySet") || "all" : "all";
     memoryColour = useRouteState ? routeParams.get("colour") || "all" : "all";
+    const smallPreview = !lifecycle().complete && currentSet.browseCardCount <= 24;
+    const options = $("#atlas-options");
+    options.querySelector("summary").hidden = !smallPreview;
+    options.open = !smallPreview || (useRouteState && ["cardColour", "cardType", "rarity"].some(key => routeParams.has(key)));
+    atlasSize = preferredSize === "large" || (!preferredSize && smallPreview) ? "large" : "compact";
+    if (smallPreview) atlasGrouping = "none";
+    else if (atlasGrouping === "none" && !useRouteState) atlasGrouping = "colour";
     atlasSince = useRouteState ? routeParams.get("since") || "" : "";
     if (currentSet.observedRatings && !(useRouteState && routeParams.has("group"))) atlasGrouping = "tier";
     if (useRouteState && validAtlasGroupings.has(routeParams.get("group"))) atlasGrouping = routeParams.get("group");
@@ -1688,6 +1700,7 @@
 
   $("#atlas-size").addEventListener("change", (event) => {
     atlasSize = event.target.value === "large" ? "large" : "compact";
+    preferredSize = atlasSize;
     try { localStorage.setItem("limited:atlas-size", atlasSize); } catch {}
     renderAtlas();
   });

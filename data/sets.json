@@ -216,6 +216,47 @@
           "bonusSheet": true
         }
       ]
+    },
+    {
+      "id": "nau",
+      "code": "NAU",
+      "adapter": "preview",
+      "dataFile": "nau_preview.json",
+      "sealedNotesFile": "nau_sealed.json",
+      "name": "Nauctis: The Sunken Realm",
+      "productName": "Nauctis: The Sunken Realm",
+      "theme": "nauctis",
+      "themeColor": "#06384a",
+      "stage": "preview",
+      "lifecycle": {
+        "fullSetConfirmedAt": null,
+        "ratingsConfirmedAt": null,
+        "source": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm"
+      },
+      "releaseDate": "2027-02-05",
+      "prereleaseDate": "2027-01-29",
+      "arenaDate": "2027-02-02",
+      "previewEndsOn": null,
+      "prepDefaultFormat": "sealed",
+      "archetypeDefaultFormat": "sealed",
+      "subtitle": "Sealed prep \u00b7 Open a card for building tips.",
+      "rating": {
+        "status": "pending",
+        "label": "Ratings pending",
+        "source": null,
+        "capturedAt": null,
+        "url": null
+      },
+      "cardSource": {
+        "label": "Scryfall \u00b7 NAU",
+        "url": "https://scryfall.com/sets/nau"
+      },
+      "cardSources": [
+        {
+          "code": "NAU",
+          "label": "Main set"
+        }
+      ]
     }
   ]
 }
