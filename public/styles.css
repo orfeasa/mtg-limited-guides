@@ -4633,36 +4633,90 @@ body[data-theme="fracture"] .prep-section h3, body[data-theme="fracture"] .prep-
   .trainer-details .trainer-stat-ledger div + div { border-top: 1px solid var(--line); }
 }
 
-/* Nauctis · tidal contours and a trident above the waterline */
-html[data-theme="nauctis"] { background: #bedbd8; }
+/* Nauctis · sunlit kelp above the deep water.
+   Header source: Wizards of the Coast, https://magic.wizards.com/en/products/nauctis-the-sunken-realm
+   https://images.ctfassets.net/s5n2t79q9icq/7uNrdpZ7AzlSHzyf88g1gz/ea96097062349ac548d1233466e4bdf7/NAU-1003_TRFGHFH_1920x1050_02.jpg */
+html[data-theme="nauctis"] {
+  background: #031924;
+  color-scheme: dark;
+  scrollbar-color: #54859d #032534;
+}
 body[data-theme="nauctis"] {
-  --binding: #06384a;
-  --binding-deep: #072638;
-  --binding-soft: #145565;
-  --ground: #bedbd8;
-  --surface: #e2f1ed;
-  --surface-light: #f5fbf8;
-  --surface-deep: #c9e4df;
-  --ink: #0e3340;
-  --muted: #415e66;
-  --line: #98bcb9;
-  --accent: #a43f2d;
-  --accent-dark: #873023;
-  --signal: #006668;
-  --metal: #cd9356;
-  --metal-light: #ffd494;
-  --on-binding: #f4fffb;
-  --on-binding-muted: #bae9e5;
+  --binding: #032534;
+  --binding-deep: #031924;
+  --binding-soft: #09566a;
+  --ground: #031924;
+  --surface: #062c3e;
+  --surface-light: #0a4054;
+  --surface-deep: #042433;
+  --ink: #f0fcff;
+  --muted: #b1d8e1;
+  --line: #376474;
+  --signal: #79f0ee;
+  --accent: #ffe0a1;
+  --accent-dark: #fff0d5;
+  --metal: #4ab9cf;
+  --metal-light: #87eee7;
+  --focus: #ffda8e;
+  --on-binding: #f2fbff;
+  --on-binding-muted: #d2eff2;
+  --display: "Rajdhani", "Atkinson Hyperlegible Next", sans-serif;
+  --page-radius: 6px;
+  --control-radius: 5px;
   --surface-pattern: none;
-  --binding-pattern: repeating-radial-gradient(ellipse at 75% -160%, transparent 0 15px, #9de4dd18 16px, transparent 17px 23px), linear-gradient(115deg, #062838, #075363 70%, #073346);
+  --binding-pattern: linear-gradient(120deg, #032534, #074354);
+  caret-color: var(--signal);
+}
+body[data-theme="nauctis"] ::selection { background: var(--signal); color: var(--binding-deep); }
+body[data-theme="nauctis"] .app-header {
+  background-image: linear-gradient(0deg, var(--ground), transparent 35%),
+    linear-gradient(90deg, #021927cf, #02192777 36%, transparent 70%), url("assets/nau-kelp.jpg");
+  background-size: cover;
+  background-position: center 36%;
+  box-shadow: none;
 }
 .mark-nauctis, body[data-theme="nauctis"] :is(.mark-atlas, .theme-rule, .atlas-emblem) { display: none; }
 body[data-theme="nauctis"] .mark-nauctis { display: block; }
-body[data-theme="nauctis"] .brand-block h1 { max-width: none; }
+body[data-theme="nauctis"] .brand-block h1 {
+  max-width: none;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  color: #fff5e8;
+  text-shadow: 0 2px 8px #021927;
+}
+body[data-theme="nauctis"] .brand-icon { color: var(--accent); }
 body[data-theme="nauctis"] .brand-block p { display: block; line-height: 1.4; }
+body[data-theme="nauctis"] :is(.set-picker, .share-button, .dataset-stamp) {
+  color: var(--on-binding);
+  background: #032534ec;
+  border: 1px solid #71a9b6;
+  box-shadow: none;
+}
+body[data-theme="nauctis"] .dataset-stamp strong { color: var(--signal); }
+body[data-theme="nauctis"] :is(.atlas-heading p, .brand-block p) { text-wrap: balance; }
+body[data-theme="nauctis"] :is(.atlas-tools select, .atlas-search-input input, .color-jump, .preview-catchup select, .atlas-search-input button) { border-color: #71a9b6; }
+body[data-theme="nauctis"] :is(.atlas-tools select, .atlas-search-input input, .color-jump, .preview-catchup select, .share-button, .set-picker):hover { border-color: var(--signal); }
+body[data-theme="nauctis"] .atlas-heading { border-color: var(--metal); }
+body[data-theme="nauctis"] .color-section-heading { border-color: var(--line); }
+body[data-theme="nauctis"] .color-section-heading h3 { color: var(--ink); }
+body[data-theme="nauctis"] .card-preview::backdrop { background: #02131de6; }
+body[data-theme="nauctis"] .sealed-advice strong { color: var(--accent); }
+body[data-theme="nauctis"] .atlas-card:hover { background: var(--surface-light); }
+@media (max-width: 700px) {
+  body[data-theme="nauctis"] .app-header {
+    background-position: center, center, 70% 32%;
+    background-image: linear-gradient(0deg, var(--ground), transparent 32%),
+      linear-gradient(180deg, #011b2ac9, #011b2a88 38%, transparent 60%), url("assets/nau-kelp.jpg");
+  }
+}
 .sealed-advice { margin-top: 1rem; }
 .sealed-advice strong { display: block; color: var(--metal-light); }
-body[data-theme="nauctis"] .view-tab[aria-selected="true"] { background: var(--metal-light); color: var(--binding-deep); }
+body[data-theme="nauctis"] .view-tab[aria-selected="true"] {
+  color: var(--signal);
+  background: var(--surface);
+  border-color: var(--metal) var(--line) var(--surface);
+  border-top-width: 3px;
+}
 body[data-theme="nauctis"] .atlas-page { padding: clamp(18px, 3vw, 42px); }
 body[data-theme="nauctis"] .atlas-heading { padding-bottom: 16px; }
 body[data-theme="nauctis"] .atlas-heading h2 { font-size: clamp(2rem, 5vw, 4rem); }

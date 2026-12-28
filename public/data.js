@@ -54844,7 +54844,7 @@ window.LIMITED_PREP_DATA = {
       "name": "Nauctis: The Sunken Realm",
       "productName": "Nauctis: The Sunken Realm",
       "theme": "nauctis",
-      "themeColor": "#06384a",
+      "themeColor": "#032534",
       "stage": "preview",
       "lifecycle": {
         "fullSetConfirmedAt": null,

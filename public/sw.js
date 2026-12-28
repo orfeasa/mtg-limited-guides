@@ -1,5 +1,5 @@
 /* Generated static cache manifest. */
-const CACHE = "limited-prep-39b54846c147";
+const CACHE = "limited-prep-a4b80e1cd636";
 const ASSETS = [
   "./",
   "./index.html",
@@ -100,6 +100,8 @@ const ASSETS = [
   "./assets/symbols/Z.svg",
   "./archetype-study.js",
   "./manifest.webmanifest",
+  "./assets/nau-kelp.jpg",
+  "./assets/fonts/Rajdhani-SemiBold.ttf",
   "./assets/icon.svg",
   "./assets/icon-32.png",
   "./assets/icon-192.png",

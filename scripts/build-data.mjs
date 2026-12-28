@@ -284,6 +284,8 @@ const cacheFiles = [
   ...fs.readdirSync(path.join(publicDir, "assets/symbols")).filter(file => file.endsWith(".svg")).sort().map(file => `./assets/symbols/${file}`),
   "./archetype-study.js",
   "./manifest.webmanifest",
+  "./assets/nau-kelp.jpg",
+  "./assets/fonts/Rajdhani-SemiBold.ttf",
   "./assets/icon.svg",
   "./assets/icon-32.png",
   "./assets/icon-192.png",
